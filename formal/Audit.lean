@@ -450,3 +450,14 @@ import Axiom
 #print axioms Axiom.Challenge.tag_risk
 #print axioms Axiom.Challenge.source_risk
 #print axioms Axiom.Challenge.joint_risk
+#print axioms Axiom.Interleaved.route_nonneg
+#print axioms Axiom.Interleaved.rate_unit
+#print axioms Axiom.Interleaved.concealment
+#print axioms Axiom.Interleaved.same_rate
+#print axioms Axiom.Interleaved.ordinary_eq
+#print axioms Axiom.Interleaved.matched_eq
+#print axioms Axiom.Interleaved.transfer
+#print axioms Axiom.Interleaved.linked
+#print axioms Axiom.Interleaved.cap_risk
+#print axioms Axiom.Interleaved.joint
+#print axioms Axiom.Interleaved.leak_bias

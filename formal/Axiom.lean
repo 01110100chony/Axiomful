@@ -16,3 +16,4 @@ public import Axiom.BlindInteger
 public import Axiom.RecognitionRisk
 
 public import Axiom.ChallengeRisk
+public import Axiom.Interleaved
