@@ -1,0 +1,15 @@
+{
+  "products": 219,
+  "outcomes": {
+    "at_or_below": 62,
+    "inconclusive": 88,
+    "above": 69
+  },
+  "epoch_tails": 2308,
+  "routes": {
+    "boundary": 4,
+    "accept": 2304
+  },
+  "product_input_sha256": "9cdde80a61029872ec0eab093142cb32d9408d8431fa8325d74c89211eff4636",
+  "tail_input_sha256": "e5c8c324d62673a5fb4fccf733a79799da11db0506ad7b8de615ec83ad6e312e"
+}

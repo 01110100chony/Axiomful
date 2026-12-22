@@ -1,0 +1,23 @@
+{
+  "bands_sha256": "05c8cfc082cfdfbb69b3fd1bb321ea6d0bfd4e92c0dac0102606d7b5353e567d",
+  "tests": 27148,
+  "input_sha256": "0f1802e77582cbae11e00de277c5dbd01d384d34b057cdfdf9a43417cd301acb",
+  "routes": {
+    "boundary": 12,
+    "accept": 27136
+  },
+  "fixtures": {
+    "clean": {
+      "digest": "335899d21d559e739a8b81cc745b3558af3956ecf1050a4c3154b398279c3102",
+      "decision": "above"
+    },
+    "shifted": {
+      "digest": "3a921cfb739a5cde4cfa4f0c4db932f8d40866e887359d8ff6ecd7a546e8e593",
+      "decision": "inconclusive"
+    },
+    "below": {
+      "digest": "112fd80b4c76f3760686e483d19cf5f703b9745f9b2f095971703cdb7a8fe090",
+      "decision": "at_or_below"
+    }
+  }
+}

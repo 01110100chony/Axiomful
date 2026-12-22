@@ -1,0 +1,7 @@
+{
+  "projections": 3660,
+  "distinct_tail_inputs": 4099,
+  "tail_sha256": "0ed97693767ab339b162fef0da2840831b0fabd5276551b6329af39d1eae52a1",
+  "input_sha256": "2240d2419d0f806b9785f3b83b1028c377d75a53ac0ef615349ca82e766fc099",
+  "output_sha256": "19fa45500dc65de7e0662d65b96d526d1cbd034ea75f9cebb6adb0702900001c"
+}

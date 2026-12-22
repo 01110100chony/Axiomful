@@ -1,0 +1,11 @@
+{
+  "paths": 281,
+  "outcomes": {
+    "at_or_below": 80,
+    "inconclusive": 83,
+    "above": 111,
+    "continue": 7
+  },
+  "input_sha256": "d23e73c29c60129c963ee17d271ff1479a58024725f86beb24009de678c6f141",
+  "output_sha256": "067999b72302b956b1580c0f8068b756afee6ef7ecbd12a35336383cd25e15dd"
+}

@@ -1,0 +1,452 @@
+module
+
+import Axiom
+
+#print axioms Axiom.Covered.column
+#print axioms Axiom.Covered.unit
+#print axioms Axiom.Covered.lift
+#print axioms Axiom.cast_isum
+#print axioms Axiom.witness_sound
+
+#print axioms Axiom.spare_columns
+#print axioms Axiom.realize
+
+#print axioms Axiom.response_penalty
+#print axioms Axiom.measured_penalty
+#print axioms Axiom.reduced_sum
+#print axioms Axiom.dual_sound
+
+#print axioms Axiom.Certificate.scale_pos
+#print axioms Axiom.Certificate.nonempty
+#print axioms Axiom.Certificate.realizable
+#print axioms Axiom.Certificate.enclosure
+#print axioms Axiom.Certificate.ordered
+#print axioms Axiom.Certificate.physical
+#print axioms Axiom.Certificate.sound
+#print axioms Axiom.Certificate.undecided_iff
+
+#print axioms Axiom.finite_cover
+#print axioms Axiom.false_decision_bound
+#print axioms Axiom.tail_inversion
+
+#print axioms Axiom.Examples.Pilot.valid
+#print axioms Axiom.Examples.Pilot.feasible
+#print axioms Axiom.Examples.Pilot.possible
+#print axioms Axiom.Examples.Pilot.interval
+#print axioms Axiom.Examples.Pilot.lowerExact
+#print axioms Axiom.Examples.Pilot.upperExact
+#print axioms Axiom.Examples.Pilot.decision0
+#print axioms Axiom.Examples.Pilot.correct0
+#print axioms Axiom.Examples.Pilot.decision1
+#print axioms Axiom.Examples.Pilot.correct1
+#print axioms Axiom.Examples.Pilot.decision2
+#print axioms Axiom.Examples.Pilot.correct2
+#print axioms Axiom.Examples.Pilot.decision3
+#print axioms Axiom.Examples.Pilot.correct3
+#print axioms Axiom.Examples.Pilot.decision4
+#print axioms Axiom.Examples.Pilot.correct4
+#print axioms Axiom.Examples.Square.valid
+#print axioms Axiom.Examples.Square.feasible
+#print axioms Axiom.Examples.Square.possible
+#print axioms Axiom.Examples.Square.interval
+#print axioms Axiom.Examples.Square.lowerExact
+#print axioms Axiom.Examples.Square.upperExact
+#print axioms Axiom.Examples.Square.decision0
+#print axioms Axiom.Examples.Square.correct0
+#print axioms Axiom.Examples.Tall.valid
+#print axioms Axiom.Examples.Tall.feasible
+#print axioms Axiom.Examples.Tall.possible
+#print axioms Axiom.Examples.Tall.interval
+#print axioms Axiom.Examples.Tall.lowerExact
+#print axioms Axiom.Examples.Tall.upperExact
+#print axioms Axiom.Examples.Tall.decision0
+#print axioms Axiom.Examples.Tall.correct0
+#print axioms Axiom.Examples.Wide.valid
+#print axioms Axiom.Examples.Wide.feasible
+#print axioms Axiom.Examples.Wide.possible
+#print axioms Axiom.Examples.Wide.interval
+#print axioms Axiom.Examples.Wide.lowerExact
+#print axioms Axiom.Examples.Wide.upperExact
+#print axioms Axiom.Examples.Wide.decision0
+#print axioms Axiom.Examples.Wide.correct0
+#print axioms Axiom.Examples.Edge.valid
+#print axioms Axiom.Examples.Edge.feasible
+#print axioms Axiom.Examples.Edge.possible
+#print axioms Axiom.Examples.Edge.interval
+#print axioms Axiom.Examples.Edge.lowerExact
+#print axioms Axiom.Examples.Edge.upperExact
+#print axioms Axiom.Examples.Edge.decision0
+#print axioms Axiom.Examples.Edge.correct0
+#print axioms Axiom.Examples.Previous.valid
+#print axioms Axiom.Examples.Previous.feasible
+#print axioms Axiom.Examples.Previous.possible
+#print axioms Axiom.Examples.Previous.interval
+#print axioms Axiom.Examples.Previous.lowerExact
+#print axioms Axiom.Examples.Previous.upperExact
+#print axioms Axiom.Examples.Previous.decision0
+#print axioms Axiom.Examples.Previous.correct0
+#print axioms Axiom.Examples.Reversal.valid
+#print axioms Axiom.Examples.Reversal.feasible
+#print axioms Axiom.Examples.Reversal.possible
+#print axioms Axiom.Examples.Reversal.interval
+#print axioms Axiom.Examples.Reversal.lowerExact
+#print axioms Axiom.Examples.Reversal.upperExact
+#print axioms Axiom.Examples.Reversal.decision0
+#print axioms Axiom.Examples.Reversal.correct0
+
+#print axioms Axiom.Adversarial.endpoint_ok
+#print axioms Axiom.Adversarial.lower_equality
+#print axioms Axiom.Adversarial.upper_equality
+#print axioms Axiom.Adversarial.reject_zero_denominator
+#print axioms Axiom.Adversarial.reject_zero_mass
+#print axioms Axiom.Adversarial.reject_high_lower
+#print axioms Axiom.Adversarial.reject_low_upper
+#print axioms Axiom.Adversarial.reject_empty_support
+#print axioms Axiom.Adversarial.reject_negative_multiplier
+#print axioms Axiom.Adversarial.invisible_column
+#print axioms Axiom.Adversarial.reject_impossible_column
+
+#print axioms Axiom.Binomial.flip_mass
+#print axioms Axiom.Binomial.step_mass
+#print axioms Axiom.Binomial.block_step
+#print axioms Axiom.Binomial.block_zero
+#print axioms Axiom.Binomial.block_split
+#print axioms Axiom.Binomial.total_mass
+#print axioms Axiom.Binomial.tail_block
+#print axioms Axiom.Binomial.reflect_prefix
+#print axioms Axiom.Binomial.complement
+
+#print axioms Axiom.Binomial.encloses_add
+#print axioms Axiom.Binomial.encloses_take
+#print axioms Axiom.Binomial.ceil_bound
+#print axioms Axiom.Binomial.encloses_step
+#print axioms Axiom.Binomial.downhill_next
+#print axioms Axiom.Binomial.mass_le_next_bound
+#print axioms Axiom.Binomial.omitted
+#print axioms Axiom.Binomial.sweep_correct
+
+#print axioms Axiom.Binomial.mode_spec
+#print axioms Axiom.Binomial.estimate_correct
+#print axioms Axiom.Binomial.series_correct
+#print axioms Axiom.Binomial.upperSum_correct
+#print axioms Axiom.Binomial.shorter_correct
+#print axioms Axiom.Binomial.ratio_bound
+#print axioms Axiom.Binomial.interior
+
+#print axioms Axiom.Binomial.prob_zero
+#print axioms Axiom.Binomial.pmf_pascal
+#print axioms Axiom.Binomial.prob_pascal
+#print axioms Axiom.Binomial.prob_step
+#print axioms Axiom.Binomial.prob_mono
+#print axioms Axiom.Binomial.scale_pmf
+#print axioms Axiom.Binomial.scale_prob
+
+#print axioms Axiom.Binomial.full_tail
+#print axioms Axiom.Binomial.empty_tail
+#print axioms Axiom.Binomial.certain_tail
+#print axioms Axiom.Binomial.check_iff
+#print axioms Axiom.Binomial.grid_iff
+#print axioms Axiom.Binomial.portable_iff
+
+#print axioms Axiom.Binomial.reflected
+#print axioms Axiom.Binomial.marginal_tail
+#print axioms Axiom.Binomial.endpoint_failure
+#print axioms Axiom.Binomial.side_risk
+
+#print axioms Axiom.Binomial.both_sides
+#print axioms Axiom.Binomial.fixed_design
+#print axioms Axiom.Binomial.uniform_budget
+
+#print axioms Axiom.Binomial.Tests.cp_zero
+#print axioms Axiom.Binomial.Tests.zero_reject
+#print axioms Axiom.Binomial.Tests.one_reject
+#print axioms Axiom.Binomial.Tests.mode_tie
+#print axioms Axiom.Binomial.Tests.early_accept
+#print axioms Axiom.Binomial.Tests.early_reject
+#print axioms Axiom.Binomial.Tests.reflected_equality
+#print axioms Axiom.Binomial.Tests.direct_equality
+#print axioms Axiom.Binomial.Tests.immediate_cut
+#print axioms Axiom.Binomial.Tests.grid_neighbours
+
+#print axioms Axiom.Examples.Stop.valid
+#print axioms Axiom.Examples.Stop.feasible
+#print axioms Axiom.Examples.Stop.possible
+#print axioms Axiom.Examples.Stop.interval
+#print axioms Axiom.Examples.Stop.lowerExact
+#print axioms Axiom.Examples.Stop.upperExact
+#print axioms Axiom.Examples.Stop.decision0
+#print axioms Axiom.Examples.Stop.correct0
+#print axioms Axiom.Examples.RefineLo.valid
+#print axioms Axiom.Examples.RefineLo.feasible
+#print axioms Axiom.Examples.RefineLo.possible
+#print axioms Axiom.Examples.RefineLo.interval
+#print axioms Axiom.Examples.RefineLo.lowerExact
+#print axioms Axiom.Examples.RefineLo.upperExact
+#print axioms Axiom.Examples.RefineLo.decision0
+#print axioms Axiom.Examples.RefineLo.correct0
+#print axioms Axiom.Examples.RefineHi.valid
+#print axioms Axiom.Examples.RefineHi.feasible
+#print axioms Axiom.Examples.RefineHi.possible
+#print axioms Axiom.Examples.RefineHi.interval
+#print axioms Axiom.Examples.RefineHi.lowerExact
+#print axioms Axiom.Examples.RefineHi.upperExact
+#print axioms Axiom.Examples.RefineHi.decision0
+#print axioms Axiom.Examples.RefineHi.correct0
+#print axioms Axiom.Examples.WeightedM.valid
+#print axioms Axiom.Examples.WeightedM.feasible
+#print axioms Axiom.Examples.WeightedM.possible
+#print axioms Axiom.Examples.WeightedM.interval
+#print axioms Axiom.Examples.WeightedM.lowerExact
+#print axioms Axiom.Examples.WeightedM.upperExact
+#print axioms Axiom.Examples.WeightedM.decision0
+#print axioms Axiom.Examples.WeightedM.correct0
+#print axioms Axiom.Examples.WeightedC.valid
+#print axioms Axiom.Examples.WeightedC.feasible
+#print axioms Axiom.Examples.WeightedC.possible
+#print axioms Axiom.Examples.WeightedC.interval
+#print axioms Axiom.Examples.WeightedC.lowerExact
+#print axioms Axiom.Examples.WeightedC.upperExact
+#print axioms Axiom.Examples.WeightedC.decision0
+#print axioms Axiom.Examples.WeightedC.correct0
+
+#print axioms Axiom.Adaptive.event_mono
+#print axioms Axiom.Adaptive.partition_weight
+#print axioms Axiom.Adaptive.part_sum
+#print axioms Axiom.Adaptive.part_nonneg
+#print axioms Axiom.Adaptive.given_nonneg
+#print axioms Axiom.Adaptive.given_weight
+#print axioms Axiom.Adaptive.integrate
+#print axioms Axiom.Adaptive.independent_constant
+#print axioms Axiom.Adaptive.independent_map
+#print axioms Axiom.Adaptive.given_marginal
+
+#print axioms Axiom.Adaptive.baseline_charge
+#print axioms Axiom.Adaptive.ticks_bounds
+#print axioms Axiom.Adaptive.split_sum
+#print axioms Axiom.Adaptive.split_nonneg
+#print axioms Axiom.Adaptive.level_le
+#print axioms Axiom.Adaptive.share_nonneg
+#print axioms Axiom.Adaptive.share_sum
+#print axioms Axiom.Adaptive.perTail_le
+#print axioms Axiom.Adaptive.stream_budget
+#print axioms Axiom.Adaptive.branch_budget
+
+#print axioms Axiom.Adaptive.extreme_mass
+#print axioms Axiom.Adaptive.exclusion
+#print axioms Axiom.Adaptive.same_baseline
+#print axioms Axiom.Adaptive.stream_mass
+#print axioms Axiom.Adaptive.branch_mass
+#print axioms Axiom.Adaptive.two_prefix_mass
+
+#print axioms Axiom.Adaptive.on_good_event
+#print axioms Axiom.Adaptive.simultaneous
+#print axioms Axiom.Adaptive.adaptive_risk
+
+#print axioms Axiom.Adaptive.best_dual
+#print axioms Axiom.Adaptive.tighten_valid
+#print axioms Axiom.Adaptive.intersection
+#print axioms Axiom.Adaptive.same_box
+
+#print axioms Axiom.Adaptive.initial_units
+#print axioms Axiom.Adaptive.units_level
+#print axioms Axiom.Adaptive.allocation_eq
+
+#print axioms Axiom.Adaptive.Controls.naive_reuse
+#print axioms Axiom.Adaptive.Controls.two_looks
+#print axioms Axiom.Adaptive.Controls.symmetric
+#print axioms Axiom.Adaptive.Controls.weighted_measure
+#print axioms Axiom.Adaptive.Controls.weighted_calibrate
+#print axioms Axiom.Adaptive.Controls.balanced
+#print axioms Axiom.Adaptive.Controls.main_sizes
+#print axioms Axiom.Adaptive.Controls.column_sizes
+#print axioms Axiom.Adaptive.Controls.self_selection
+
+#print axioms Axiom.Generator.product_nonneg
+#print axioms Axiom.Generator.product_total
+#print axioms Axiom.Generator.exchange_mass
+#print axioms Axiom.Generator.separate
+#print axioms Axiom.Generator.marginal_event
+#print axioms Axiom.Generator.independent_label
+
+#print axioms Axiom.Generator.hits_le
+#print axioms Axiom.Generator.hits_mono
+#print axioms Axiom.Generator.untouched
+#print axioms Axiom.Generator.single_mass
+#print axioms Axiom.Generator.missed
+#print axioms Axiom.Generator.split_hits
+#print axioms Axiom.Generator.hits_law
+#print axioms Axiom.Generator.iid_count
+
+#print axioms Axiom.Generator.mask_invariant
+#print axioms Axiom.Generator.prefix_size
+#print axioms Axiom.Generator.prefix_count
+#print axioms Axiom.Generator.row_nonneg
+#print axioms Axiom.Generator.row_total
+#print axioms Axiom.Generator.stream_total
+#print axioms Axiom.Generator.design_law
+#print axioms Axiom.Generator.stationary_risk
+
+#print axioms Axiom.Generator.mixed_physical
+#print axioms Axiom.Generator.mixed_readout
+#print axioms Axiom.Generator.guards
+#print axioms Axiom.Generator.guarded_sound
+#print axioms Axiom.Generator.guarded_risk
+
+#print axioms Axiom.Generator.common_law_limit
+#print axioms Axiom.Generator.mix_zero
+#print axioms Axiom.Generator.identical_law
+#print axioms Axiom.Generator.protocol_pair
+#print axioms Axiom.Generator.guarded_limit
+
+#print axioms Axiom.Paired.inside_iff
+#print axioms Axiom.Paired.transfer_readout
+#print axioms Axiom.Paired.transfer_contrast
+#print axioms Axiom.Paired.identity_loss
+#print axioms Axiom.Paired.matched_pair
+#print axioms Axiom.Paired.loss_cover
+#print axioms Axiom.Paired.projection
+#print axioms Axiom.Paired.lower_cut
+#print axioms Axiom.Paired.upper_cut
+#print axioms Axiom.Paired.sound
+#print axioms Axiom.Paired.fixed_sound
+
+#print axioms Axiom.Paired.rate_lt
+#print axioms Axiom.Paired.spending
+#print axioms Axiom.Paired.control_spending
+#print axioms Axiom.Paired.stream_risk
+#print axioms Axiom.Paired.transfer_principle
+#print axioms Axiom.Paired.loss_risk
+#print axioms Axiom.Paired.shared_risk
+#print axioms Axiom.Paired.fixed_risk
+
+#print axioms Axiom.Paired.observed_law
+#print axioms Axiom.Paired.generated_checks
+#print axioms Axiom.Paired.generated_risk
+#print axioms Axiom.Paired.equal_cost
+
+#print axioms Axiom.Temporal.expectation_product
+#print axioms Axiom.Temporal.product_bound
+#print axioms Axiom.Temporal.markov
+#print axioms Axiom.Temporal.factor_nonneg
+#print axioms Axiom.Temporal.average_factor
+#print axioms Axiom.Temporal.product_test
+#print axioms Axiom.Temporal.directional_risk
+#print axioms Axiom.Temporal.integer_cut
+
+#print axioms Axiom.Temporal.unknown_count
+#print axioms Axiom.Temporal.hits_range
+#print axioms Axiom.Temporal.score_range
+#print axioms Axiom.Temporal.uniform_swap
+#print axioms Axiom.Temporal.single_role
+#print axioms Axiom.Temporal.other_role
+#print axioms Axiom.Temporal.expected_hits
+
+#print axioms Axiom.Temporal.mean_score
+#print axioms Axiom.Temporal.randomized_risk
+#print axioms Axiom.Temporal.phase_counterexample
+#print axioms Axiom.Temporal.opposite_factors
+#print axioms Axiom.Temporal.exclusive
+
+#print axioms Axiom.Epochs.epoch_spending
+#print axioms Axiom.Epochs.total_spending
+#print axioms Axiom.Epochs.local_risk
+#print axioms Axiom.Epochs.combined_risk
+
+#print axioms Axiom.Temporal.Phase.total_num
+#print axioms Axiom.Temporal.Phase.inv_total
+#print axioms Axiom.Temporal.Phase.inverse_step
+#print axioms Axiom.Temporal.Phase.mass_one
+#print axioms Axiom.Temporal.Phase.inverse_mean
+#print axioms Axiom.Temporal.Phase.inverse_decay
+#print axioms Axiom.Temporal.Phase.inverse_one
+#print axioms Axiom.Temporal.Phase.locked_failure
+
+#print axioms Axiom.Sequential.mass_one
+#print axioms Axiom.Sequential.mass_mono
+#print axioms Axiom.Sequential.capital_nonneg
+#print axioms Axiom.Sequential.one_step
+#print axioms Axiom.Sequential.crossing_bound
+#print axioms Axiom.Sequential.uniform_crossing
+#print axioms Axiom.Sequential.irreversible
+#print axioms Axiom.Sequential.first_crossed
+#print axioms Axiom.Sequential.stopping_risk
+#print axioms Axiom.Sequential.conditional_sign
+#print axioms Axiom.Sequential.randomized_stopping
+#print axioms Axiom.Sequential.scan_length
+#print axioms Axiom.Sequential.scan_products
+#print axioms Axiom.Sequential.compare_integer
+#print axioms Axiom.Sequential.scan_first
+#print axioms Axiom.Sequential.integer_stopping
+
+#print axioms Axiom.Sequential.Anticipation.kernel
+#print axioms Axiom.Sequential.Anticipation.inv_pos
+#print axioms Axiom.Sequential.Anticipation.mu_nonneg
+#print axioms Axiom.Sequential.Anticipation.inv_step
+#print axioms Axiom.Sequential.Anticipation.fourth_moment
+#print axioms Axiom.Sequential.Anticipation.down_step
+#print axioms Axiom.Sequential.Anticipation.no_hit
+#print axioms Axiom.Sequential.Anticipation.nonneg
+#print axioms Axiom.Sequential.Anticipation.cover
+#print axioms Axiom.Sequential.Anticipation.anticipating_failure
+
+#print axioms Axiom.Blind.same_records
+#print axioms Axiom.Blind.original_pair
+#print axioms Axiom.Blind.recognized_pair
+#print axioms Axiom.Blind.partial_pair
+#print axioms Axiom.Blind.hidden_difference
+#print axioms Axiom.Blind.normalized
+#print axioms Axiom.Blind.power_limit
+#print axioms Axiom.Blind.decision_limit
+#print axioms Axiom.Blind.signal_bounds
+#print axioms Axiom.Blind.difference_bounds
+#print axioms Axiom.Blind.signal_mean
+#print axioms Axiom.Blind.signal_sign
+#print axioms Axiom.Blind.unsupported
+#print axioms Axiom.Blind.veto
+#print axioms Axiom.Blind.released_risk
+#print axioms Axiom.Blind.inc_bounds
+#print axioms Axiom.Blind.component_nonneg
+#print axioms Axiom.Blind.paid
+#print axioms Axiom.Blind.fair
+#print axioms Axiom.Blind.fund_step
+#print axioms Axiom.Blind.alarm_bound
+#print axioms Axiom.Blind.false_alarm
+#print axioms Axiom.Blind.cut80
+#print axioms Axiom.Blind.high_iff
+#print axioms Axiom.Blind.watch_products
+#print axioms Axiom.Blind.watch_correct
+#print axioms Axiom.Blind.integer_alarm
+
+#print axioms Axiom.Recognition.floor_iff
+#print axioms Axiom.Recognition.expand_iff
+#print axioms Axiom.Recognition.reach_sound
+#print axioms Axiom.Recognition.reach_complete
+#print axioms Axiom.Recognition.expanded_valid
+#print axioms Axiom.Recognition.intersection_iff
+#print axioms Axiom.Recognition.cut_iff
+#print axioms Axiom.Recognition.projected_iff
+#print axioms Axiom.Recognition.monotone_readout
+#print axioms Axiom.Recognition.inside_segment
+#print axioms Axiom.Recognition.project_exact
+#print axioms Axiom.Recognition.sharp
+#print axioms Axiom.Recognition.nested
+#print axioms Axiom.Recognition.valid_report
+#print axioms Axiom.Recognition.allocation
+#print axioms Axiom.Recognition.tick_bound
+#print axioms Axiom.Recognition.on_coverage
+#print axioms Axiom.Recognition.channel_bound
+#print axioms Axiom.Recognition.simultaneous
+
+#print axioms Axiom.Challenge.decoy
+#print axioms Axiom.Challenge.signal
+#print axioms Axiom.Challenge.transfer_bound
+#print axioms Axiom.Challenge.rounded
+#print axioms Axiom.Challenge.model
+#print axioms Axiom.Challenge.aware_pair
+#print axioms Axiom.Challenge.false_transfer
+#print axioms Axiom.Challenge.tag_budget
+#print axioms Axiom.Challenge.source_budget
+#print axioms Axiom.Challenge.tag_side
+#print axioms Axiom.Challenge.tag_risk
+#print axioms Axiom.Challenge.source_risk
+#print axioms Axiom.Challenge.joint_risk

@@ -1,0 +1,1987 @@
+{
+  "toolchain": "leanprover/lean4:v4.37.1",
+  "mathlib": "58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf",
+  "dependencies": {
+    "Axiom.Covered.column": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Covered.unit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Covered.lift": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.cast_isum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.witness_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.spare_columns": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.realize": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.response_penalty": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.measured_penalty": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.reduced_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.dual_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Certificate.scale_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Certificate.nonempty": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Certificate.realizable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Certificate.enclosure": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Certificate.ordered": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Certificate.physical": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Certificate.sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Certificate.undecided_iff": [
+      "propext"
+    ],
+    "Axiom.finite_cover": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.false_decision_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.tail_inversion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.Pilot.valid": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.Pilot.feasible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.Pilot.possible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.Pilot.interval": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.Pilot.lowerExact": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.Pilot.upperExact": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.Pilot.decision0": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.Pilot.correct0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.Pilot.decision1": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.Pilot.correct1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.Pilot.decision2": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.Pilot.correct2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.Pilot.decision3": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.Pilot.correct3": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.Pilot.decision4": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.Pilot.correct4": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.Square.valid": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.Square.feasible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.Square.possible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.Square.interval": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.Square.lowerExact": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.Square.upperExact": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.Square.decision0": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.Square.correct0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.Tall.valid": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.Tall.feasible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.Tall.possible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.Tall.interval": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.Tall.lowerExact": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.Tall.upperExact": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.Tall.decision0": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.Tall.correct0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.Wide.valid": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.Wide.feasible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.Wide.possible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.Wide.interval": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.Wide.lowerExact": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.Wide.upperExact": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.Wide.decision0": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.Wide.correct0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.Edge.valid": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.Edge.feasible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.Edge.possible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.Edge.interval": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.Edge.lowerExact": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.Edge.upperExact": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.Edge.decision0": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.Edge.correct0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.Previous.valid": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.Previous.feasible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.Previous.possible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.Previous.interval": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.Previous.lowerExact": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.Previous.upperExact": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.Previous.decision0": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.Previous.correct0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.Reversal.valid": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.Reversal.feasible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.Reversal.possible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.Reversal.interval": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.Reversal.lowerExact": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.Reversal.upperExact": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.Reversal.decision0": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.Reversal.correct0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Adversarial.endpoint_ok": [
+      "propext"
+    ],
+    "Axiom.Adversarial.lower_equality": [
+      "propext"
+    ],
+    "Axiom.Adversarial.upper_equality": [
+      "propext"
+    ],
+    "Axiom.Adversarial.reject_zero_denominator": [
+      "propext"
+    ],
+    "Axiom.Adversarial.reject_zero_mass": [
+      "propext"
+    ],
+    "Axiom.Adversarial.reject_high_lower": [
+      "propext"
+    ],
+    "Axiom.Adversarial.reject_low_upper": [
+      "propext"
+    ],
+    "Axiom.Adversarial.reject_empty_support": [
+      "propext"
+    ],
+    "Axiom.Adversarial.reject_negative_multiplier": [
+      "propext"
+    ],
+    "Axiom.Adversarial.invisible_column": [
+      "propext"
+    ],
+    "Axiom.Adversarial.reject_impossible_column": [
+      "propext"
+    ],
+    "Axiom.Binomial.flip_mass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binomial.step_mass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binomial.block_step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binomial.block_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binomial.block_split": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binomial.total_mass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binomial.tail_block": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binomial.reflect_prefix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binomial.complement": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binomial.encloses_add": [
+      "propext"
+    ],
+    "Axiom.Binomial.encloses_take": [
+      "propext"
+    ],
+    "Axiom.Binomial.ceil_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binomial.encloses_step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binomial.mass_le_next_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binomial.omitted": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binomial.sweep_correct": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binomial.mode_spec": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binomial.estimate_correct": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binomial.series_correct": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binomial.upperSum_correct": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binomial.shorter_correct": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binomial.ratio_bound": [
+      "propext"
+    ],
+    "Axiom.Binomial.interior": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binomial.prob_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binomial.pmf_pascal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binomial.prob_pascal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binomial.prob_step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binomial.prob_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binomial.scale_pmf": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binomial.scale_prob": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binomial.full_tail": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binomial.empty_tail": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binomial.certain_tail": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binomial.check_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binomial.grid_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binomial.portable_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binomial.reflected": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binomial.marginal_tail": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binomial.endpoint_failure": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binomial.side_risk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binomial.both_sides": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binomial.fixed_design": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binomial.uniform_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binomial.Tests.cp_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binomial.Tests.zero_reject": [
+      "propext"
+    ],
+    "Axiom.Binomial.Tests.one_reject": [
+      "propext"
+    ],
+    "Axiom.Binomial.Tests.mode_tie": [
+      "propext"
+    ],
+    "Axiom.Binomial.Tests.early_accept": [
+      "propext"
+    ],
+    "Axiom.Binomial.Tests.early_reject": [
+      "propext"
+    ],
+    "Axiom.Binomial.Tests.reflected_equality": [
+      "propext"
+    ],
+    "Axiom.Binomial.Tests.direct_equality": [
+      "propext"
+    ],
+    "Axiom.Binomial.Tests.immediate_cut": [
+      "propext"
+    ],
+    "Axiom.Binomial.Tests.grid_neighbours": [
+      "propext"
+    ],
+    "Axiom.Examples.Stop.valid": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.Stop.feasible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.Stop.possible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.Stop.interval": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.Stop.lowerExact": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.Stop.upperExact": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.Stop.decision0": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.Stop.correct0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.RefineLo.valid": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.RefineLo.feasible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.RefineLo.possible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.RefineLo.interval": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.RefineLo.lowerExact": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.RefineLo.upperExact": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.RefineLo.decision0": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.RefineLo.correct0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.RefineHi.valid": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.RefineHi.feasible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.RefineHi.possible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.RefineHi.interval": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.RefineHi.lowerExact": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.RefineHi.upperExact": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.RefineHi.decision0": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.RefineHi.correct0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.WeightedM.valid": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.WeightedM.feasible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.WeightedM.possible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.WeightedM.interval": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.WeightedM.lowerExact": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.WeightedM.upperExact": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.WeightedM.decision0": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.WeightedM.correct0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.WeightedC.valid": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.WeightedC.feasible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.WeightedC.possible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.WeightedC.interval": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Examples.WeightedC.lowerExact": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.WeightedC.upperExact": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.WeightedC.decision0": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Axiom.Examples.WeightedC.correct0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Adaptive.event_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Adaptive.partition_weight": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Adaptive.part_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Adaptive.part_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Adaptive.given_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Adaptive.given_weight": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Adaptive.integrate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Adaptive.independent_constant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Adaptive.independent_map": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Adaptive.given_marginal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Adaptive.split_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Adaptive.split_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Adaptive.level_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Adaptive.share_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Adaptive.share_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Adaptive.perTail_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Adaptive.stream_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Adaptive.branch_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Adaptive.extreme_mass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Adaptive.exclusion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Adaptive.same_baseline": [
+      "propext"
+    ],
+    "Axiom.Adaptive.stream_mass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Adaptive.branch_mass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Adaptive.two_prefix_mass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Adaptive.on_good_event": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Adaptive.simultaneous": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Adaptive.adaptive_risk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Adaptive.best_dual": [
+      "propext"
+    ],
+    "Axiom.Adaptive.tighten_valid": [
+      "propext"
+    ],
+    "Axiom.Adaptive.intersection": [
+      "propext"
+    ],
+    "Axiom.Adaptive.same_box": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Adaptive.initial_units": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Adaptive.units_level": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Adaptive.allocation_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Adaptive.Controls.naive_reuse": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Adaptive.Controls.two_looks": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Adaptive.Controls.column_sizes": [
+      "propext"
+    ],
+    "Axiom.Adaptive.Controls.self_selection": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Generator.product_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Generator.product_total": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Generator.exchange_mass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Generator.separate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Generator.marginal_event": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Generator.independent_label": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Generator.hits_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Generator.hits_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Generator.untouched": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Generator.single_mass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Generator.missed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Generator.split_hits": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Generator.hits_law": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Generator.iid_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Generator.mask_invariant": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Generator.prefix_size": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Generator.prefix_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Generator.row_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Generator.row_total": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Generator.stream_total": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Generator.design_law": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Generator.stationary_risk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Generator.mixed_physical": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Generator.mixed_readout": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Generator.guards": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Generator.guarded_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Generator.guarded_risk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Generator.common_law_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Generator.mix_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Generator.identical_law": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Generator.protocol_pair": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Generator.guarded_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Paired.inside_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Paired.transfer_readout": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Paired.transfer_contrast": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Paired.identity_loss": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Paired.matched_pair": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Paired.loss_cover": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Paired.projection": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Paired.lower_cut": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Paired.upper_cut": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Paired.sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Paired.fixed_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Paired.rate_lt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Paired.spending": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Paired.control_spending": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Paired.stream_risk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Paired.transfer_principle": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Paired.loss_risk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Paired.shared_risk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Paired.fixed_risk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Paired.observed_law": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Paired.generated_checks": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Paired.generated_risk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Temporal.expectation_product": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Temporal.product_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Temporal.markov": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Temporal.factor_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Temporal.average_factor": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Temporal.product_test": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Temporal.directional_risk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Temporal.integer_cut": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Temporal.unknown_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Temporal.hits_range": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Temporal.score_range": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Temporal.uniform_swap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Temporal.single_role": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Temporal.other_role": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Temporal.expected_hits": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Temporal.mean_score": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Temporal.randomized_risk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Temporal.phase_counterexample": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Temporal.opposite_factors": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Temporal.exclusive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Epochs.epoch_spending": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Epochs.total_spending": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Epochs.local_risk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Epochs.combined_risk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Temporal.Phase.total_num": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Temporal.Phase.inv_total": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Temporal.Phase.inverse_step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Temporal.Phase.mass_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Temporal.Phase.inverse_mean": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Temporal.Phase.inverse_decay": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Temporal.Phase.inverse_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Temporal.Phase.locked_failure": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Sequential.mass_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Sequential.mass_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Sequential.capital_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Sequential.one_step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Sequential.crossing_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Sequential.uniform_crossing": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Sequential.irreversible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Sequential.first_crossed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Sequential.stopping_risk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Sequential.conditional_sign": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Sequential.randomized_stopping": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Sequential.scan_length": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Sequential.scan_products": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Sequential.compare_integer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Sequential.scan_first": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Sequential.integer_stopping": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Sequential.Anticipation.kernel": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Sequential.Anticipation.inv_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Sequential.Anticipation.mu_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Sequential.Anticipation.inv_step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Sequential.Anticipation.fourth_moment": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Sequential.Anticipation.down_step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Sequential.Anticipation.no_hit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Sequential.Anticipation.nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Sequential.Anticipation.cover": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Sequential.Anticipation.anticipating_failure": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Blind.same_records": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Blind.original_pair": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Blind.recognized_pair": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Blind.partial_pair": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Blind.hidden_difference": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Blind.normalized": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Blind.power_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Blind.decision_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Blind.signal_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Blind.difference_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Blind.signal_mean": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Blind.signal_sign": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Blind.unsupported": [
+      "propext"
+    ],
+    "Axiom.Blind.veto": [
+      "propext"
+    ],
+    "Axiom.Blind.released_risk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Blind.inc_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Blind.component_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Blind.paid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Blind.fair": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Blind.fund_step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Blind.alarm_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Blind.false_alarm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Blind.cut80": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Blind.high_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Blind.watch_products": [
+      "propext"
+    ],
+    "Axiom.Blind.watch_correct": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Blind.integer_alarm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Recognition.floor_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Recognition.expand_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Recognition.reach_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Recognition.reach_complete": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Recognition.expanded_valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Recognition.intersection_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Recognition.cut_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Recognition.projected_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Recognition.monotone_readout": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Recognition.inside_segment": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Recognition.project_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Recognition.sharp": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Recognition.nested": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Recognition.valid_report": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Recognition.allocation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Recognition.tick_bound": [
+      "propext"
+    ],
+    "Axiom.Recognition.on_coverage": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Recognition.channel_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Recognition.simultaneous": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Challenge.decoy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Challenge.signal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Challenge.transfer_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Challenge.rounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Challenge.model": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Challenge.aware_pair": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Challenge.false_transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Challenge.tag_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Challenge.source_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Challenge.tag_side": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Challenge.tag_risk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Challenge.source_risk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Challenge.joint_risk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binomial.downhill_next": [],
+    "Axiom.Adaptive.baseline_charge": [],
+    "Axiom.Adaptive.ticks_bounds": [],
+    "Axiom.Adaptive.Controls.symmetric": [],
+    "Axiom.Adaptive.Controls.weighted_measure": [],
+    "Axiom.Adaptive.Controls.weighted_calibrate": [],
+    "Axiom.Adaptive.Controls.balanced": [],
+    "Axiom.Adaptive.Controls.main_sizes": [],
+    "Axiom.Paired.equal_cost": []
+  },
+  "sha256_lf": {
+    "formal/Audit.lean": "9de143ed7126e9adc6dd7a23d56201184a9eaac2b9076b606b1e266c9d227e32",
+    "formal/Axiom/AdaptiveControls.lean": "5179199f46ac882cc43a09b27af7c79ae9f9e06a0590cc44e2929cf9ac37369f",
+    "formal/Axiom/AdaptiveRisk.lean": "73f186edc05aacccd21b09efce56f09cbe04a238ecefc9d96a187e5908534f18",
+    "formal/Axiom/Adversarial.lean": "fc4db69ca2ea5b50a82bdd782a686bee54cfbbf247ccac3603ea3e328f5bcdf6",
+    "formal/Axiom/Ambiguity.lean": "03d6d4176a1af917c634c56c7a5416c38f0e676e07fc8ea1490aca13493ab262",
+    "formal/Axiom/Anticipation.lean": "7454fb436a8b5bacea929df9fc9939afa5cf3223d1e1989b2aa747a69eb09b96",
+    "formal/Axiom/Binomial.lean": "0e1cbec200d8749bf1087ac57e7311d2b7b64390722d58d52411bf741bef80be",
+    "formal/Axiom/BinomialLaw.lean": "d0a1ee3b3db91e3fefc5c2dd7fca726a0ac8ecee618785a5645b37c28f1e4ca2",
+    "formal/Axiom/BlindAlarm.lean": "4b68a74d384ccb3f2b2aa74a1ad3c62d88a5662f6b86e72b0172df7cedd29bfb",
+    "formal/Axiom/BlindIdentity.lean": "b82ff01399c2bec04d0b9257558a6d306e615c4a6ccc351772737a7676d99839",
+    "formal/Axiom/BlindInteger.lean": "df60340a5dcfab44fb4eb10f701666d0166fda279d160b5816dea46e0a70fdaf",
+    "formal/Axiom/BlindSignal.lean": "09e86c30a7a6bf5f16a49e92e067231576401c138f6617fc60b2155d5cefd40f",
+    "formal/Axiom/Certificate.lean": "c30396f4747e62375400b8483bb2fadeab29689674b74dd100411f1f3b6ca53b",
+    "formal/Axiom/Challenge.lean": "109a8f28b91f51e0b4c4bceb21af99abc8836e34b328cb33a90449b4f4aebd59",
+    "formal/Axiom/ChallengeRisk.lean": "306ad6bd47fa8b488e2cf28193b9f5b51c20a7e7fd28b142bb93dbcda2b4051b",
+    "formal/Axiom/Coverage.lean": "fb403d00ed601f9ed62d31a4950c008a3a866f5375256196ae812d29249eabd9",
+    "formal/Axiom/Drift.lean": "196f045233d2b3634973f616f97080cf094c82ac73f49eaa62931d466fde6cda",
+    "formal/Axiom/Dual.lean": "4d6e4da22e42a6441f39f2c6b34c13234035f957a92229273a6537170937b24f",
+    "formal/Axiom/Epochs.lean": "bf3921b68cb429803e236049c4981a7a606f0b3186f3e0bec6c5d0947152e484",
+    "formal/Axiom/Examples.lean": "c9a60357bc2342629f153bbfee0381af28cc811ef438df27b89a24df0c78c4ec",
+    "formal/Axiom/Grid.lean": "e6a97321cc1dc355d37eac94c9d86346fee7638f1522c998a46b2f0808f3d4b8",
+    "formal/Axiom/Model.lean": "fcc66a8e75edabd7021833e6b55c12d79a52162a02250e0feabf769b368a9b58",
+    "formal/Axiom/Paired.lean": "ab79814a89e47db1e0950d14c2800d229448683a28760842e17e7406aab22cfc",
+    "formal/Axiom/PairedGenerator.lean": "2b726dc43579b78a8eea35a2f6eda8ca46298ff7ebbe68ca67ef028eb0bbe098",
+    "formal/Axiom/PairedRisk.lean": "55cf5a6f0cafeba62d13d5b7cfeb943063dc184e184752d3472ada3ff1c7fcfc",
+    "formal/Axiom/PhaseBound.lean": "7901ea31b25939265e816cb0c894ed8deef83a88cae5c5a3f8cdc78137ae8b2e",
+    "formal/Axiom/ProductLaw.lean": "99eff9e678650274c34402b42fb27f95e90cbd26590e04e0218c3b1a12612822",
+    "formal/Axiom/RandomSlots.lean": "deda6ce734aeec1d7b74121fc61b76f6403428f10ddfd467cdbc571d08abdaf0",
+    "formal/Axiom/RationalPlan.lean": "13c2e273911155362cfb1c15123d6f8a9d025ae0a7b05085080acbf859ad6ff1",
+    "formal/Axiom/Realize.lean": "ae7b937f24646ec4ea9f06305aa72074ecdf5af8c28f684e35cb8ef0d17b4a27",
+    "formal/Axiom/Recognition.lean": "70f6c4d6bbb0be64bd9e1face0b59f6fa639bc11edd37d84c25436f1eb1ee09e",
+    "formal/Axiom/RecognitionProjection.lean": "59fbef43baceaea248f4b67470d117a7f87e8efe3872a625b4a04afae8e8611a",
+    "formal/Axiom/RecognitionRisk.lean": "93104792dec5a3bfd7da811d25a15eb2549d9edd4d6252418f84ab3e9b1f1e80",
+    "formal/Axiom/Refinement.lean": "c09b42d6aeca1568e539becbabb421ceafeb3b544c4456b7e7b2435d980bc466",
+    "formal/Axiom/Risk.lean": "62c39beac047dfb86d714274338a7c75a00596d392300305496da7a0bff1891d",
+    "formal/Axiom/Sampling.lean": "12f17d42d8480d305c8d14396c20adb42f933b8cf506d0cad64d9ed38f2755fd",
+    "formal/Axiom/Sequential.lean": "c007b25996a7023324ca6f0f8e7099d2e77ca105d755ae45046fffda5f19dba2",
+    "formal/Axiom/SequentialInteger.lean": "5c64dcc14a334da64a53531b3bad93f7094058739a32ae8586e4e882e15e0eb8",
+    "formal/Axiom/SequentialRisk.lean": "5d03ef699409506df81452ac00f7c9e1562f6f0d4cebedadc1e1352b2221857e",
+    "formal/Axiom/Spending.lean": "43fe3f1e1df3713e349eb362a074b7f69ff4ad085cff3cd92f463a516727539e",
+    "formal/Axiom/Stationary.lean": "aa1d2d8409857e590307202559bacef34d38b4feeb65ba05d23c961e3c6932b3",
+    "formal/Axiom/Strata.lean": "8f3a4cf6d21c2de94cd0d3b5ad00b95f84aafa26578c3786f21de2054696ce65",
+    "formal/Axiom/Sweep.lean": "17eb145acd655d9185ef7ab5fd2be45346f2d17eff2c5743f011f236db670539",
+    "formal/Axiom/TailCheck.lean": "fd6033951d35eef296e0817ca9fe02c723ae8c2f78650195ae5d2054bb12ba95",
+    "formal/Axiom/TailExamples.lean": "33b9cb0eeb17fe157937066e37484d3c6c429d5154e2e4f7ed5c8394e48f150e",
+    "formal/Axiom/Temporal.lean": "343421ba3b421d42af1348a6a56128eb0f003f261ab81e396050437ea35267f8",
+    "formal/Axiom/TemporalRisk.lean": "582d47930a7499f53b6be1ba25d8262c6de74a15cde6757c0b77358df24c8972",
+    "formal/Axiom/TrialLaw.lean": "772039ef674d96f323fb419bc5f920181954280e5486a8ab39fe55f7f6271063",
+    "formal/Axiom/TwoPrefix.lean": "407d429caa7bc14f09d5f83b14d3899d0b04e12acd8728e7a9be3148a628bf7b",
+    "formal/Axiom.lean": "3a40a24c4e10fbd29e4720b0ee8ad997be9b5c929e4e306f7832878b14127d98",
+    "formal/CheckAdaptive.lean": "0e4211897bc8a52bb1aa8cfd122ba1f10eae98e57e839cc442e12f76d36013e2",
+    "formal/CheckBlind.lean": "4f31dffc4a389cb0173febd236b0e0e7c6507d93d12452f504aae9a733038661",
+    "formal/CheckChallenge.lean": "c23172f1c6baf54180a8e059a50d1363fc3701cdae5affdf70200044ab2f43db",
+    "formal/CheckRecognition.lean": "c96fa91f378f7d23a46c37389a6a0011f374a8e93da471d9874b571775203c41",
+    "formal/CheckSequential.lean": "d596c5d0fb7d2ad0b601b643bbe6c84db875d43bbdaa6e8f8956b9a64287ce96",
+    "formal/CheckTails.lean": "983cbeb7800953ee1fe1a94bfdaeb32792b9b629b3cb6b0e669c997dca5b91a7",
+    "formal/CheckTemporal.lean": "62876f01d6a26023ccbcf05e55329973a747df8441b0d9fcf3bdf984c06e44aa",
+    "formal/lean-toolchain": "8fb7c58358b1b6d48fcc33c9b1346e0b3e1e0fca517e1e3c0f8d36860b75c205",
+    "formal/lakefile.toml": "2507de2e6d5a6c0c1ce34adcf4a78bffeb5b9381ddc824afa8e5428ff466678b",
+    "formal/lake-manifest.json": "e2a149730c615e6ef7a08f7820138cf7fd42df958b26aff015b4ab0ab6585f7e",
+    "standalone/verify.py": "13c8ebf1a1c6372ae8de6f207abfd04e7718791656970c21f56e81a216610982",
+    "standalone/temporal.py": "d9512840ddf5af17876c267b3174a0439bb83243876e02a10f40ec97bb33921d",
+    "standalone/sequential.py": "60d649444863e0b6afcec34cc048b5ff9ff4a12471e52a3fc0b2d3ed1ef02ab3",
+    "standalone/blind.py": "d052ad599915054b611ed20a1bc5cf95285a9644512ff582a05fec3b67d51d08",
+    "standalone/recognition.py": "e30c19d44b75ae93776a0a242881148c2589b6cdf5a12d100e4afd8edf246c0e",
+    "standalone/challenge.py": "5f64fc696a769ac807954c4ab35e0bbecd81f86124e71211d417ef2cdc16f0b8",
+    "scripts/check_challenge.py": "3b036eb818daceda6a2311baf4cb0993149f9a86dc845ea195b86e9dbcbb25b7",
+    "results/formal/challenge.json": "bf8dd73c2773fb052ff13da30141bdb8b40de7ebb4533d393c243559a32c655b",
+    "results/challenge/replay.json": "fc7d6e1ae10e0cea4ad7f16529f53c04364408c636713d3b8735dc07d2d00b2d",
+    "results/challenge/bands.json": "767f93e77039c0cbc6b9fa21c8b8909ef9127d531839c27c8395840ab9ef0c0b",
+    "scripts/check_recognition.py": "059103abea3879b5af74131930f8da4ba4d85538e0dcce3f0144f0d4f4065337",
+    "results/formal/recognition.json": "d2df170868dd1a2c999f310da17e9da4aab1f3480007f1be660cbf112fec6338",
+    "results/recognition/replay.json": "c9dab5ec9702b6e5e7530b07c10cc6cc1610c54b52b176e258e83f4f30f2754e",
+    "results/recognition/bands.json": "adb1c0b53ee70d2b3160d6b63509b6e18ea8bf4b5f9e20cea133b528e74a5911",
+    "scripts/check_blind.py": "faa50130679415d771e9777bb8b1211d9135cd9c18c8980e094c07c0718cb7bf",
+    "results/formal/blind.json": "b7c85c8a2e10ba8bae56f1455b9bccc99fa75a48611f3ccd3e9bc2845a992742",
+    "results/blind/replay.json": "8153177059b7619fdafe5c89d405f787e2aacc25ae29cdd1216ec009455cfec6",
+    "scripts/check_sequential.py": "d474fad3b68ee7f7ae6f8480b8c84b112dc4fd9ef87499da11ba032406ff8892",
+    "results/formal/sequential.json": "44766fab636631730304de7d84a5c5ae25b8a064059c5cd4ae131610ba7369bc",
+    "results/sequential/replay.json": "f9ec8827a94489896922f9472f0be6331b0c84e351d097183b6a259f062084f2",
+    "scripts/check_temporal.py": "ec24388ea87e004abfcac670bce51ae66162aad89477ada805b4eab404b69441",
+    "results/formal/temporal.json": "03b2c88f4a383f3797b4593700fbf2818e17c58cc823a0cece1052beec1859ff",
+    "results/temporal/bands.json": "ca0dbca0ee2efbac03a5f107a2aba1337d5e988a536a461ff22436b4d9af761f",
+    "results/temporal/replay.json": "2692819e71ac4cdb5899172035a66e8f6aa247c0e7da8482c2ab016128e03128",
+    "standalone/controls.py": "eeacbbdf769b7e246f97f8ec2d2d8510077b31165ecb19d7982eff68d16fdaab",
+    "scripts/check_paired.py": "4217021891f9d0f4ca0128ec7f0dd03cb3c4a40c66963b568dfed1f91b992624",
+    "experiments/controls/evaluate.py": "7090fe899e8bac130f444f5fbe0c8e67446005a0cb3f23d8d4b938a721a40855",
+    "results/formal/paired.json": "d6d68b78f328685c1269dbadf13678f56ae943099d65755def1f8a55019c162b",
+    "scripts/formal.py": "8071b01dd63b6f3a4229c7e48208c083efc9617d14bb3b53b0837c879f92feb6",
+    "scripts/check_formal.py": "f75585a93180055933b5cb87553a3a702fe1186a76b481cdfd7a77ef9f9aadf7",
+    "scripts/check_tails.py": "4793bf389b5766dea53e9a5afca066d0928a0941bc41aa5242b1aa5dd659925f",
+    "scripts/check_adaptive.py": "34320922d9907745bb9712d333684bbdbb6deb5b8712021352dcc3fb3edf0ec0",
+    "results/formal/fixtures.json": "465f72dfab22adcac74b65d743b2b4dfb55e3649fe1183be8a9541f37dd7b853",
+    "results/formal/tails.json": "1808dcc24ce6ecd594f0fed8b1ee4e06ab7a16a963d9c64d7309dcf3d18cc6dc",
+    "results/formal/adaptive.json": "8ca59b88ba1b4f010fe1815eaae6fc2d0c2921b9b3435decc55ca15ddb76ae0d"
+  }
+}

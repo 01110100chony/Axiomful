@@ -1,0 +1,29 @@
+{
+  "tests": 3559,
+  "groups": {
+    "small": 2646,
+    "stress": 531,
+    "Pilot": 40,
+    "Square": 12,
+    "Tall": 18,
+    "Wide": 16,
+    "Edge": 12,
+    "Previous": 40,
+    "Reversal": 40,
+    "Stop": 40,
+    "RefineLo": 40,
+    "RefineHi": 40,
+    "WeightedM": 40,
+    "WeightedC": 40,
+    "large": 4
+  },
+  "routes": {
+    "boundary": 735,
+    "reject": 835,
+    "exact": 1344,
+    "accept": 645
+  },
+  "positive_count_equalities": 468,
+  "input_sha256": "b50b8c718da9d5ea9caa4abde7d6c998b67496d621c44d386a17adfe45c9fcaf",
+  "output_sha256": "16ee5d62e17e3c5424e1289cfe3efed0da0e907c27ae3a4afb7c724f796732de"
+}

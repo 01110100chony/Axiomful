@@ -1,0 +1,234 @@
+{
+  "Pilot": {
+    "source": "examples/certificate.json",
+    "file_sha256_lf": "743d0f7cafa7e29a8d1ef8d21e1233a02aa5910d81afc4f6c8561450e51f36a9",
+    "shape": [
+      4,
+      4
+    ],
+    "counts_sha256": "83100ce9fd0ebd9518d3c64c7e99b49e4364c387c14df1511f7e8828b878b0b4",
+    "proof_sha256": "d9922931d82c3c972f644a557b5b67c1f3ad0685b4509549db2a6bbfb9d32fec",
+    "lower": "594020759578359097/1342177280000000000",
+    "upper": "8506922757415531/16777216000000000",
+    "cases": [
+      [
+        "11/25",
+        "above"
+      ],
+      [
+        "9/20",
+        "inconclusive"
+      ],
+      [
+        "51/100",
+        "at_or_below"
+      ],
+      [
+        "594020759578359097/1342177280000000000",
+        "inconclusive"
+      ],
+      [
+        "8506922757415531/16777216000000000",
+        "at_or_below"
+      ]
+    ]
+  },
+  "Square": {
+    "source": "examples/formal/Square.json",
+    "file_sha256_lf": "99b19190ababc01540e3899e7804e673dde4020f7a4894d924d18dd8a069e9c3",
+    "shape": [
+      2,
+      2
+    ],
+    "counts_sha256": "881dc2b9638cd1990d0eba64aa1e5a82c1297a1423b5ff0359ea78d215bee952",
+    "proof_sha256": "b21b85ac88320904333b4da4d575767ff15b2ef7cccd8a88cfc52351b9131ec0",
+    "lower": "30836906204533/262144000000000",
+    "upper": "10603939330903207/16777216000000000",
+    "cases": [
+      [
+        "1/2",
+        "inconclusive"
+      ]
+    ]
+  },
+  "Tall": {
+    "source": "examples/formal/Tall.json",
+    "file_sha256_lf": "28d25cacea73e100d467f682f0c411a6fb8113f039d7b6463eb68e9ea151ea6b",
+    "shape": [
+      3,
+      2
+    ],
+    "counts_sha256": "f83daeaa922a8318e630c6562b83aeacfca9362a9ed07413866b8120ff6fac1c",
+    "proof_sha256": "de5e0e07be18668689d1a50e5c0001d729365ab620cc20da8889c6108ab95100",
+    "lower": "2514788321001471/8388608000000000",
+    "upper": "30484628311482829/41943040000000000",
+    "cases": [
+      [
+        "1/2",
+        "inconclusive"
+      ]
+    ]
+  },
+  "Wide": {
+    "source": "examples/formal/Wide.json",
+    "file_sha256_lf": "a7059029d8b49fc7535e0413828a1bcf9ed40f93d0347e630737c784f560b74c",
+    "shape": [
+      2,
+      3
+    ],
+    "counts_sha256": "34884850b601253208c83adf5c0195c3c0c45b3d850aaf250814bd54cc9bc4d6",
+    "proof_sha256": "3289cd51ca559817143cf6a4a5a53985fdd61f0fe7b1e463e0983eff1b67c00d",
+    "lower": "0",
+    "upper": "1",
+    "cases": [
+      [
+        "1/2",
+        "inconclusive"
+      ]
+    ]
+  },
+  "Edge": {
+    "source": "examples/formal/Edge.json",
+    "file_sha256_lf": "b43bba2d9dd83aa4e28e7222e2185ae1b3dbd8b2cad1dcf553944bbb5221c051",
+    "shape": [
+      2,
+      2
+    ],
+    "counts_sha256": "c396bdb68794ba71c5facb8144b67dd8a1b4488c385bde9c5a1f31f4946d4818",
+    "proof_sha256": "bf11ae8fb5a3a2a714443c4b67603ca9b981c2f5d9edff4a8d25a48d1ad3f4a3",
+    "lower": "0",
+    "upper": "1",
+    "cases": [
+      [
+        "1/2",
+        "inconclusive"
+      ]
+    ]
+  },
+  "Previous": {
+    "source": "examples/misspecification/helped-result.json",
+    "file_sha256_lf": "3eb11e47c77cf8ce2db3fc7d9a093e71e71cda334d5b7f728f0ac207cc0fe6ad",
+    "shape": [
+      4,
+      4
+    ],
+    "counts_sha256": "1d417d86821bbe84979ea1bad638bfb9dc3a9aa55386e9bdecc90f318c059c28",
+    "proof_sha256": "2fad6b977804fceb366ed6fc4136cdce06c190315619dc93e1eb9e54fff7a402",
+    "lower": "4973193868486151464970099/45035996273704960000000000",
+    "upper": "45141460017691798065052349/180143985094819840000000000",
+    "cases": [
+      [
+        "1/4",
+        "inconclusive"
+      ]
+    ]
+  },
+  "Reversal": {
+    "source": "examples/futures/override-result.json",
+    "file_sha256_lf": "f5760c33e8a261ae78320c8444c37cdcf266840385ba936af6af15ef26b4ed61",
+    "shape": [
+      4,
+      4
+    ],
+    "counts_sha256": "7641c583379ef3f7d0816f02ef63b73215b6e81d9cdc2e98e915cd5c2669366b",
+    "proof_sha256": "6b345101c7ee09dd25fd1becdcde769386cda9c552240279bca7cb470acf63e1",
+    "lower": "2337177269340693857125929/9007199254740992000000000",
+    "upper": "34971295320719937698446751/90071992547409920000000000",
+    "cases": [
+      [
+        "1/4",
+        "above"
+      ]
+    ]
+  },
+  "Stop": {
+    "source": "examples/triage/stop-plan.json",
+    "file_sha256_lf": "80595100a4544135ba97aa6817b9a5c48962ebea158a0be00df9102767b59d0e",
+    "shape": [
+      4,
+      4
+    ],
+    "counts_sha256": "83100ce9fd0ebd9518d3c64c7e99b49e4364c387c14df1511f7e8828b878b0b4",
+    "proof_sha256": "641865ed6d8f829bb2145e08acc2e4b8a943bbbc726e7087c6a8b5ab33c96f39",
+    "lower": "634681968153779446213097511/1441151880758558720000000000",
+    "upper": "1146760612785721429196849/2251799813685248000000000",
+    "cases": [
+      [
+        "2/5",
+        "above"
+      ]
+    ]
+  },
+  "RefineLo": {
+    "source": "examples/triage/lower-plan.json",
+    "file_sha256_lf": "3082849eba72fe4bc4499709332c4590126c8869cb01fd56ef3c40c067922935",
+    "shape": [
+      4,
+      4
+    ],
+    "counts_sha256": "83100ce9fd0ebd9518d3c64c7e99b49e4364c387c14df1511f7e8828b878b0b4",
+    "proof_sha256": "91671adcc0318813cdd09d23f4be3bf5ecf86e14f5937d33f3b8d015181cdf4f",
+    "lower": "255447084648160831553437136939/580035458618527988414794052915",
+    "upper": "1146760612785721429196849/2251799813685248000000000",
+    "cases": [
+      [
+        "2201995419871051/5000000000000000",
+        "above"
+      ]
+    ]
+  },
+  "RefineHi": {
+    "source": "examples/triage/upper-plan.json",
+    "file_sha256_lf": "c5fb9f10e637a71bfdc383dc7e3d22916389fc12e382a4eaf054b5073e7bf8d7",
+    "shape": [
+      4,
+      4
+    ],
+    "counts_sha256": "83100ce9fd0ebd9518d3c64c7e99b49e4364c387c14df1511f7e8828b878b0b4",
+    "proof_sha256": "dec000cf66800085a8d86ebcdb59f810df4d0f7ae0710e0f582e3508e4820c6c",
+    "lower": "634681968153779446213097511/1441151880758558720000000000",
+    "upper": "3994443571/7843561410",
+    "cases": [
+      [
+        "50926401441918464261/100000000000000000000",
+        "at_or_below"
+      ]
+    ]
+  },
+  "WeightedM": {
+    "source": "examples/protection/measure-result.json",
+    "file_sha256_lf": "a301fe74d9659180cbde3921db675e91201dd111238a1c6c6b7bdec516a54442",
+    "shape": [
+      4,
+      4
+    ],
+    "counts_sha256": "f6b471d32fc4e20e7c9d6256e64bcc4ae7e712820f5eaa10d89dbf62e1cf0c8f",
+    "proof_sha256": "b40372cbba777384ff33bc737b8a0277d4c3a37814a89159089334ddaf556932",
+    "lower": "319181260504675953046713297/720575940379279360000000000",
+    "upper": "11307671364254807922319249/22517998136852480000000000",
+    "cases": [
+      [
+        "9/20",
+        "inconclusive"
+      ]
+    ]
+  },
+  "WeightedC": {
+    "source": "examples/protection/calibrate-result.json",
+    "file_sha256_lf": "ecf2ee06a79922a769f8f78ce3847fc56e121c43ae58acd9dd578c7397af7833",
+    "shape": [
+      4,
+      4
+    ],
+    "counts_sha256": "b54f6f2f0f895c1bf54015238b488ebc52e0fb601417f55e200aaaa05ff8dc7f",
+    "proof_sha256": "daaeca8207b76cc15c0c0dc1a11f227d4521edca09e75b81bdac136058b312a0",
+    "lower": "318104037709509161189940867/720575940379279360000000000",
+    "upper": "1426632592203226437291964303/2882303761517117440000000000",
+    "cases": [
+      [
+        "9/20",
+        "inconclusive"
+      ]
+    ]
+  }
+}
