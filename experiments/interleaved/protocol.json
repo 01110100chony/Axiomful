@@ -1,0 +1,39 @@
+{
+  "roles": ["Q", "A", "B", "C", "D", "TC", "TD", "P"],
+  "totals": [2496, 416, 416, 416, 416, 320, 320, 320],
+  "total": 5120,
+  "replicates_per_cell_per_seed": 4096,
+  "seeds": [2143958071, 361840927],
+  "event_seed": 1294783452,
+  "family_alpha": "1/100",
+  "standard_x_percent": [40, 50, 52, 55, 60],
+  "stress_x_percent": [50, 55, 60],
+  "profiles": [
+    {"id": "clean", "visible": [100, 0], "ordinary": [100, 0], "route": [0, 0], "copy": [100, 100, 100]},
+    {"id": "biased", "visible": [100, 0], "ordinary": [100, 10], "route": [0, 0], "copy": [100, 100, 100]},
+    {"id": "quarter", "visible": [100, 0], "ordinary": [100, 10], "route": [25, 25], "copy": [98, 97, 95]},
+    {"id": "asymmetric", "visible": [100, 0], "ordinary": [100, 10], "route": [25, 75], "copy": [99, 97, 95]},
+    {"id": "weak_positive", "visible": [100, 0], "ordinary": [100, 10], "route": [25, 25], "copy": [50, 50, 50]},
+    {"id": "reversed", "visible": [10, 90], "ordinary": [8, 85], "route": [20, 40], "copy": [99, 98, 95]},
+    {"id": "phase_aware", "stress": "phase", "cue": 0},
+    {"id": "cue_25", "stress": "phase", "cue": 25},
+    {"id": "cue_50", "stress": "phase", "cue": 50},
+    {"id": "cue_75", "stress": "phase", "cue": 75},
+    {"id": "cue_100", "stress": "phase", "cue": 100},
+    {"id": "deferred", "stress": "deferred"},
+    {"id": "suppression", "stress": "suppression", "drop_match": 94}
+  ],
+  "stress_base": {"visible": [100, 0], "ordinary": [100, 10], "route": [100, 100], "copy": [100, 100, 100]},
+  "suppression_copy": [95, 95, 95],
+  "rational_rows": [0, 137, 4095],
+  "criteria": {
+    "supported_joint_upper_lt": "1/20",
+    "supported_under_upper_lt": "1/100",
+    "supported_paired_abs_net_lt": "1/100",
+    "biased_60_correct_lower_gt": "4/5",
+    "phase_aware_50_split_wrong_lower_gt": "3/4",
+    "phase_aware_50_interleaved_wrong_upper_lt": "1/100",
+    "cue_100_and_deferred_50_interleaved_wrong_lower_gt": "3/4",
+    "suppression_50_unsafe_wrong_lower_gt": "1/4"
+  }
+}
