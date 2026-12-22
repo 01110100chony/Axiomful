@@ -1,0 +1,191 @@
+{
+  "outside": {
+    "shard": "part_00",
+    "replica": 3,
+    "main": 8192,
+    "calibration": 12288,
+    "price": 1,
+    "conditional": "measure",
+    "direct": "measure",
+    "measure_ticks": null,
+    "budget": 16384,
+    "original_action": "measure",
+    "repeat_decisions": {
+      "measure": "inconclusive",
+      "calibrate": "inconclusive"
+    },
+    "decision": "inconclusive",
+    "paired_decisions": {
+      "measure": "inconclusive",
+      "calibrate": "inconclusive"
+    }
+  },
+  "loss": {
+    "shard": "part_00",
+    "replica": 17,
+    "main": 8960,
+    "calibration": 11520,
+    "price": 2,
+    "conditional": "calibrate",
+    "direct": "measure",
+    "measure_ticks": 492617345810,
+    "budget": 16384,
+    "original_action": "measure",
+    "repeat_decisions": {
+      "measure": "above",
+      "calibrate": "inconclusive"
+    },
+    "decision": "above",
+    "paired_decisions": {
+      "measure": "above",
+      "calibrate": "inconclusive"
+    }
+  },
+  "strong-tie": {
+    "shard": "part_00",
+    "replica": 25,
+    "main": 8960,
+    "calibration": 11520,
+    "price": 1,
+    "conditional": "calibrate",
+    "direct": "calibrate",
+    "measure_ticks": 260232039152,
+    "budget": 16384,
+    "original_action": "calibrate",
+    "repeat_decisions": {
+      "measure": "at_or_below",
+      "calibrate": "at_or_below"
+    },
+    "decision": "at_or_below",
+    "paired_decisions": {
+      "measure": "at_or_below",
+      "calibrate": "at_or_below"
+    }
+  },
+  "strong-calibrate": {
+    "shard": "part_00",
+    "replica": 50,
+    "main": 8960,
+    "calibration": 11520,
+    "price": 1,
+    "conditional": "calibrate",
+    "direct": "calibrate",
+    "measure_ticks": 242747628370,
+    "budget": 16384,
+    "original_action": "calibrate",
+    "repeat_decisions": {
+      "measure": "inconclusive",
+      "calibrate": "at_or_below"
+    },
+    "decision": "at_or_below",
+    "paired_decisions": {
+      "measure": "inconclusive",
+      "calibrate": "at_or_below"
+    }
+  },
+  "transfer": {
+    "shard": "part_00",
+    "replica": 61,
+    "main": 8192,
+    "calibration": 12288,
+    "price": 2,
+    "conditional": "measure",
+    "direct": "measure",
+    "measure_ticks": 573024315833,
+    "budget": 16384,
+    "original_action": "measure",
+    "repeat_decisions": {
+      "measure": "at_or_below",
+      "calibrate": "inconclusive"
+    },
+    "decision": "at_or_below",
+    "paired_decisions": {
+      "measure": "at_or_below",
+      "calibrate": "inconclusive"
+    }
+  },
+  "confident-error": {
+    "shard": "part_00",
+    "replica": 102,
+    "main": 8192,
+    "calibration": 12288,
+    "price": 1,
+    "conditional": "calibrate",
+    "direct": "calibrate",
+    "measure_ticks": 314992283380,
+    "budget": 16384,
+    "original_action": "calibrate",
+    "repeat_decisions": {
+      "measure": "at_or_below",
+      "calibrate": "at_or_below"
+    },
+    "decision": "inconclusive",
+    "paired_decisions": {
+      "measure": "at_or_below",
+      "calibrate": "inconclusive"
+    }
+  },
+  "strong-measure": {
+    "shard": "part_00",
+    "replica": 290,
+    "main": 8192,
+    "calibration": 12288,
+    "price": 2,
+    "conditional": "measure",
+    "direct": "measure",
+    "measure_ticks": 761555352264,
+    "budget": 16384,
+    "original_action": "measure",
+    "repeat_decisions": {
+      "measure": "at_or_below",
+      "calibrate": "inconclusive"
+    },
+    "decision": "at_or_below",
+    "paired_decisions": {
+      "measure": "at_or_below",
+      "calibrate": "inconclusive"
+    }
+  },
+  "gain": {
+    "shard": "part_01",
+    "replica": 31,
+    "main": 8192,
+    "calibration": 12288,
+    "price": 1,
+    "conditional": "measure",
+    "direct": "measure",
+    "measure_ticks": 602267456588,
+    "budget": 16384,
+    "original_action": "calibrate",
+    "repeat_decisions": {
+      "measure": "at_or_below",
+      "calibrate": "at_or_below"
+    },
+    "decision": "inconclusive",
+    "paired_decisions": {
+      "measure": "at_or_below",
+      "calibrate": "inconclusive"
+    }
+  },
+  "reversal": {
+    "shard": "part_01",
+    "replica": 119,
+    "main": 8960,
+    "calibration": 11520,
+    "price": 1,
+    "conditional": "calibrate",
+    "direct": "calibrate",
+    "measure_ticks": 240445376274,
+    "budget": 16384,
+    "original_action": "calibrate",
+    "repeat_decisions": {
+      "measure": "inconclusive",
+      "calibrate": "above"
+    },
+    "decision": "inconclusive",
+    "paired_decisions": {
+      "measure": "above",
+      "calibrate": "inconclusive"
+    }
+  }
+}

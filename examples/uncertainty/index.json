@@ -1,0 +1,303 @@
+{
+  "protected-win": {
+    "shard": "part_00",
+    "replica": 19,
+    "decision": "above",
+    "baseline": {
+      "plan_sha256": "500dca5cd0e1269108b48d156360fb7305df40ed4524ca2ccb2a0c9ee7fe5369",
+      "binding_action": "calibrate",
+      "budget": 20480,
+      "price": 1,
+      "baseline_decision": "inconclusive",
+      "pending": true,
+      "actions": {
+        "triage": "calibrate",
+        "measure": "measure",
+        "calibrate": "calibrate",
+        "selective": "calibrate",
+        "score_only": "calibrate",
+        "flip_alert": "measure"
+      },
+      "scope": "Synthetic error estimates only. The verified triage action remains binding.",
+      "projected_side": "lower",
+      "selected_and_other_sd": [
+        0.002964455297,
+        0.005687176985
+      ],
+      "rank_reversal_proxy": 0.454637168534,
+      "neutral_fallback": false,
+      "estimated_loss_percent": 17.0544,
+      "estimated_loss_given_exclusive_percent": 39.8276,
+      "alert_threshold_percent": 15.2332806215,
+      "alert": true,
+      "intervention": false,
+      "score_only_loss_percent": 18.1092
+    },
+    "first": {
+      "measure": "inconclusive",
+      "calibrate": "above"
+    },
+    "repeat": {
+      "measure": "above",
+      "calibrate": "above"
+    }
+  },
+  "matched": {
+    "shard": "part_00",
+    "replica": 29,
+    "decision": "inconclusive",
+    "baseline": {
+      "plan_sha256": "905e828926a4cd96a864542dd328928d179cdf7794ec414f3f292c871113b0f5",
+      "binding_action": "calibrate",
+      "budget": 12288,
+      "price": 1,
+      "baseline_decision": "inconclusive",
+      "pending": true,
+      "actions": {
+        "triage": "calibrate",
+        "measure": "measure",
+        "calibrate": "calibrate",
+        "selective": "calibrate",
+        "score_only": "calibrate",
+        "flip_alert": "calibrate"
+      },
+      "scope": "Synthetic error estimates only. The verified triage action remains binding.",
+      "projected_side": "lower",
+      "selected_and_other_sd": [
+        0.00592182115,
+        0.006136842356
+      ],
+      "rank_reversal_proxy": 0.237262953172,
+      "neutral_fallback": false,
+      "estimated_loss_percent": 0.1153,
+      "estimated_loss_given_exclusive_percent": 12.5891,
+      "alert_threshold_percent": 15.2332806215,
+      "alert": false,
+      "intervention": false,
+      "score_only_loss_percent": 0.1104
+    },
+    "first": {
+      "measure": "inconclusive",
+      "calibrate": "inconclusive"
+    },
+    "repeat": {
+      "measure": "inconclusive",
+      "calibrate": "inconclusive"
+    }
+  },
+  "missed": {
+    "shard": "part_00",
+    "replica": 57,
+    "decision": "inconclusive",
+    "baseline": {
+      "plan_sha256": "acbdf81a0f4add057937d3e4ae2836e7451c5ca9eafb09093ee0670191ab65b5",
+      "binding_action": "calibrate",
+      "budget": 20480,
+      "price": 1,
+      "baseline_decision": "inconclusive",
+      "pending": true,
+      "actions": {
+        "triage": "calibrate",
+        "measure": "measure",
+        "calibrate": "calibrate",
+        "selective": "calibrate",
+        "score_only": "calibrate",
+        "flip_alert": "calibrate"
+      },
+      "scope": "Synthetic error estimates only. The verified triage action remains binding.",
+      "projected_side": "lower",
+      "selected_and_other_sd": [
+        0.00772802892,
+        0.007627118539
+      ],
+      "rank_reversal_proxy": 0.282953888718,
+      "neutral_fallback": false,
+      "estimated_loss_percent": 13.8549,
+      "estimated_loss_given_exclusive_percent": 25.3765,
+      "alert_threshold_percent": 15.2332806215,
+      "alert": false,
+      "intervention": false,
+      "score_only_loss_percent": 13.5216
+    },
+    "first": {
+      "measure": "above",
+      "calibrate": "inconclusive"
+    },
+    "repeat": {
+      "measure": "above",
+      "calibrate": "inconclusive"
+    }
+  },
+  "repeated-loss": {
+    "shard": "part_00",
+    "replica": 90,
+    "decision": "inconclusive",
+    "baseline": {
+      "plan_sha256": "078b3149c1784672970ec43dcf410bb23e498d75c5fea961556c03053355c1a7",
+      "binding_action": "measure",
+      "budget": 16384,
+      "price": "8/5",
+      "baseline_decision": "inconclusive",
+      "pending": true,
+      "actions": {
+        "triage": "measure",
+        "measure": "measure",
+        "calibrate": "calibrate",
+        "selective": "measure",
+        "score_only": "measure",
+        "flip_alert": "calibrate"
+      },
+      "scope": "Synthetic error estimates only. The verified triage action remains binding.",
+      "projected_side": "lower",
+      "selected_and_other_sd": [
+        0.00717847326,
+        0.004641422174
+      ],
+      "rank_reversal_proxy": 0.443997947067,
+      "neutral_fallback": false,
+      "estimated_loss_percent": 22.6213,
+      "estimated_loss_given_exclusive_percent": 42.2304,
+      "alert_threshold_percent": 15.2332806215,
+      "alert": true,
+      "intervention": false,
+      "score_only_loss_percent": 22.4243
+    },
+    "first": {
+      "measure": "inconclusive",
+      "calibrate": "above"
+    },
+    "repeat": {
+      "measure": "inconclusive",
+      "calibrate": "above"
+    }
+  },
+  "reversal": {
+    "shard": "part_00",
+    "replica": 177,
+    "decision": "at_or_below",
+    "baseline": {
+      "plan_sha256": "1d3913c610e7095ed8cc5c45bd8b4a3adf56a215bb15f198776ce5c86517e2b2",
+      "binding_action": "measure",
+      "budget": 12288,
+      "price": "4/3",
+      "baseline_decision": "inconclusive",
+      "pending": true,
+      "actions": {
+        "triage": "measure",
+        "measure": "measure",
+        "calibrate": "calibrate",
+        "selective": "measure",
+        "score_only": "measure",
+        "flip_alert": "measure"
+      },
+      "scope": "Synthetic error estimates only. The verified triage action remains binding.",
+      "projected_side": "upper",
+      "selected_and_other_sd": [
+        0.005673814876,
+        0.003652900573
+      ],
+      "rank_reversal_proxy": 0.368602300208,
+      "neutral_fallback": false,
+      "estimated_loss_percent": 14.1199,
+      "estimated_loss_given_exclusive_percent": 31.1316,
+      "alert_threshold_percent": 15.2332806215,
+      "alert": false,
+      "intervention": false,
+      "score_only_loss_percent": 14.1759
+    },
+    "first": {
+      "measure": "at_or_below",
+      "calibrate": "inconclusive"
+    },
+    "repeat": {
+      "measure": "inconclusive",
+      "calibrate": "at_or_below"
+    }
+  },
+  "hurt": {
+    "shard": "part_01",
+    "replica": 189,
+    "decision": "at_or_below",
+    "baseline": {
+      "plan_sha256": "5a6e43d5e5e01fe9439b4e67a511f19e00cf8a06ef9df453276bc8ab7642fbf3",
+      "binding_action": "measure",
+      "budget": 16384,
+      "price": "8/5",
+      "baseline_decision": "inconclusive",
+      "pending": true,
+      "actions": {
+        "triage": "measure",
+        "measure": "measure",
+        "calibrate": "calibrate",
+        "selective": "calibrate",
+        "score_only": "measure",
+        "flip_alert": "measure"
+      },
+      "scope": "Synthetic error estimates only. The verified triage action remains binding.",
+      "projected_side": "upper",
+      "selected_and_other_sd": [
+        0.006101109017,
+        0.004329225807
+      ],
+      "rank_reversal_proxy": 0.373866691773,
+      "neutral_fallback": false,
+      "estimated_loss_percent": 14.5121,
+      "estimated_loss_given_exclusive_percent": 50.1679,
+      "alert_threshold_percent": 15.2332806215,
+      "alert": false,
+      "intervention": true,
+      "score_only_loss_percent": 14.0516
+    },
+    "first": {
+      "measure": "at_or_below",
+      "calibrate": "inconclusive"
+    },
+    "repeat": {
+      "measure": "at_or_below",
+      "calibrate": "at_or_below"
+    }
+  },
+  "helped": {
+    "shard": "part_06",
+    "replica": 122,
+    "decision": "inconclusive",
+    "baseline": {
+      "plan_sha256": "4a0b816b6140986e7322da75b86f42c0dabcb9d512dfc11f4b091069937b8d05",
+      "binding_action": "measure",
+      "budget": 20480,
+      "price": "8/5",
+      "baseline_decision": "inconclusive",
+      "pending": true,
+      "actions": {
+        "triage": "measure",
+        "measure": "measure",
+        "calibrate": "calibrate",
+        "selective": "calibrate",
+        "score_only": "calibrate",
+        "flip_alert": "calibrate"
+      },
+      "scope": "Synthetic error estimates only. The verified triage action remains binding.",
+      "projected_side": "upper",
+      "selected_and_other_sd": [
+        0.009728554966,
+        0.009262104036
+      ],
+      "rank_reversal_proxy": 0.438178000076,
+      "neutral_fallback": false,
+      "estimated_loss_percent": 21.8938,
+      "estimated_loss_given_exclusive_percent": 50.2511,
+      "alert_threshold_percent": 15.2332806215,
+      "alert": true,
+      "intervention": true,
+      "score_only_loss_percent": 22.5969
+    },
+    "first": {
+      "measure": "inconclusive",
+      "calibrate": "at_or_below"
+    },
+    "repeat": {
+      "measure": "at_or_below",
+      "calibrate": "at_or_below"
+    }
+  }
+}

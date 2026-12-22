@@ -1,0 +1,158 @@
+{
+  "low-tie": {
+    "shard": "part_00",
+    "replica": 0,
+    "main": 8960,
+    "calibration": 11520,
+    "forecast": {
+      "bin": 0,
+      "discordance": "16/2453",
+      "measure_given_discordance": "1/7",
+      "expected_gain": "-80/17171",
+      "risk": "low",
+      "unrestricted": "calibrate",
+      "gated": "calibrate"
+    },
+    "budget": 16384,
+    "original_action": "calibrate",
+    "repeat_decisions": {
+      "measure": "inconclusive",
+      "calibrate": "inconclusive"
+    },
+    "decision": "inconclusive",
+    "paired_decisions": {
+      "measure": "inconclusive",
+      "calibrate": "inconclusive"
+    }
+  },
+  "repeat-measure": {
+    "shard": "part_00",
+    "replica": 27,
+    "main": 8192,
+    "calibration": 12288,
+    "forecast": {
+      "bin": 2,
+      "discordance": "127/328",
+      "measure_given_discordance": "22/41",
+      "expected_gain": "381/13448",
+      "risk": "high",
+      "unrestricted": "measure",
+      "gated": "measure"
+    },
+    "budget": 16384,
+    "original_action": "measure",
+    "repeat_decisions": {
+      "measure": "above",
+      "calibrate": "inconclusive"
+    },
+    "decision": "above",
+    "paired_decisions": {
+      "measure": "above",
+      "calibrate": "inconclusive"
+    }
+  },
+  "repeat-calibrate": {
+    "shard": "part_00",
+    "replica": 32,
+    "main": 8960,
+    "calibration": 11520,
+    "forecast": {
+      "bin": 4,
+      "discordance": "145/352",
+      "measure_given_discordance": "21/65",
+      "expected_gain": "-667/4576",
+      "risk": "high",
+      "unrestricted": "calibrate",
+      "gated": "calibrate"
+    },
+    "budget": 16384,
+    "original_action": "calibrate",
+    "repeat_decisions": {
+      "measure": "inconclusive",
+      "calibrate": "above"
+    },
+    "decision": "above",
+    "paired_decisions": {
+      "measure": "inconclusive",
+      "calibrate": "above"
+    }
+  },
+  "reversal": {
+    "shard": "part_00",
+    "replica": 221,
+    "main": 8192,
+    "calibration": 12288,
+    "forecast": {
+      "bin": 1,
+      "discordance": "19/110",
+      "measure_given_discordance": "29/38",
+      "expected_gain": "1/11",
+      "risk": "low",
+      "unrestricted": "measure",
+      "gated": "measure"
+    },
+    "budget": 16384,
+    "original_action": "measure",
+    "repeat_decisions": {
+      "measure": "inconclusive",
+      "calibrate": "at_or_below"
+    },
+    "decision": "at_or_below",
+    "paired_decisions": {
+      "measure": "at_or_below",
+      "calibrate": "inconclusive"
+    }
+  },
+  "gain": {
+    "shard": "part_01",
+    "replica": 18,
+    "main": 8192,
+    "calibration": 12288,
+    "forecast": {
+      "bin": 2,
+      "discordance": "127/328",
+      "measure_given_discordance": "17/30",
+      "expected_gain": "127/2460",
+      "risk": "high",
+      "unrestricted": "measure",
+      "gated": "measure"
+    },
+    "budget": 16384,
+    "original_action": "calibrate",
+    "repeat_decisions": {
+      "measure": "inconclusive",
+      "calibrate": "at_or_below"
+    },
+    "decision": "inconclusive",
+    "paired_decisions": {
+      "measure": "at_or_below",
+      "calibrate": "inconclusive"
+    }
+  },
+  "loss": {
+    "shard": "part_01",
+    "replica": 223,
+    "main": 8192,
+    "calibration": 12288,
+    "forecast": {
+      "bin": 2,
+      "discordance": "127/328",
+      "measure_given_discordance": "17/30",
+      "expected_gain": "127/2460",
+      "risk": "high",
+      "unrestricted": "measure",
+      "gated": "measure"
+    },
+    "budget": 16384,
+    "original_action": "calibrate",
+    "repeat_decisions": {
+      "measure": "inconclusive",
+      "calibrate": "at_or_below"
+    },
+    "decision": "at_or_below",
+    "paired_decisions": {
+      "measure": "inconclusive",
+      "calibrate": "at_or_below"
+    }
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "ambiguous": {
+    "shard": "part_00",
+    "replica": 1,
+    "main": 8192,
+    "calibration": 12288,
+    "diagnostic": {
+      "row": 2,
+      "masses": [
+        "363573429/502675267",
+        "0",
+        "1940985/26456593",
+        "102223123/502675267"
+      ],
+      "leakage": "2061137265/27091551232",
+      "shift": "-608543695/27091551232",
+      "residual": "-417/8192",
+      "leakage_bounds": [
+        "73743795565399813/1250000000000000000",
+        "7446202729003928509/50000000000000000000"
+      ],
+      "shift_bounds": [
+        "-6935570931037088123/150000000000000000000",
+        "229473707570521189/6250000000000000000"
+      ],
+      "sign": "unresolved"
+    },
+    "truth": {
+      "leakage": "5159/62500",
+      "shift": "-1341/62500"
+    },
+    "budget": 16384,
+    "weighted_action": "calibrate",
+    "original_action": "calibrate",
+    "base_action": "calibrate",
+    "augmented_action": "calibrate",
+    "decision": "at_or_below",
+    "paired_decisions": {
+      "measure": "at_or_below",
+      "calibrate": "at_or_below"
+    }
+  },
+  "positive": {
+    "shard": "part_00",
+    "replica": 12,
+    "main": 8192,
+    "calibration": 12288,
+    "diagnostic": {
+      "row": 0,
+      "masses": [
+        "9908832711/72218409800",
+        "43168225079/72218409800",
+        "1310219263/18054602450",
+        "6950237479/36109204900"
+      ],
+      "leakage": "10712824612187/73951651635200",
+      "shift": "3585077020387/73951651635200",
+      "residual": "137/24576",
+      "leakage_bounds": [
+        "11177627485537662671/100000000000000000000",
+        "18353113407668568239/100000000000000000000"
+      ],
+      "shift_bounds": [
+        "1932388099222238749/75000000000000000000",
+        "3837099881344627189/50000000000000000000"
+      ],
+      "sign": "positive"
+    },
+    "truth": {
+      "leakage": "436/3125",
+      "shift": "433/9375"
+    },
+    "budget": 16384,
+    "weighted_action": "calibrate",
+    "original_action": "calibrate",
+    "base_action": "calibrate",
+    "augmented_action": "calibrate",
+    "decision": "at_or_below",
+    "paired_decisions": {
+      "measure": "at_or_below",
+      "calibrate": "at_or_below"
+    }
+  },
+  "gain": {
+    "shard": "part_00",
+    "replica": 22,
+    "main": 8960,
+    "calibration": 11520,
+    "diagnostic": {
+      "row": 2,
+      "masses": [
+        "6656645481/22274882476",
+        "455726497/1012494658",
+        "916650745/11137441238",
+        "341722961/2024989316"
+      ],
+      "leakage": "53994162457/485997435840",
+      "shift": "3477041641/647996581120",
+      "residual": "-821/16128",
+      "leakage_bounds": [
+        "3096064346261707033/50000000000000000000",
+        "3270609639697752911/20000000000000000000"
+      ],
+      "shift_bounds": [
+        "-175339174167248681/3750000000000000000",
+        "3054962437514750351/60000000000000000000"
+      ],
+      "sign": "unresolved"
+    },
+    "truth": {
+      "leakage": "5893/50000",
+      "shift": "249/25000"
+    },
+    "budget": 16384,
+    "weighted_action": "calibrate",
+    "original_action": "calibrate",
+    "base_action": "measure",
+    "augmented_action": "calibrate",
+    "decision": "at_or_below",
+    "paired_decisions": {
+      "measure": "inconclusive",
+      "calibrate": "at_or_below"
+    }
+  },
+  "negative": {
+    "shard": "part_00",
+    "replica": 44,
+    "main": 8960,
+    "calibration": 11520,
+    "diagnostic": {
+      "row": 3,
+      "masses": [
+        "14497910091/22358041900",
+        "12655715697/156506293300",
+        "3151570867/39126573325",
+        "14879461749/78253146650"
+      ],
+      "leakage": "1060836170461/18780755196000",
+      "shift": "-125698904963/1690267967640",
+      "residual": "-9251/80640",
+      "leakage_bounds": [
+        "1157200719320704059/50000000000000000000",
+        "1920327187284364257/20000000000000000000"
+      ],
+      "shift_bounds": [
+        "-7919089290170047471/75000000000000000000",
+        "-4811402396900059683/100000000000000000000"
+      ],
+      "sign": "negative"
+    },
+    "truth": {
+      "leakage": "251/5000",
+      "shift": "-1087/15000"
+    },
+    "budget": 16384,
+    "weighted_action": "calibrate",
+    "original_action": "calibrate",
+    "base_action": "calibrate",
+    "augmented_action": "calibrate",
+    "decision": "at_or_below",
+    "paired_decisions": {
+      "measure": "at_or_below",
+      "calibrate": "at_or_below"
+    }
+  },
+  "loss": {
+    "shard": "part_04",
+    "replica": 241,
+    "main": 8192,
+    "calibration": 12288,
+    "diagnostic": {
+      "row": 2,
+      "masses": [
+        "3364886183/36195119976",
+        "6374535981/12065039992",
+        "2960036483/36195119976",
+        "10746589367/36195119976"
+      ],
+      "leakage": "3488110716383/27797852141568",
+      "shift": "3695023007155/83393556424704",
+      "residual": "121/1536",
+      "leakage_bounds": [
+        "4758022202902727277/50000000000000000000",
+        "8053950896034238369/50000000000000000000"
+      ],
+      "shift_bounds": [
+        "1786309616844135553/75000000000000000000",
+        "20892229751441866327/300000000000000000000"
+      ],
+      "sign": "positive"
+    },
+    "truth": {
+      "leakage": "6447/50000",
+      "shift": "7091/150000"
+    },
+    "budget": 16384,
+    "weighted_action": "measure",
+    "original_action": "measure",
+    "base_action": "measure",
+    "augmented_action": "calibrate",
+    "decision": "above",
+    "paired_decisions": {
+      "measure": "above",
+      "calibrate": "inconclusive"
+    }
+  }
+}

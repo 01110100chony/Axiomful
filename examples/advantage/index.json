@@ -1,0 +1,50 @@
+{
+  "calibrate": {
+    "shard": "validation_00",
+    "replica": 1,
+    "group": "2_0_high",
+    "advantage": "calibrate",
+    "original_action": "calibrate",
+    "decision": "above",
+    "paired_decisions": {
+      "measure": "inconclusive",
+      "calibrate": "above"
+    }
+  },
+  "measure": {
+    "shard": "validation_00",
+    "replica": 10,
+    "group": "0_1_high",
+    "advantage": "measure",
+    "original_action": "measure",
+    "decision": "above",
+    "paired_decisions": {
+      "measure": "above",
+      "calibrate": "inconclusive"
+    }
+  },
+  "unresolved": {
+    "shard": "validation_00",
+    "replica": 26,
+    "group": "1_0_high",
+    "advantage": "unresolved",
+    "original_action": "measure",
+    "decision": "inconclusive",
+    "paired_decisions": {
+      "measure": "inconclusive",
+      "calibrate": "inconclusive"
+    }
+  },
+  "exception": {
+    "shard": "validation_00",
+    "replica": 221,
+    "group": "0_1_low",
+    "advantage": "measure",
+    "original_action": "measure",
+    "decision": "inconclusive",
+    "paired_decisions": {
+      "measure": "inconclusive",
+      "calibrate": "at_or_below"
+    }
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "switch": {
+    "shard": "part_00",
+    "replica": 15,
+    "price": "4/3",
+    "action": "calibrate",
+    "decision": "above",
+    "predictions": {
+      "actions": {
+        "case_price": "calibrate",
+        "case": "calibrate",
+        "shift": "calibrate",
+        "price": "measure",
+        "triage": "calibrate",
+        "legacy": "calibrate",
+        "measure": "measure",
+        "calibrate": "calibrate"
+      },
+      "probabilities": {
+        "triage": 395712784903,
+        "legacy": 292624325124,
+        "price": 594148285637,
+        "case_price": 341152807780,
+        "case": 342504823340,
+        "shift": 415798426037
+      },
+      "middle": true
+    },
+    "outcomes": [
+      {
+        "measure": "inconclusive",
+        "8/5": "inconclusive",
+        "4/3": "above",
+        "16/15": "above"
+      },
+      {
+        "measure": "inconclusive",
+        "8/5": "inconclusive",
+        "4/3": "above",
+        "16/15": "above"
+      }
+    ]
+  },
+  "loss": {
+    "shard": "part_00",
+    "replica": 52,
+    "price": "4/3",
+    "action": "calibrate",
+    "decision": "above",
+    "predictions": {
+      "actions": {
+        "case_price": "measure",
+        "case": "measure",
+        "shift": "measure",
+        "price": "measure",
+        "triage": "calibrate",
+        "legacy": "calibrate",
+        "measure": "measure",
+        "calibrate": "calibrate"
+      },
+      "probabilities": {
+        "triage": 499284243105,
+        "legacy": 423915660386,
+        "price": 594148285637,
+        "case_price": 506541412379,
+        "case": 508593344213,
+        "shift": 520102264721
+      },
+      "middle": true
+    },
+    "outcomes": [
+      {
+        "measure": "inconclusive",
+        "8/5": "inconclusive",
+        "4/3": "above",
+        "16/15": "above"
+      },
+      {
+        "measure": "above",
+        "8/5": "inconclusive",
+        "4/3": "inconclusive",
+        "16/15": "above"
+      }
+    ]
+  },
+  "reversal": {
+    "shard": "part_00",
+    "replica": 52,
+    "price": "4/3",
+    "action": "calibrate",
+    "decision": "above",
+    "predictions": {
+      "actions": {
+        "case_price": "measure",
+        "case": "measure",
+        "shift": "measure",
+        "price": "measure",
+        "triage": "calibrate",
+        "legacy": "calibrate",
+        "measure": "measure",
+        "calibrate": "calibrate"
+      },
+      "probabilities": {
+        "triage": 499284243105,
+        "legacy": 423915660386,
+        "price": 594148285637,
+        "case_price": 506541412379,
+        "case": 508593344213,
+        "shift": 520102264721
+      },
+      "middle": true
+    },
+    "outcomes": [
+      {
+        "measure": "inconclusive",
+        "8/5": "inconclusive",
+        "4/3": "above",
+        "16/15": "above"
+      },
+      {
+        "measure": "above",
+        "8/5": "inconclusive",
+        "4/3": "inconclusive",
+        "16/15": "above"
+      }
+    ]
+  },
+  "gain": {
+    "shard": "part_00",
+    "replica": 115,
+    "price": "4/3",
+    "action": "measure",
+    "decision": "inconclusive",
+    "predictions": {
+      "actions": {
+        "case_price": "calibrate",
+        "case": "calibrate",
+        "shift": "measure",
+        "price": "measure",
+        "triage": "measure",
+        "legacy": "calibrate",
+        "measure": "measure",
+        "calibrate": "calibrate"
+      },
+      "probabilities": {
+        "triage": 503965271539,
+        "legacy": 394223799127,
+        "price": 594148285637,
+        "case_price": 443604010776,
+        "case": 445314085375,
+        "shift": 524773915290
+      },
+      "middle": true
+    },
+    "outcomes": [
+      {
+        "measure": "inconclusive",
+        "8/5": "above",
+        "4/3": "above",
+        "16/15": "above"
+      },
+      {
+        "measure": "inconclusive",
+        "8/5": "above",
+        "4/3": "above",
+        "16/15": "above"
+      }
+    ]
+  },
+  "ablation": {
+    "shard": "part_00",
+    "replica": 116,
+    "price": "4/3",
+    "action": "calibrate",
+    "decision": "at_or_below",
+    "predictions": {
+      "actions": {
+        "case_price": "calibrate",
+        "case": "measure",
+        "shift": "measure",
+        "price": "measure",
+        "triage": "calibrate",
+        "legacy": "calibrate",
+        "measure": "measure",
+        "calibrate": "calibrate"
+      },
+      "probabilities": {
+        "triage": 482846944514,
+        "legacy": 445282789966,
+        "price": 594148285637,
+        "case_price": 498680234836,
+        "case": 500900270061,
+        "shift": 503669008455
+      },
+      "middle": true
+    },
+    "outcomes": [
+      {
+        "measure": "at_or_below",
+        "8/5": "at_or_below",
+        "4/3": "at_or_below",
+        "16/15": "at_or_below"
+      },
+      {
+        "measure": "at_or_below",
+        "8/5": "inconclusive",
+        "4/3": "inconclusive",
+        "16/15": "inconclusive"
+      }
+    ]
+  }
+}

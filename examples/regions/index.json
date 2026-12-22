@@ -1,0 +1,42 @@
+{
+  "win": {
+    "shard": "part_00",
+    "replica": 4,
+    "world": 4,
+    "swap": 1,
+    "arms": {
+      "uniform": {
+        "action": "calibrate",
+        "decision": "inconclusive"
+      },
+      "focus": {
+        "action": "calibrate",
+        "decision": "inconclusive"
+      },
+      "cross": {
+        "action": "calibrate",
+        "decision": "at_or_below"
+      }
+    }
+  },
+  "loss": {
+    "shard": "part_02",
+    "replica": 20,
+    "world": 7,
+    "swap": 1,
+    "arms": {
+      "uniform": {
+        "action": "measure",
+        "decision": "above"
+      },
+      "focus": {
+        "action": "measure",
+        "decision": "inconclusive"
+      },
+      "cross": {
+        "action": "calibrate",
+        "decision": "inconclusive"
+      }
+    }
+  }
+}

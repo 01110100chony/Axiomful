@@ -1,0 +1,326 @@
+{
+  "precision": {
+    "forecast": {
+      "plan_sha256": "26723c5bea529401a82be7e4ea4ba6ba7576aecb2d71ee1eb1483e3cacce2353",
+      "binding": "calibrate",
+      "shard": 0,
+      "replica": 30,
+      "eligible": true,
+      "scope": "Design-informed synthetic controls only. Do not override the plan.",
+      "models": {
+        "raw": {
+          "gain_percent": [
+            -2.7922602891,
+            -2.7922602891,
+            -2.7922602891,
+            -2.7922602891
+          ],
+          "loss_percent": 21.9792756428,
+          "action": "calibrate"
+        },
+        "current": {
+          "gain_percent": [
+            -2.734375,
+            -1.953125,
+            -2.6977539062,
+            -3.02734375
+          ],
+          "loss_percent": 25.390625,
+          "action": "calibrate"
+        },
+        "flat": {
+          "gain_percent": [
+            -2.5576710072,
+            -1.8306715711,
+            -2.5276840061,
+            -2.880910455
+          ],
+          "loss_percent": 25.5200127073,
+          "action": "calibrate"
+        },
+        "catalogue": {
+          "gain_percent": [
+            -11.71875,
+            -9.375,
+            -8.056640625,
+            -7.5439453124
+          ],
+          "loss_percent": 19.140625,
+          "action": "calibrate"
+        },
+        "matched": {
+          "gain_percent": [
+            -17.578125,
+            -5.078125,
+            -7.3974609374,
+            -7.4951171875
+          ],
+          "loss_percent": 12.109375,
+          "action": "calibrate"
+        }
+      },
+      "worlds": [
+        256,
+        256,
+        8192,
+        8192
+      ],
+      "exhausted": [
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    "external_gain_percent": -67.7734375,
+    "decision": "above"
+  },
+  "helped": {
+    "forecast": {
+      "plan_sha256": "4bbb22ffdc1f6e803c28c126b1d7ca74f0bbe304ff162ab0877437374382b3bc",
+      "binding": "measure",
+      "shard": 0,
+      "replica": 44,
+      "eligible": true,
+      "scope": "Design-informed synthetic controls only. Do not override the plan.",
+      "models": {
+        "raw": {
+          "gain_percent": [
+            -2.9454483532,
+            -2.9454483532
+          ],
+          "loss_percent": 23.4216505264,
+          "action": "measure"
+        },
+        "current": {
+          "gain_percent": [
+            -3.125,
+            -4.296875
+          ],
+          "loss_percent": 21.484375,
+          "action": "measure"
+        },
+        "flat": {
+          "gain_percent": [
+            -3.4611892899,
+            -4.3950342779
+          ],
+          "loss_percent": 21.2697714856,
+          "action": "measure"
+        },
+        "catalogue": {
+          "gain_percent": [
+            41.40625,
+            41.796875
+          ],
+          "loss_percent": 48.046875,
+          "action": "calibrate"
+        },
+        "matched": {
+          "gain_percent": [
+            41.40625,
+            49.609375
+          ],
+          "loss_percent": 46.875,
+          "action": "calibrate"
+        }
+      },
+      "worlds": [
+        256,
+        256
+      ],
+      "exhausted": [
+        [],
+        []
+      ]
+    },
+    "external_gain_percent": 56.0546875,
+    "decision": "inconclusive"
+  },
+  "hurt": {
+    "forecast": {
+      "plan_sha256": "203c8c325562d4411145a8b521aabcccc98bc8e787d76d62a75a0bd5656b4333",
+      "binding": "measure",
+      "shard": 0,
+      "replica": 86,
+      "eligible": true,
+      "scope": "Design-informed synthetic controls only. Do not override the plan.",
+      "models": {
+        "raw": {
+          "gain_percent": [
+            -5.8131964833,
+            -5.8131964833
+          ],
+          "loss_percent": 9.3311848209,
+          "action": "measure"
+        },
+        "current": {
+          "gain_percent": [
+            -1.953125,
+            -10.15625
+          ],
+          "loss_percent": 8.984375,
+          "action": "measure"
+        },
+        "flat": {
+          "gain_percent": [
+            -1.8660458327,
+            -10.0113689259
+          ],
+          "loss_percent": 9.0167609668,
+          "action": "measure"
+        },
+        "catalogue": {
+          "gain_percent": [
+            -3.90625,
+            -7.421875
+          ],
+          "loss_percent": 11.328125,
+          "action": "measure"
+        },
+        "matched": {
+          "gain_percent": [
+            1.5625,
+            7.03125
+          ],
+          "loss_percent": 7.8125,
+          "action": "calibrate"
+        }
+      },
+      "worlds": [
+        256,
+        256
+      ],
+      "exhausted": [
+        [],
+        []
+      ]
+    },
+    "external_gain_percent": -20.99609375,
+    "decision": "inconclusive"
+  },
+  "composition": {
+    "forecast": {
+      "plan_sha256": "203c8c325562d4411145a8b521aabcccc98bc8e787d76d62a75a0bd5656b4333",
+      "binding": "measure",
+      "shard": 0,
+      "replica": 86,
+      "eligible": true,
+      "scope": "Design-informed synthetic controls only. Do not override the plan.",
+      "models": {
+        "raw": {
+          "gain_percent": [
+            -5.8131964833,
+            -5.8131964833
+          ],
+          "loss_percent": 9.3311848209,
+          "action": "measure"
+        },
+        "current": {
+          "gain_percent": [
+            -1.953125,
+            -10.15625
+          ],
+          "loss_percent": 8.984375,
+          "action": "measure"
+        },
+        "flat": {
+          "gain_percent": [
+            -1.8660458327,
+            -10.0113689259
+          ],
+          "loss_percent": 9.0167609668,
+          "action": "measure"
+        },
+        "catalogue": {
+          "gain_percent": [
+            -3.90625,
+            -7.421875
+          ],
+          "loss_percent": 11.328125,
+          "action": "measure"
+        },
+        "matched": {
+          "gain_percent": [
+            1.5625,
+            7.03125
+          ],
+          "loss_percent": 7.8125,
+          "action": "calibrate"
+        }
+      },
+      "worlds": [
+        256,
+        256
+      ],
+      "exhausted": [
+        [],
+        []
+      ]
+    },
+    "external_gain_percent": -20.99609375,
+    "decision": "inconclusive"
+  },
+  "prior": {
+    "forecast": {
+      "plan_sha256": "d597ea6e732b4eca7fcfa7d4abcbe75b4da6404f818c999d1e1f6fbcb68cc925",
+      "binding": "calibrate",
+      "shard": 1,
+      "replica": 98,
+      "eligible": true,
+      "scope": "Design-informed synthetic controls only. Do not override the plan.",
+      "models": {
+        "raw": {
+          "gain_percent": [
+            -1.783833742,
+            -1.783833742
+          ],
+          "loss_percent": 9.8307906541,
+          "action": "calibrate"
+        },
+        "current": {
+          "gain_percent": [
+            0.0,
+            -4.6875
+          ],
+          "loss_percent": 8.203125,
+          "action": "calibrate"
+        },
+        "flat": {
+          "gain_percent": [
+            0.092259122,
+            -4.6777619675
+          ],
+          "loss_percent": 8.1577032766,
+          "action": "measure"
+        },
+        "catalogue": {
+          "gain_percent": [
+            -10.15625,
+            -16.015625
+          ],
+          "loss_percent": 7.03125,
+          "action": "calibrate"
+        },
+        "matched": {
+          "gain_percent": [
+            -19.921875,
+            -21.875
+          ],
+          "loss_percent": 3.125,
+          "action": "calibrate"
+        }
+      },
+      "worlds": [
+        256,
+        256
+      ],
+      "exhausted": [
+        [],
+        []
+      ]
+    },
+    "external_gain_percent": -9.375,
+    "decision": "inconclusive"
+  }
+}

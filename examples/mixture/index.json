@@ -1,0 +1,130 @@
+{
+  "equal-measure": {
+    "shard": "part_00",
+    "replica": 1,
+    "main": 8192,
+    "calibration": 12288,
+    "mixture": "equal",
+    "budget": 4096,
+    "weighted_action": "measure",
+    "original_action": "measure",
+    "full_action": "measure",
+    "decision": "at_or_below",
+    "paired_decisions": {
+      "measure": "at_or_below",
+      "calibrate": "inconclusive"
+    }
+  },
+  "weighted-gain": {
+    "shard": "part_00",
+    "replica": 70,
+    "main": 8192,
+    "calibration": 12288,
+    "mixture": "low",
+    "budget": 16384,
+    "weighted_action": "measure",
+    "original_action": "calibrate",
+    "full_action": "calibrate",
+    "decision": "inconclusive",
+    "paired_decisions": {
+      "measure": "at_or_below",
+      "calibrate": "inconclusive"
+    }
+  },
+  "low-measure": {
+    "shard": "part_00",
+    "replica": 70,
+    "main": 8192,
+    "calibration": 12288,
+    "mixture": "low",
+    "budget": 16384,
+    "weighted_action": "measure",
+    "original_action": "calibrate",
+    "full_action": "calibrate",
+    "decision": "inconclusive",
+    "paired_decisions": {
+      "measure": "at_or_below",
+      "calibrate": "inconclusive"
+    }
+  },
+  "low-calibrate": {
+    "shard": "part_00",
+    "replica": 200,
+    "main": 8192,
+    "calibration": 12288,
+    "mixture": "low",
+    "budget": 16384,
+    "weighted_action": "measure",
+    "original_action": "measure",
+    "full_action": "calibrate",
+    "decision": "inconclusive",
+    "paired_decisions": {
+      "measure": "inconclusive",
+      "calibrate": "at_or_below"
+    }
+  },
+  "weighted-loss": {
+    "shard": "part_00",
+    "replica": 215,
+    "main": 7168,
+    "calibration": 13312,
+    "mixture": "equal",
+    "budget": 16384,
+    "weighted_action": "measure",
+    "original_action": "calibrate",
+    "full_action": "measure",
+    "decision": "above",
+    "paired_decisions": {
+      "measure": "inconclusive",
+      "calibrate": "above"
+    }
+  },
+  "equal-calibrate": {
+    "shard": "part_00",
+    "replica": 225,
+    "main": 8192,
+    "calibration": 12288,
+    "mixture": "equal",
+    "budget": 16384,
+    "weighted_action": "calibrate",
+    "original_action": "calibrate",
+    "full_action": "calibrate",
+    "decision": "above",
+    "paired_decisions": {
+      "measure": "inconclusive",
+      "calibrate": "above"
+    }
+  },
+  "high-measure": {
+    "shard": "part_01",
+    "replica": 56,
+    "main": 8192,
+    "calibration": 12288,
+    "mixture": "high",
+    "budget": 4096,
+    "weighted_action": "calibrate",
+    "original_action": "calibrate",
+    "full_action": "measure",
+    "decision": "inconclusive",
+    "paired_decisions": {
+      "measure": "above",
+      "calibrate": "inconclusive"
+    }
+  },
+  "high-calibrate": {
+    "shard": "part_01",
+    "replica": 164,
+    "main": 8192,
+    "calibration": 12288,
+    "mixture": "high",
+    "budget": 16384,
+    "weighted_action": "calibrate",
+    "original_action": "calibrate",
+    "full_action": "measure",
+    "decision": "above",
+    "paired_decisions": {
+      "measure": "inconclusive",
+      "calibrate": "above"
+    }
+  }
+}

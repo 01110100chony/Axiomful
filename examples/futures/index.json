@@ -1,0 +1,324 @@
+{
+  "outside": {
+    "shard": "part_00",
+    "replica": 1,
+    "decision": "inconclusive",
+    "baseline": {
+      "plan_sha256": "626aa349932c9fe7311d091ba44c4e9adb94e6fc666e0b2e9bafe8fba0ff104e",
+      "binding_action": "measure",
+      "budget": 20480,
+      "price": "4/3",
+      "baseline_decision": "inconclusive",
+      "seed_key": [
+        0,
+        1,
+        0
+      ],
+      "eligible": false,
+      "scope": "Research only. The verified request remains binding.",
+      "status": "outside_gate"
+    },
+    "first": {
+      "measure": "inconclusive",
+      "calibrate": "inconclusive"
+    },
+    "repeat": {
+      "measure": "inconclusive",
+      "calibrate": "inconclusive"
+    }
+  },
+  "hurt": {
+    "shard": "part_00",
+    "replica": 4,
+    "decision": "above",
+    "baseline": {
+      "plan_sha256": "01253c4d9f172d4fba7e87f7c6db7d6c72859085def4593f3838a9ce429c230d",
+      "binding_action": "calibrate",
+      "budget": 20480,
+      "price": "4/3",
+      "baseline_decision": "inconclusive",
+      "seed_key": [
+        0,
+        4,
+        0
+      ],
+      "eligible": true,
+      "scope": "Research only. The verified request remains binding.",
+      "repeat_guarded": "calibrate",
+      "repeat_long": "measure",
+      "raw_risk": 0.195767071569,
+      "actions": {
+        "guarded": "calibrate",
+        "triage": "calibrate",
+        "short": "calibrate",
+        "long": "measure",
+        "measure": "measure",
+        "calibrate": "calibrate"
+      },
+      "proposals": 256,
+      "status": "abstain",
+      "worlds": 256,
+      "neither": 19,
+      "measure_only": 53,
+      "calibrate_only": 51,
+      "both": 133,
+      "predicted_loss": 0.20703125,
+      "predicted_win": 0.19921875,
+      "predicted_gain": 0.0078125,
+      "empty_regions": 0
+    },
+    "first": {
+      "measure": "inconclusive",
+      "calibrate": "above"
+    },
+    "repeat": {
+      "measure": "inconclusive",
+      "calibrate": "above"
+    }
+  },
+  "repeated-loss": {
+    "shard": "part_00",
+    "replica": 26,
+    "decision": "inconclusive",
+    "baseline": {
+      "plan_sha256": "09039b14063d1d1d49a7cb5a14ce7c3e84d755a7f9d0a723bf6b995cd0035dcf",
+      "binding_action": "measure",
+      "budget": 16384,
+      "price": "8/5",
+      "baseline_decision": "inconclusive",
+      "seed_key": [
+        0,
+        26,
+        0
+      ],
+      "eligible": true,
+      "scope": "Research only. The verified request remains binding.",
+      "repeat_guarded": "measure",
+      "repeat_long": "measure",
+      "raw_risk": 0.143839793136,
+      "actions": {
+        "guarded": "measure",
+        "triage": "measure",
+        "short": "measure",
+        "long": "measure",
+        "measure": "measure",
+        "calibrate": "calibrate"
+      },
+      "proposals": 256,
+      "status": "abstain",
+      "worlds": 256,
+      "neither": 91,
+      "measure_only": 83,
+      "calibrate_only": 39,
+      "both": 43,
+      "predicted_loss": 0.15234375,
+      "predicted_win": 0.32421875,
+      "predicted_gain": -0.171875,
+      "empty_regions": 0
+    },
+    "first": {
+      "measure": "inconclusive",
+      "calibrate": "above"
+    },
+    "repeat": {
+      "measure": "inconclusive",
+      "calibrate": "above"
+    }
+  },
+  "unstable": {
+    "shard": "part_00",
+    "replica": 172,
+    "decision": "above",
+    "baseline": {
+      "plan_sha256": "11084ccd9e9a3dfbed556b48c5a18431bf51def353732f8d8f08ddbf743ad27b",
+      "binding_action": "measure",
+      "budget": 16384,
+      "price": "8/5",
+      "baseline_decision": "inconclusive",
+      "seed_key": [
+        0,
+        172,
+        0
+      ],
+      "eligible": true,
+      "scope": "Research only. The verified request remains binding.",
+      "repeat_guarded": "measure",
+      "repeat_long": "measure",
+      "raw_risk": 0.150404480816,
+      "actions": {
+        "guarded": "measure",
+        "triage": "measure",
+        "short": "measure",
+        "long": "calibrate",
+        "measure": "measure",
+        "calibrate": "calibrate"
+      },
+      "proposals": 256,
+      "status": "abstain",
+      "worlds": 256,
+      "neither": 15,
+      "measure_only": 42,
+      "calibrate_only": 45,
+      "both": 154,
+      "predicted_loss": 0.17578125,
+      "predicted_win": 0.1640625,
+      "predicted_gain": 0.01171875,
+      "empty_regions": 0
+    },
+    "first": {
+      "measure": "above",
+      "calibrate": "inconclusive"
+    },
+    "repeat": {
+      "measure": "above",
+      "calibrate": "inconclusive"
+    }
+  },
+  "reversal": {
+    "shard": "part_00",
+    "replica": 297,
+    "decision": "inconclusive",
+    "baseline": {
+      "plan_sha256": "84f4d1564ec33597f9edf74e90834e0ee0940e127789afab6528132ae529e8e7",
+      "binding_action": "measure",
+      "budget": 16384,
+      "price": "8/5",
+      "baseline_decision": "inconclusive",
+      "seed_key": [
+        0,
+        297,
+        0
+      ],
+      "eligible": true,
+      "scope": "Research only. The verified request remains binding.",
+      "repeat_guarded": "measure",
+      "repeat_long": "calibrate",
+      "raw_risk": 0.192554048875,
+      "actions": {
+        "guarded": "measure",
+        "triage": "measure",
+        "short": "measure",
+        "long": "measure",
+        "measure": "measure",
+        "calibrate": "calibrate"
+      },
+      "proposals": 256,
+      "status": "abstain",
+      "worlds": 256,
+      "neither": 17,
+      "measure_only": 61,
+      "calibrate_only": 42,
+      "both": 136,
+      "predicted_loss": 0.1640625,
+      "predicted_win": 0.23828125,
+      "predicted_gain": -0.07421875,
+      "empty_regions": 0
+    },
+    "first": {
+      "measure": "inconclusive",
+      "calibrate": "above"
+    },
+    "repeat": {
+      "measure": "above",
+      "calibrate": "inconclusive"
+    }
+  },
+  "helped": {
+    "shard": "part_02",
+    "replica": 17,
+    "decision": "inconclusive",
+    "baseline": {
+      "plan_sha256": "24130a477a5770172d12d832d031c4860590c06acd5b9404b91975b01c957517",
+      "binding_action": "calibrate",
+      "budget": 16384,
+      "price": "8/5",
+      "baseline_decision": "inconclusive",
+      "seed_key": [
+        2,
+        17,
+        0
+      ],
+      "eligible": true,
+      "scope": "Research only. The verified request remains binding.",
+      "repeat_guarded": "calibrate",
+      "repeat_long": "calibrate",
+      "raw_risk": 0.246414817881,
+      "actions": {
+        "guarded": "calibrate",
+        "triage": "calibrate",
+        "short": "measure",
+        "long": "measure",
+        "measure": "measure",
+        "calibrate": "calibrate"
+      },
+      "proposals": 256,
+      "status": "abstain",
+      "worlds": 256,
+      "neither": 58,
+      "measure_only": 59,
+      "calibrate_only": 57,
+      "both": 82,
+      "predicted_loss": 0.23046875,
+      "predicted_win": 0.22265625,
+      "predicted_gain": 0.0078125,
+      "empty_regions": 0
+    },
+    "first": {
+      "measure": "above",
+      "calibrate": "inconclusive"
+    },
+    "repeat": {
+      "measure": "above",
+      "calibrate": "inconclusive"
+    }
+  },
+  "override": {
+    "shard": "part_02",
+    "replica": 110,
+    "decision": "above",
+    "baseline": {
+      "plan_sha256": "129dda56284c55eb4bab2800d7479d129a5c416c25c45f6216ef4ab899c10e30",
+      "binding_action": "calibrate",
+      "budget": 20480,
+      "price": "8/5",
+      "baseline_decision": "inconclusive",
+      "seed_key": [
+        2,
+        110,
+        0
+      ],
+      "eligible": true,
+      "scope": "Research only. The verified request remains binding.",
+      "repeat_guarded": "calibrate",
+      "repeat_long": "calibrate",
+      "raw_risk": 0.087295792065,
+      "actions": {
+        "guarded": "measure",
+        "triage": "calibrate",
+        "short": "measure",
+        "long": "measure",
+        "measure": "measure",
+        "calibrate": "calibrate"
+      },
+      "proposals": 256,
+      "status": "override",
+      "worlds": 256,
+      "neither": 3,
+      "measure_only": 31,
+      "calibrate_only": 16,
+      "both": 206,
+      "predicted_loss": 0.12109375,
+      "predicted_win": 0.0625,
+      "predicted_gain": 0.05859375,
+      "empty_regions": 0
+    },
+    "first": {
+      "measure": "inconclusive",
+      "calibrate": "above"
+    },
+    "repeat": {
+      "measure": "above",
+      "calibrate": "above"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "measure": {
+    "threshold": "0.45",
+    "calibration_cost": 4,
+    "gate": "straddles",
+    "action": "measure",
+    "initial_decision": "inconclusive",
+    "constructed_boundary": false,
+    "terminal_decision": "inconclusive"
+  },
+  "calibrate": {
+    "threshold": "0.45",
+    "calibration_cost": 1,
+    "gate": "straddles",
+    "action": "calibrate",
+    "initial_decision": "inconclusive",
+    "constructed_boundary": false,
+    "terminal_decision": "inconclusive"
+  },
+  "lower": {
+    "threshold": "0.4403990839742102",
+    "calibration_cost": 1,
+    "gate": "lower",
+    "action": "refine",
+    "initial_decision": "above",
+    "constructed_boundary": true
+  },
+  "upper": {
+    "threshold": "0.50926401441918464261",
+    "calibration_cost": 1,
+    "gate": "upper",
+    "action": "refine",
+    "initial_decision": "at_or_below",
+    "constructed_boundary": true
+  },
+  "unresolved": {
+    "threshold": "0.44039908397423",
+    "calibration_cost": 1,
+    "gate": "lower",
+    "action": "calibrate",
+    "initial_decision": "inconclusive",
+    "constructed_boundary": true
+  },
+  "stop": {
+    "threshold": "0.40",
+    "calibration_cost": 1,
+    "gate": "decisive",
+    "action": "stop",
+    "initial_decision": "above",
+    "constructed_boundary": false
+  },
+  "stress": {
+    "shard": "part_02",
+    "replica": 308,
+    "selection": "only discordant correct decision",
+    "multiplier_step": "1/256",
+    "threshold": "0.25"
+  }
+}

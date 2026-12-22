@@ -1,0 +1,24 @@
+{
+  "main": {
+    "shard": "part_00",
+    "replica": 3,
+    "own": "measure",
+    "after_replacement": "calibrate",
+    "outward": [
+      "0.248351",
+      "0.311622"
+    ],
+    "decision": "inconclusive"
+  },
+  "calibration": {
+    "shard": "part_00",
+    "replica": 4,
+    "own": "measure",
+    "after_replacement": "calibrate",
+    "outward": [
+      "0.247937",
+      "0.297623"
+    ],
+    "decision": "inconclusive"
+  }
+}

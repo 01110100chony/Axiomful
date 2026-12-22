@@ -1,0 +1,86 @@
+{
+  "exception": {
+    "shard": "part_00",
+    "replica": 3,
+    "main": 9728,
+    "calibration": 10752,
+    "advantage": "calibrate",
+    "original_action": "calibrate",
+    "full_action": "calibrate",
+    "decision": "inconclusive",
+    "paired_decisions": {
+      "measure": "at_or_below",
+      "calibrate": "inconclusive"
+    }
+  },
+  "measure": {
+    "shard": "part_00",
+    "replica": 21,
+    "main": 6144,
+    "calibration": 14336,
+    "advantage": "measure",
+    "original_action": "measure",
+    "full_action": "measure",
+    "decision": "above",
+    "paired_decisions": {
+      "measure": "above",
+      "calibrate": "inconclusive"
+    }
+  },
+  "calibrate": {
+    "shard": "part_00",
+    "replica": 22,
+    "main": 8960,
+    "calibration": 11520,
+    "advantage": "calibrate",
+    "original_action": "calibrate",
+    "full_action": "calibrate",
+    "decision": "above",
+    "paired_decisions": {
+      "measure": "inconclusive",
+      "calibrate": "above"
+    }
+  },
+  "unresolved": {
+    "shard": "part_00",
+    "replica": 33,
+    "main": 8192,
+    "calibration": 12288,
+    "advantage": "unresolved",
+    "original_action": "measure",
+    "full_action": "calibrate",
+    "decision": "inconclusive",
+    "paired_decisions": {
+      "measure": "inconclusive",
+      "calibrate": "inconclusive"
+    }
+  },
+  "full-loss": {
+    "shard": "part_00",
+    "replica": 72,
+    "main": 8960,
+    "calibration": 11520,
+    "advantage": "calibrate",
+    "original_action": "measure",
+    "full_action": "calibrate",
+    "decision": "at_or_below",
+    "paired_decisions": {
+      "measure": "at_or_below",
+      "calibrate": "inconclusive"
+    }
+  },
+  "full-gain": {
+    "shard": "part_00",
+    "replica": 259,
+    "main": 6144,
+    "calibration": 14336,
+    "advantage": "measure",
+    "original_action": "calibrate",
+    "full_action": "measure",
+    "decision": "inconclusive",
+    "paired_decisions": {
+      "measure": "above",
+      "calibrate": "inconclusive"
+    }
+  }
+}

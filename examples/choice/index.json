@@ -1,0 +1,32 @@
+{
+  "win": {
+    "shard": "reference_02",
+    "replica": 56,
+    "world": 7,
+    "arms": {
+      "triage": {
+        "action": "calibrate",
+        "decision": "inconclusive"
+      },
+      "adjusted": {
+        "action": "measure",
+        "decision": "above"
+      }
+    }
+  },
+  "loss": {
+    "shard": "reference_03",
+    "replica": 80,
+    "world": 7,
+    "arms": {
+      "triage": {
+        "action": "calibrate",
+        "decision": "above"
+      },
+      "adjusted": {
+        "action": "measure",
+        "decision": "inconclusive"
+      }
+    }
+  }
+}
