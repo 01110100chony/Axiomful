@@ -1,0 +1,26 @@
+.venv*/
+*.egg-info/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+run/
+*.log
+formal/.lake/
+
+# The original pilot and internal brief are local inputs.
+/reference/
+
+# Keep local credentials and editor settings out of version control.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

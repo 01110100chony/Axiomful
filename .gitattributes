@@ -1,0 +1,91 @@
+# Preserve byte-exact evidence. Normalize source files across platforms.
+* text=auto eol=lf
+*.gz binary
+examples/** -text
+reference/** -text
+results/** -text
+experiments/protocol.json text eol=lf
+experiments/PROTOCOL.md text eol=lf
+experiments/acquisition/protocol.json text eol=lf
+experiments/acquisition/PROTOCOL.md text eol=lf
+experiments/acquisition/confirmation.json text eol=lf
+experiments/acquisition/CONFIRMATION.md text eol=lf
+experiments/adaptive/protocol.json text eol=lf
+experiments/adaptive/PROTOCOL.md text eol=lf
+experiments/adaptive/weighted.json text eol=lf
+experiments/adaptive/WEIGHTED.md text eol=lf
+experiments/resolution/protocol.json text eol=lf
+experiments/resolution/PROTOCOL.md text eol=lf
+experiments/frequencies/protocol.json text eol=lf
+experiments/frequencies/PROTOCOL.md text eol=lf
+experiments/attribution/protocol.json text eol=lf
+experiments/attribution/PROTOCOL.md text eol=lf
+experiments/refinement/protocol.json text eol=lf
+experiments/refinement/PROTOCOL.md text eol=lf
+experiments/regions/protocol.json text eol=lf
+experiments/regions/PROTOCOL.md text eol=lf
+experiments/regions/EXPLORATORY.md text eol=lf
+experiments/choice/protocol.json text eol=lf
+experiments/choice/PROTOCOL.md text eol=lf
+results/choice-development/selection.json -text
+experiments/advantage/protocol.json text eol=lf
+experiments/advantage/PROTOCOL.md text eol=lf
+experiments/transition/protocol.json text eol=lf
+experiments/transition/PROTOCOL.md text eol=lf
+experiments/transition/CONFIRMATION.md text eol=lf
+experiments/transition/confirmation.json text eol=lf
+experiments/mixture/protocol.json text eol=lf
+experiments/mixture/PROTOCOL.md text eol=lf
+experiments/mixture/confirmation.json text eol=lf
+experiments/mixture/CONFIRMATION.md text eol=lf
+experiments/observable/protocol.json text eol=lf
+experiments/observable/PROTOCOL.md text eol=lf
+experiments/observable/model.json text eol=lf
+experiments/discordance/protocol.json text eol=lf
+experiments/discordance/PROTOCOL.md text eol=lf
+experiments/discordance/model.json text eol=lf
+experiments/winner/protocol.json text eol=lf
+experiments/winner/PROTOCOL.md text eol=lf
+experiments/winner/model.json text eol=lf
+experiments/winner/design.py text eol=lf
+experiments/pricing/protocol.json text eol=lf
+experiments/pricing/PROTOCOL.md text eol=lf
+experiments/pricing/model.json text eol=lf
+experiments/pricing/design.py text eol=lf
+experiments/pricing/fit.py text eol=lf
+experiments/pricing/simulate.py text eol=lf
+experiments/uncertainty/protocol.json text eol=lf
+experiments/uncertainty/PROTOCOL.md text eol=lf
+experiments/uncertainty/model.json text eol=lf
+experiments/uncertainty/design.py text eol=lf
+experiments/uncertainty/fit.py text eol=lf
+experiments/uncertainty/simulate.py text eol=lf
+experiments/futures/* text eol=lf
+experiments/misspecification/* text eol=lf
+formal/** text eol=lf
+examples/formal/* text eol=lf
+examples/protection/* text eol=lf
+experiments/drift/* text eol=lf
+results/drift/* text eol=lf
+experiments/controls/* text eol=lf
+results/controls/* text eol=lf
+examples/controls/* text eol=lf
+experiments/temporal/* text eol=lf
+results/temporal/* text eol=lf
+examples/temporal/* text eol=lf
+
+experiments/sequential/* text eol=lf
+results/sequential/* text eol=lf
+examples/sequential/* text eol=lf
+
+experiments/blind/* text eol=lf
+results/blind/* text eol=lf
+examples/blind/* text eol=lf
+
+experiments/recognition/* text eol=lf
+results/recognition/* text eol=lf
+examples/recognition/* text eol=lf
+
+experiments/challenge/* text eol=lf
+results/challenge/* text eol=lf
+examples/challenge/* text eol=lf
