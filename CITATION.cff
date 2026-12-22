@@ -4,7 +4,7 @@ type: software
 title: "AXIOM: Verifiable inference with finite calibration"
 authors:
   - name: "AXIOM contributors"
-version: "0.28.0"
+version: "0.29.0rc1"
 license: Apache-2.0
 repository-code: "https://github.com/01110100chony/Axiomful"
 keywords:

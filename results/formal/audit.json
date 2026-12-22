@@ -1877,6 +1877,61 @@
       "Quot.sound",
       "propext"
     ],
+    "Axiom.Interleaved.route_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Interleaved.rate_unit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Interleaved.concealment": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Interleaved.same_rate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Interleaved.ordinary_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Interleaved.matched_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Interleaved.transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Interleaved.linked": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Interleaved.cap_risk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Interleaved.joint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Interleaved.leak_bias": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
     "Axiom.Binomial.downhill_next": [],
     "Axiom.Adaptive.baseline_charge": [],
     "Axiom.Adaptive.ticks_bounds": [],
@@ -1888,7 +1943,7 @@
     "Axiom.Paired.equal_cost": []
   },
   "sha256_lf": {
-    "formal/Audit.lean": "9de143ed7126e9adc6dd7a23d56201184a9eaac2b9076b606b1e266c9d227e32",
+    "formal/Audit.lean": "b7efef7b7ce902d659d7422634b36792ceebe4010b0f9dc0f29aed6e72381439",
     "formal/Axiom/AdaptiveControls.lean": "5179199f46ac882cc43a09b27af7c79ae9f9e06a0590cc44e2929cf9ac37369f",
     "formal/Axiom/AdaptiveRisk.lean": "73f186edc05aacccd21b09efce56f09cbe04a238ecefc9d96a187e5908534f18",
     "formal/Axiom/Adversarial.lean": "fc4db69ca2ea5b50a82bdd782a686bee54cfbbf247ccac3603ea3e328f5bcdf6",
@@ -1909,6 +1964,7 @@
     "formal/Axiom/Epochs.lean": "bf3921b68cb429803e236049c4981a7a606f0b3186f3e0bec6c5d0947152e484",
     "formal/Axiom/Examples.lean": "c9a60357bc2342629f153bbfee0381af28cc811ef438df27b89a24df0c78c4ec",
     "formal/Axiom/Grid.lean": "e6a97321cc1dc355d37eac94c9d86346fee7638f1522c998a46b2f0808f3d4b8",
+    "formal/Axiom/Interleaved.lean": "19b9c857d02872400fa342e4aafa40da83f868810d7811ece9fac2787d6ed453",
     "formal/Axiom/Model.lean": "fcc66a8e75edabd7021833e6b55c12d79a52162a02250e0feabf769b368a9b58",
     "formal/Axiom/Paired.lean": "ab79814a89e47db1e0950d14c2800d229448683a28760842e17e7406aab22cfc",
     "formal/Axiom/PairedGenerator.lean": "2b726dc43579b78a8eea35a2f6eda8ca46298ff7ebbe68ca67ef028eb0bbe098",
@@ -1937,7 +1993,7 @@
     "formal/Axiom/TemporalRisk.lean": "582d47930a7499f53b6be1ba25d8262c6de74a15cde6757c0b77358df24c8972",
     "formal/Axiom/TrialLaw.lean": "772039ef674d96f323fb419bc5f920181954280e5486a8ab39fe55f7f6271063",
     "formal/Axiom/TwoPrefix.lean": "407d429caa7bc14f09d5f83b14d3899d0b04e12acd8728e7a9be3148a628bf7b",
-    "formal/Axiom.lean": "3a40a24c4e10fbd29e4720b0ee8ad997be9b5c929e4e306f7832878b14127d98",
+    "formal/Axiom.lean": "1d733d098760ca9ae71ac8a696f1edb2132e50bc3714348e1c0cbda3cb6600ca",
     "formal/CheckAdaptive.lean": "0e4211897bc8a52bb1aa8cfd122ba1f10eae98e57e839cc442e12f76d36013e2",
     "formal/CheckBlind.lean": "4f31dffc4a389cb0173febd236b0e0e7c6507d93d12452f504aae9a733038661",
     "formal/CheckChallenge.lean": "c23172f1c6baf54180a8e059a50d1363fc3701cdae5affdf70200044ab2f43db",
@@ -1946,7 +2002,7 @@
     "formal/CheckTails.lean": "983cbeb7800953ee1fe1a94bfdaeb32792b9b629b3cb6b0e669c997dca5b91a7",
     "formal/CheckTemporal.lean": "62876f01d6a26023ccbcf05e55329973a747df8441b0d9fcf3bdf984c06e44aa",
     "formal/lean-toolchain": "8fb7c58358b1b6d48fcc33c9b1346e0b3e1e0fca517e1e3c0f8d36860b75c205",
-    "formal/lakefile.toml": "2507de2e6d5a6c0c1ce34adcf4a78bffeb5b9381ddc824afa8e5428ff466678b",
+    "formal/lakefile.toml": "d1af8ef253ba1d40bc2878f31e3ead9ce7fefd337160599435f73262937fc127",
     "formal/lake-manifest.json": "e2a149730c615e6ef7a08f7820138cf7fd42df958b26aff015b4ab0ab6585f7e",
     "standalone/verify.py": "13c8ebf1a1c6372ae8de6f207abfd04e7718791656970c21f56e81a216610982",
     "standalone/temporal.py": "d9512840ddf5af17876c267b3174a0439bb83243876e02a10f40ec97bb33921d",

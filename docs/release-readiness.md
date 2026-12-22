@@ -1,0 +1,56 @@
+# Research release criteria · 0.29.0rc1
+
+## Intended users and scope
+
+The target is a reproducible research candidate that another numerical researcher can install, inspect and falsify without access to our development tree. The supported demonstration uses Python 3.12, fixed synthetic data, the packaged inference CLI, an isolated standard-library verifier and a pinned Lean project. The archived adaptive policies and earlier studies remain experimental. The claim for interleaved controls concerns one fixed run of 5,120 events under explicit physical assumptions.
+
+## Acceptance checks
+
+| Area | Required evidence for the local candidate | Failure criterion |
+|---|---|---|
+| Inference | Recompute the original counts and verify the three threshold outcomes using the installed wheel | Changed exact endpoints or any verdict mismatch |
+| Instrument protocol | Check the masked record against the private plan and run isolated checks with and without the physical assumption | Missing data accepted, default verdict released, or disagreement with the calibrated source calculation |
+| Mathematics | Compile the pinned formal project, audit proof dependencies, connect the routing model to the risk theorem | Unexplained dependency, unproved step, stale inventory or unsupported statistical claim |
+| Experimental evidence | Freeze parameters before sampling, include equal costs, uncertainty, a matched-law control and negative cases | Silent exclusion of failures, unmatched cost, tuning on study outcomes, or unreported discrepancies |
+| Software | Complete test suite from a clean checkout without private files, formatting, lint, package metadata, extraction and offline verification | Broken tests, missing dependency, absent license or dependence on an untracked input |
+| Communication | Distinguish computational verification, synthetic performance and physical premises | Claim of hardware validation, unconditional transfer, or general superiority |
+
+An unfavorable scientific result is reportable. A failed hypothesis does not justify silently altering the acceptance criteria. The package must reproduce it, explain it and place appropriate limits on user-facing conclusions.
+
+## Reproduction
+
+From a full checkout create a fresh Python 3.12 environment. For the development suite use the following commands. The Python suite and the formal job have distinct dependencies.
+
+~~~sh
+python -m pip install ".[dev]"
+python -m pip check
+ruff check .
+ruff format --check .
+python -m pytest -q -W error --tb=short
+python -I -S scripts/formal.py
+python -I -S scripts/verify_release.py --zip AXIOM-0.29.0rc1-portable.zip
+~~~
+
+Use an unused archive path. For the long formal job install the [pinned toolchain and Mathlib cache](formal-verification.md) and run `python -I -S scripts/check_formal.py`. The short release check only compares the recorded proof fingerprints and executes portable examples. GitHub Actions runs the Python checks on Windows and Linux. The full Lean job and the longer numerical reproductions are separate local checks.
+
+## How to repeat the cross-checks
+
+Use the full checkout with the numerical package installed. The paired simulation compares stored output bytes. The two isolated scripts use exact arithmetic on the archived grids and were added after the simulation protocol was frozen.
+
+~~~sh
+python examples/interleaved/reproduce.py
+python -m experiments.interleaved.run
+python -I -S scripts/check_early_cues.py
+python -I -S scripts/check_route_dependence.py
+python -m pytest -q -W error tests/test_interleaved_integration.py
+~~~
+
+[Event-level tests](../tests/test_interleaved_integration.py) send a complete synthetic trace for each of the 13 study profiles through the package at a true source probability of 1/2. The suppression trace contains missing records and must fail. The 12 complete traces must agree with the count-level study on the extracted successes, recognition cap, interval emptiness, coverage and direction. Latent routes are excluded from the audit inputs. The [paired experiment](interleaved-study.md) tests many runs per cell with a separate aggregate generator.
+
+## Working in parallel
+
+The software branch owns the controller, log schema, portable verifier and synthetic fixtures. The study branch owns the prespecified design, simulator and replay evidence. Integration owns the formal statements, tests across both branches, release metadata and packaged builds. Agree on the count order, observation charge, semantics of withholding, assumptions and target before collecting results. Integrate by commit, review each other's work against the same revision, then advance clean branches to the accepted revision before starting the next experiment. Preserve the frozen protocol when adding follow-up analyses.
+
+## Beyond the candidate
+
+A stable research release needs an independent reproduction on a second machine, passing hosted checks on the supported platforms, comparison with an external method on a predeclared task, and a documented procedure for supplying real data. Hardware use would additionally require prospective validation of the controller and the route commitment, timing and detection of missing events. The 5% per-run risk statement does not certify a device or a sequence of repeated analyses. Publishing a release or enabling a device is a separate decision.

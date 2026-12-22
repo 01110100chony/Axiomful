@@ -1,4 +1,4 @@
-# AXIOM 0.28 · finite-calibration inference
+# AXIOM 0.29.0rc1 · finite-calibration inference
 
 Given measured counts and a finite calibration of the response, does the probability of a specified true state strictly exceed a threshold? AXIOM returns a portable proof of an interval under a stationary multinomial model. Any Python 3.12 installation can check that proof without a solver.
 
@@ -6,7 +6,7 @@ In the included synthetic example the raw frequency is 6,342 / 16,384. After acc
 
 [Verify a result](#check-an-existing-result) · [Install and test](#recompute-from-counts) · [Formal proofs](#verify-the-certificate-mathematics-in-lean-4) · [Research reports](docs/) · [Apache 2.0](LICENSE) · [Cite AXIOM](CITATION.cff)
 
-**Research prototype.** The studies use synthetic data. The statistical guarantees depend on the assumptions in each design. Hardware behavior, preparation fidelity and transfer between experiments require independent evidence.
+**[Research release candidate](docs/release-readiness.md).** The studies use synthetic data. The statistical guarantees depend on the assumptions in each design. Hardware behavior, preparation fidelity and transfer between experiments require independent evidence.
 
 ## Check an existing result
 
@@ -30,6 +30,19 @@ python -I -S scripts/check_tails.py examples/certificate.json --counts examples/
 ```
 
 The first command builds the [Lean project](formal), audits proof dependencies and repeats the [tail comparisons](results/formal/tails.json), [adaptive budget checks](results/formal/adaptive.json), [paired-control checks](results/formal/paired.json), [temporal comparisons](results/formal/temporal.json), [sequential replays](results/formal/sequential.json), [blinded audits](results/formal/blind.json), [recognition checks](results/formal/recognition.json) and [calibrated tag checks](results/formal/challenge.json). The second checks all 40 tail inequalities in the pilot. The [bridge](scripts/formal.py) can also export new enclosure proofs, including stopped plans and completed same-box refinements. Python remains responsible for parsing, input checks and the translation from JSON. The original portable verifier and acquisition policy are unchanged.
+
+## What changes when probes are hidden among ordinary controls?
+
+[The interleaved design](docs/interleaved.md) uses 5,120 events in one acquisition. It checks the recorded order of preparation, commitment, reveal and readout. The default decision is inconclusive. A directional answer requires external support for concealed intervention, irreversible routing and the statistical model. In the synthetic `down` example, asserting those premises gives a recognition cap of 50.1% and an `at_or_below` decision about the source probability at the 50% threshold.
+
+~~~sh
+python -I -S standalone/interleaved.py examples/interleaved/down/proof.json --plan examples/interleaved/down/plan.csv --observed examples/interleaved/down/observed.csv
+python -I -S scripts/verify_release.py --zip AXIOM-0.29.0rc1-portable.zip
+~~~
+
+The [paired study](docs/interleaved-study.md) compared both designs at equal cost in [417,792 simulated pairs](results/interleaved/summary.json). At the threshold, a detector that recognized the separate test phase produced 3,961 and 3,975 wrong answers in two replications of 4,096 runs each. Interleaving prevented these errors by withholding direction. When half the probes leaked their identity early, interleaving still produced 2,898 and 2,912 wrong answers under a false assumption of concealed routing.
+
+The [Lean argument](docs/interleaved-proof.md) connects the routing model to a conditional 5% joint risk limit per fixed run. The [dependence counterexample](scripts/check_route_dependence.py) shows why a correct average recognition rate alone is insufficient. The [portable kit](docs/portable-release.md) includes a silent rerouting case that passes the record checks.
 
 ## Can an experiment measure recognition?
 
