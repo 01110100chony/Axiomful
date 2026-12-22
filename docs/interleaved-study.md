@@ -116,8 +116,9 @@ simulation error. Pairwise net bounds subtract opposite limits on gain and
 loss. Divide count columns by 4,096 and grid interval limits by $10^{10}$.
 The arm CSV's `open` count includes all runs without a decision.
 The `miss`, `under` and `joint` columns count assessed failures on the
-full denominator. Use rejection and withholding counts to identify how
-many runs had no cap or interval to assess. An empty projected set counts
+full denominator. The simulation omits cap and interval assessment for rejected and withheld
+runs. On complete records the default software report still displays a
+conditional cap for inspection and withholds the source interval and direction. An empty projected set counts
 as noncoverage. Cap medians are the lower medians over analyzed runs.
 
 Replay fingerprints cover observed counts, retained totals and classification
@@ -125,6 +126,38 @@ arrays. The 936 fixed sample checks compute the cap in rational arithmetic and
 use the portable rational projection for interval membership, empty sets and
 directional decisions. The scalar and vectorized paths share
 Clopper–Pearson proposal and integer certification code.
+
+## Exact check after the study
+
+The [integer calculation](../scripts/check_early_cues.py) checks the wrong-direction
+rates at the threshold for the phase-aware, early-cue and deferred profiles.
+This supplemental analysis was designed after seeing the study. It shares
+the archived grid limits with the verifier and computes the decision
+probabilities without the simulation engine.
+
+At a true source probability of 1/2 the zero count in Q has law
+$\mathrm{Bin}(2496,11/20)$. A and C always emit zero, B and D always emit
+one and P always copies. With cue probability $b$, the two independent
+probe counts have law $\mathrm{Bin}(320,1-b/2)$. The separated phase and
+the deferred response both correspond to $b=1$ here.
+
+Let $k$ be the upper recognition bound and $d$ the D upper endpoint.
+The largest compatible ordinary D rate is $D=\min(1,d/(1-k))$ for $k<1$
+and 1 otherwise. The largest compatible ordinary C rate is 1.
+The ordinary rates can always be 1 and 0, so every Q band is feasible.
+An incorrect `above` occurs exactly when the Q lower endpoint exceeds
+$(1+D)/2$. The script sums these Q tails by the larger tag count, omitting
+pairs caught by the below-chance guard because they yield a full cap.
+
+All 24 relevant simultaneous intervals contained their exact probabilities.
+On a one-percentage-point grid the first wrong-direction rate exceeding 5%
+occurred at 30% cue probability (5.9230%, up from 4.1270% at 29%). At 50%
+it was 71.2903%. Any positive cue violates concealment. This crossing does
+not establish a safe tolerance for leakage.
+
+~~~sh
+python -I -S scripts/check_early_cues.py
+~~~
 
 ## Limits of the evidence
 
