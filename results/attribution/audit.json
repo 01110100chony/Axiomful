@@ -1,0 +1,192 @@
+{
+  "inputs": {
+    "protocol.json": "7758f78b7a9c237ff45d6797dba64f3de35435827267eefe2ef1844145916c91",
+    "PROTOCOL.md": "8e28b96bb001df9bb2bca33e5f5758c016ea6225c99148e00e42b636cc1c5ccd"
+  },
+  "cells": {
+    "part_00": {
+      "verified": 3195,
+      "projections": 1960,
+      "failures": 0,
+      "fallbacks": 0,
+      "wrong_proofs": 0,
+      "pending": 245,
+      "matched": 159,
+      "records_sha256": "1e026fec9af0d8bda741b69bf1d4fba6d60e7d17e52047f1c34479ee0a423ec5",
+      "csv_sha256": "7f946a09298f07aeb6c0d03e04fa8b2943c85b2dcedeb5e8a363e78a181fe38d"
+    },
+    "part_01": {
+      "verified": 3470,
+      "projections": 2160,
+      "failures": 0,
+      "fallbacks": 0,
+      "wrong_proofs": 0,
+      "pending": 270,
+      "matched": 171,
+      "records_sha256": "60d8d77a0321e8681f9139d4d4ee006a3fc44a9cdb1f6f10b1308a6a16eebec4",
+      "csv_sha256": "51781b0fe88cb538f502f34af205573fff9ef1f3c5fba3b5056c22e4d459e82c"
+    },
+    "part_02": {
+      "verified": 3316,
+      "projections": 2048,
+      "failures": 0,
+      "fallbacks": 0,
+      "wrong_proofs": 0,
+      "pending": 256,
+      "matched": 164,
+      "records_sha256": "db5865f883a833d96f47ea05837c0e2804b9031cd021c14793340df26587f535",
+      "csv_sha256": "d0baa01c17e0297aea9bd2a76fecbd573c0b042e72f8065a77b341e7b06613f8"
+    },
+    "part_03": {
+      "verified": 2997,
+      "projections": 1816,
+      "failures": 0,
+      "fallbacks": 0,
+      "wrong_proofs": 0,
+      "pending": 227,
+      "matched": 143,
+      "records_sha256": "f01238a76b64b5a0b4e4433097796cc64deeccac5f98f1b5b27222f10f133c43",
+      "csv_sha256": "81b73342c14466cdbb15f1a070dc00c593a91d5fefcd5f77166c603e5b9373c6"
+    },
+    "part_04": {
+      "verified": 3239,
+      "projections": 1992,
+      "failures": 0,
+      "fallbacks": 0,
+      "wrong_proofs": 0,
+      "pending": 249,
+      "matched": 149,
+      "records_sha256": "fe1b357fcc0d1242d660a5744932db3f1050b33b3f1d7a358bde6336ce074e09",
+      "csv_sha256": "76b445e89e5ca12ff76e6d8a5b6ee561f8a832a004fe9577c84632d4e74eca8c"
+    },
+    "part_05": {
+      "verified": 3195,
+      "projections": 1960,
+      "failures": 0,
+      "fallbacks": 0,
+      "wrong_proofs": 0,
+      "pending": 245,
+      "matched": 145,
+      "records_sha256": "e9c910907268ed9aad481bfddebcbc65e6150a1f827b5ea9242f724bc8368195",
+      "csv_sha256": "24e368051f0d9848e851af700ef64e278ebb7f97a14fbe9a87d9d4499932d503"
+    },
+    "part_06": {
+      "verified": 3173,
+      "projections": 1944,
+      "failures": 0,
+      "fallbacks": 0,
+      "wrong_proofs": 0,
+      "pending": 243,
+      "matched": 142,
+      "records_sha256": "8a80b61ce69dd4f217fb5d4aa75c4c7351b9713958be884c11a5e783e755ae22",
+      "csv_sha256": "cf7d0ab9f42dc6c3d813dc93020f16658e8a92ccb1dcf8c64f08015c7dc82042"
+    },
+    "part_07": {
+      "verified": 3151,
+      "projections": 1928,
+      "failures": 0,
+      "fallbacks": 0,
+      "wrong_proofs": 0,
+      "pending": 241,
+      "matched": 135,
+      "records_sha256": "76a9eb749396d5f4acf581f994ce0b80b8fe5826429130fe696128584760a410",
+      "csv_sha256": "8af5aa4a498d623219a509f37823fd97fd66abe83104a1841bf51619b8ef6cf5"
+    },
+    "part_08": {
+      "verified": 3184,
+      "projections": 1952,
+      "failures": 0,
+      "fallbacks": 0,
+      "wrong_proofs": 0,
+      "pending": 244,
+      "matched": 163,
+      "records_sha256": "8d2bc0f61a11223ca4468e20f237b4f391657c3b00f0e56f37e84c545d96e2e6",
+      "csv_sha256": "954c8030871d9b6506567348d93ffa86ca7a85ca057c1a24bad76bca7d4117db"
+    },
+    "part_09": {
+      "verified": 3041,
+      "projections": 1848,
+      "failures": 0,
+      "fallbacks": 0,
+      "wrong_proofs": 0,
+      "pending": 231,
+      "matched": 128,
+      "records_sha256": "47efb8bdc7b95f575bc1da79e3b877ee38da52a79fb0e1ceecb82c74343835c1",
+      "csv_sha256": "50e5a1898f23f16e0d5b77f533a9e412ea2720ad01062c0a1476ef17fec17313"
+    },
+    "part_10": {
+      "verified": 3316,
+      "projections": 2048,
+      "failures": 0,
+      "fallbacks": 0,
+      "wrong_proofs": 0,
+      "pending": 256,
+      "matched": 150,
+      "records_sha256": "6fceee7d2b85434491399008bd12f73b41a2f7c13a5259413c3b1d81e1957bc6",
+      "csv_sha256": "aebb83b0e2d6cdb74f1efe868aca8fbf9023f13ddd7f49b279f549cd1fe2e49f"
+    },
+    "part_11": {
+      "verified": 3151,
+      "projections": 1928,
+      "failures": 0,
+      "fallbacks": 0,
+      "wrong_proofs": 0,
+      "pending": 241,
+      "matched": 155,
+      "records_sha256": "476636c70dfa1288af727cf3aaec0937a9d356360ae5f3d676f969a3d0a9a406",
+      "csv_sha256": "34ffdbfc2b85516721024eed24b11a17272d9e3dbf9ccf1c28a4f2406de0478b"
+    },
+    "part_12": {
+      "verified": 3316,
+      "projections": 2048,
+      "failures": 0,
+      "fallbacks": 0,
+      "wrong_proofs": 0,
+      "pending": 256,
+      "matched": 149,
+      "records_sha256": "dd16743f34323112126005e5f0e0d3cd4d717b77a5edd5f2539a6fcf53faada7",
+      "csv_sha256": "dfa07e850826765cd47dc5cd3c483fa2e3bd6144993d1abd8a8f7f1029ae04e1"
+    },
+    "part_13": {
+      "verified": 3327,
+      "projections": 2056,
+      "failures": 0,
+      "fallbacks": 0,
+      "wrong_proofs": 0,
+      "pending": 257,
+      "matched": 146,
+      "records_sha256": "57eb1d2aac5aa954a00ea88ae650aadc72e53c3fde4ab2ab876e7d4db33ac808",
+      "csv_sha256": "43061914a533b33ba9f58ab3db5497b55405dc7e9318f49ddd2d945797c84ecd"
+    },
+    "part_14": {
+      "verified": 3250,
+      "projections": 2000,
+      "failures": 0,
+      "fallbacks": 0,
+      "wrong_proofs": 0,
+      "pending": 250,
+      "matched": 147,
+      "records_sha256": "2b9b21408a7ee36e4b7adb50dbad73b398e0068fe502c032e98d7532e838c555",
+      "csv_sha256": "93c8eb163f92278e49463e5568abb62b919747da8720d44cd5af29b8939cb5d2"
+    },
+    "part_15": {
+      "verified": 3140,
+      "projections": 1920,
+      "failures": 0,
+      "fallbacks": 0,
+      "wrong_proofs": 0,
+      "pending": 240,
+      "matched": 151,
+      "records_sha256": "5d0eed4751e518546909f7dab875a5e847bb76d5c4a40bf13e58cd20758e1550",
+      "csv_sha256": "a681d4abfbd559ec1cf644b32281ae7c1d303d9f4a08d38b11da77d26ac10798"
+    }
+  },
+  "trials": 8000,
+  "verified": 51461,
+  "projections": 31608,
+  "failures": 0,
+  "fallbacks": 0,
+  "wrong_proofs": 0,
+  "pending": 3951,
+  "matched": 2397
+}

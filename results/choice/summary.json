@@ -1,0 +1,531 @@
+{
+  "suites": {
+    "reference": {
+      "all": {
+        "n": 3600,
+        "best_realized": 3369,
+        "arms": {
+          "triage": {
+            "actions": {
+              "stop": 2310,
+              "calibrate": 677,
+              "measure": 613
+            },
+            "correct": 3284,
+            "regret": 85,
+            "covered": 3600,
+            "wrong": 0,
+            "inconclusive": 316,
+            "failed": 0,
+            "mean_width": 0.0622811006121301
+          },
+          "adjusted": {
+            "actions": {
+              "stop": 2310,
+              "calibrate": 636,
+              "measure": 654
+            },
+            "correct": 3286,
+            "regret": 83,
+            "covered": 3600,
+            "wrong": 0,
+            "inconclusive": 314,
+            "failed": 0,
+            "mean_width": 0.06223524717599131
+          },
+          "measure": {
+            "actions": {
+              "stop": 2310,
+              "measure": 1290
+            },
+            "correct": 3208,
+            "regret": 161,
+            "covered": 3600,
+            "wrong": 0,
+            "inconclusive": 392,
+            "failed": 0,
+            "mean_width": 0.06324658658317173
+          },
+          "calibrate": {
+            "actions": {
+              "stop": 2310,
+              "calibrate": 1290
+            },
+            "correct": 3037,
+            "regret": 332,
+            "covered": 3600,
+            "wrong": 0,
+            "inconclusive": 563,
+            "failed": 0,
+            "mean_width": 0.06266757382072163
+          }
+        },
+        "mean_spend": 4403.2
+      },
+      "pending": {
+        "n": 1290,
+        "best_realized": 1059,
+        "arms": {
+          "triage": {
+            "actions": {
+              "calibrate": 677,
+              "measure": 613
+            },
+            "correct": 974,
+            "regret": 85,
+            "covered": 1290,
+            "wrong": 0,
+            "inconclusive": 316,
+            "failed": 0,
+            "mean_width": 0.06114191217557983
+          },
+          "adjusted": {
+            "actions": {
+              "calibrate": 636,
+              "measure": 654
+            },
+            "correct": 976,
+            "regret": 83,
+            "covered": 1290,
+            "wrong": 0,
+            "inconclusive": 314,
+            "failed": 0,
+            "mean_width": 0.0610139490979832
+          },
+          "measure": {
+            "actions": {
+              "measure": 1290
+            },
+            "correct": 898,
+            "regret": 161,
+            "covered": 1290,
+            "wrong": 0,
+            "inconclusive": 392,
+            "failed": 0,
+            "mean_width": 0.06383629162964946
+          },
+          "calibrate": {
+            "actions": {
+              "calibrate": 1290
+            },
+            "correct": 727,
+            "regret": 332,
+            "covered": 1290,
+            "wrong": 0,
+            "inconclusive": 563,
+            "failed": 0,
+            "mean_width": 0.06222044206002131
+          }
+        },
+        "mean_spend": 12288.0
+      },
+      "effects": {
+        "adjusted_vs_triage": {
+          "n": 1290,
+          "wins": 4,
+          "losses": 2,
+          "estimate": 0.0015503875968992248,
+          "low": "-40573143/5000000000",
+          "high": "27879891/2500000000"
+        },
+        "triage_vs_measure": {
+          "n": 1290,
+          "wins": 128,
+          "losses": 52,
+          "estimate": 0.05891472868217054,
+          "low": "80257363/5000000000",
+          "high": "1011345733/10000000000"
+        },
+        "triage_vs_calibrate": {
+          "n": 1290,
+          "wins": 280,
+          "losses": 33,
+          "estimate": 0.19147286821705425,
+          "low": "1416552013/10000000000",
+          "high": "598132397/2500000000"
+        },
+        "adjusted_vs_measure": {
+          "n": 1290,
+          "wins": 126,
+          "losses": 48,
+          "estimate": 0.06046511627906977,
+          "low": "183845223/10000000000",
+          "high": "509408849/5000000000"
+        },
+        "adjusted_vs_calibrate": {
+          "n": 1290,
+          "wins": 284,
+          "losses": 35,
+          "estimate": 0.1930232558139535,
+          "low": "1426419169/10000000000",
+          "high": "241355923/1000000000"
+        }
+      },
+      "transitions": {
+        "measure_to_measure": {
+          "n": 604,
+          "wins": 0,
+          "losses": 0
+        },
+        "measure_to_calibrate": {
+          "n": 9,
+          "wins": 0,
+          "losses": 0
+        },
+        "calibrate_to_measure": {
+          "n": 50,
+          "wins": 4,
+          "losses": 2
+        },
+        "calibrate_to_calibrate": {
+          "n": 627,
+          "wins": 0,
+          "losses": 0
+        }
+      },
+      "same_cost": true,
+      "forecast": {
+        "measure": {
+          "mean_prediction": 0.5274583519535473,
+          "fraction_decisive": 0.6961240310077519,
+          "brier": 0.1795744553864886,
+          "bins": [
+            {
+              "bin": 0,
+              "n": 260,
+              "mean_prediction": 0.07476720019418462,
+              "fraction_decisive": 0.2692307692307692
+            },
+            {
+              "bin": 1,
+              "n": 166,
+              "mean_prediction": 0.3029806169993795,
+              "fraction_decisive": 0.5662650602409639
+            },
+            {
+              "bin": 2,
+              "n": 234,
+              "mean_prediction": 0.5102170374609915,
+              "fraction_decisive": 0.7136752136752137
+            },
+            {
+              "bin": 3,
+              "n": 340,
+              "mean_prediction": 0.7170043039990088,
+              "fraction_decisive": 0.8794117647058823
+            },
+            {
+              "bin": 4,
+              "n": 290,
+              "mean_prediction": 0.8534992049039862,
+              "fraction_decisive": 0.9241379310344827
+            }
+          ]
+        },
+        "calibrate": {
+          "mean_prediction": 0.5106539701384001,
+          "fraction_decisive": 0.5635658914728682,
+          "brier": 0.09402424806390325,
+          "bins": [
+            {
+              "bin": 0,
+              "n": 444,
+              "mean_prediction": 0.033360270732777024,
+              "fraction_decisive": 0.05855855855855856
+            },
+            {
+              "bin": 1,
+              "n": 98,
+              "mean_prediction": 0.294630074964551,
+              "fraction_decisive": 0.4387755102040816
+            },
+            {
+              "bin": 2,
+              "n": 106,
+              "mean_prediction": 0.501261812708934,
+              "fraction_decisive": 0.6698113207547169
+            },
+            {
+              "bin": 3,
+              "n": 153,
+              "mean_prediction": 0.7096832479334247,
+              "fraction_decisive": 0.7843137254901961
+            },
+            {
+              "bin": 4,
+              "n": 489,
+              "mean_prediction": 0.9270810324042863,
+              "fraction_decisive": 0.9550102249488752
+            }
+          ]
+        }
+      }
+    },
+    "transfer": {
+      "all": {
+        "n": 3600,
+        "best_realized": 2423,
+        "arms": {
+          "triage": {
+            "actions": {
+              "calibrate": 2959,
+              "stop": 638,
+              "measure": 3
+            },
+            "correct": 2307,
+            "regret": 116,
+            "covered": 3600,
+            "wrong": 0,
+            "inconclusive": 1293,
+            "failed": 0,
+            "mean_width": 0.2108124579865712
+          },
+          "adjusted": {
+            "actions": {
+              "calibrate": 2905,
+              "stop": 638,
+              "measure": 57
+            },
+            "correct": 2307,
+            "regret": 116,
+            "covered": 3600,
+            "wrong": 0,
+            "inconclusive": 1293,
+            "failed": 0,
+            "mean_width": 0.21100591580350864
+          },
+          "measure": {
+            "actions": {
+              "measure": 2962,
+              "stop": 638
+            },
+            "correct": 1489,
+            "regret": 934,
+            "covered": 3600,
+            "wrong": 0,
+            "inconclusive": 2111,
+            "failed": 0,
+            "mean_width": 0.22824395079136803
+          },
+          "calibrate": {
+            "actions": {
+              "calibrate": 2962,
+              "stop": 638
+            },
+            "correct": 2307,
+            "regret": 116,
+            "covered": 3600,
+            "wrong": 0,
+            "inconclusive": 1293,
+            "failed": 0,
+            "mean_width": 0.2107863828566339
+          }
+        },
+        "mean_spend": 10110.293333333333
+      },
+      "pending": {
+        "n": 2962,
+        "best_realized": 1785,
+        "arms": {
+          "triage": {
+            "actions": {
+              "calibrate": 2959,
+              "measure": 3
+            },
+            "correct": 1669,
+            "regret": 116,
+            "covered": 2962,
+            "wrong": 0,
+            "inconclusive": 1293,
+            "failed": 0,
+            "mean_width": 0.20904338366928676
+          },
+          "adjusted": {
+            "actions": {
+              "calibrate": 2905,
+              "measure": 57
+            },
+            "correct": 1669,
+            "regret": 116,
+            "covered": 2962,
+            "wrong": 0,
+            "inconclusive": 1293,
+            "failed": 0,
+            "mean_width": 0.20927851133335656
+          },
+          "measure": {
+            "actions": {
+              "measure": 2962
+            },
+            "correct": 851,
+            "regret": 934,
+            "covered": 2962,
+            "wrong": 0,
+            "inconclusive": 2111,
+            "failed": 0,
+            "mean_width": 0.2302295329256232
+          },
+          "calibrate": {
+            "actions": {
+              "calibrate": 2962
+            },
+            "correct": 1669,
+            "regret": 116,
+            "covered": 2962,
+            "wrong": 0,
+            "inconclusive": 1293,
+            "failed": 0,
+            "mean_width": 0.20901169208664858
+          }
+        },
+        "mean_spend": 12288.0
+      },
+      "effects": {
+        "adjusted_vs_triage": {
+          "n": 2962,
+          "wins": 0,
+          "losses": 0,
+          "estimate": 0.0,
+          "low": "-22542453/10000000000",
+          "high": "22542453/10000000000"
+        },
+        "triage_vs_measure": {
+          "n": 2962,
+          "wins": 934,
+          "losses": 116,
+          "estimate": 0.2761647535449021,
+          "low": "1193141029/5000000000",
+          "high": "3124689407/10000000000"
+        },
+        "triage_vs_calibrate": {
+          "n": 2962,
+          "wins": 0,
+          "losses": 0,
+          "estimate": 0.0,
+          "low": "-22542453/10000000000",
+          "high": "22542453/10000000000"
+        },
+        "adjusted_vs_measure": {
+          "n": 2962,
+          "wins": 934,
+          "losses": 116,
+          "estimate": 0.2761647535449021,
+          "low": "1193141029/5000000000",
+          "high": "3124689407/10000000000"
+        },
+        "adjusted_vs_calibrate": {
+          "n": 2962,
+          "wins": 0,
+          "losses": 0,
+          "estimate": 0.0,
+          "low": "-22542453/10000000000",
+          "high": "22542453/10000000000"
+        }
+      },
+      "transitions": {
+        "measure_to_measure": {
+          "n": 1,
+          "wins": 0,
+          "losses": 0
+        },
+        "measure_to_calibrate": {
+          "n": 2,
+          "wins": 0,
+          "losses": 0
+        },
+        "calibrate_to_measure": {
+          "n": 56,
+          "wins": 0,
+          "losses": 0
+        },
+        "calibrate_to_calibrate": {
+          "n": 2903,
+          "wins": 0,
+          "losses": 0
+        }
+      },
+      "same_cost": true,
+      "forecast": {
+        "measure": {
+          "mean_prediction": 0.2868143727139173,
+          "fraction_decisive": 0.287305874409183,
+          "brier": 0.11862159642756517,
+          "bins": [
+            {
+              "bin": 0,
+              "n": 1628,
+              "mean_prediction": 0.04028124663210627,
+              "fraction_decisive": 0.05098280098280098
+            },
+            {
+              "bin": 1,
+              "n": 350,
+              "mean_prediction": 0.2976134703579343,
+              "fraction_decisive": 0.32571428571428573
+            },
+            {
+              "bin": 2,
+              "n": 311,
+              "mean_prediction": 0.5005065337827138,
+              "fraction_decisive": 0.5080385852090032
+            },
+            {
+              "bin": 3,
+              "n": 367,
+              "mean_prediction": 0.7030878675993951,
+              "fraction_decisive": 0.6784741144414169
+            },
+            {
+              "bin": 4,
+              "n": 306,
+              "mean_prediction": 0.8696431647741013,
+              "fraction_decisive": 0.8071895424836601
+            }
+          ]
+        },
+        "calibrate": {
+          "mean_prediction": 0.5232567195693305,
+          "fraction_decisive": 0.5634706279540851,
+          "brier": 0.11816421810980082,
+          "bins": [
+            {
+              "bin": 0,
+              "n": 921,
+              "mean_prediction": 0.04874281669687839,
+              "fraction_decisive": 0.09771986970684039
+            },
+            {
+              "bin": 1,
+              "n": 301,
+              "mean_prediction": 0.2981377383823289,
+              "fraction_decisive": 0.42524916943521596
+            },
+            {
+              "bin": 2,
+              "n": 311,
+              "mean_prediction": 0.5046459278723248,
+              "fraction_decisive": 0.5562700964630225
+            },
+            {
+              "bin": 3,
+              "n": 362,
+              "mean_prediction": 0.7127946823183288,
+              "fraction_decisive": 0.7513812154696132
+            },
+            {
+              "bin": 4,
+              "n": 1067,
+              "mean_prediction": 0.9374679019361978,
+              "fraction_decisive": 0.9428303655107779
+            }
+          ]
+        }
+      }
+    }
+  },
+  "beats_both_controls": {
+    "adjusted": false,
+    "triage": false
+  },
+  "promote_adjusted": false
+}

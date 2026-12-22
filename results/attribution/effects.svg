@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="740" viewBox="0 0 1200 740" role="img" aria-labelledby="title desc">
+<title id="title">Which frequencies help choose the next acquisition?</title>
+<desc id="desc">Paired gains in correct decisions in percentage points. Main measurements contribute positively. Calibration and interaction intervals cross zero.</desc>
+<rect width="1200" height="740" fill="#fbfaf6"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="32" y="45" font-size="29" font-weight="700" fill="#193243" text-anchor="start">Which frequencies help choose the next acquisition?</text>
+<text x="32" y="79" font-size="18" font-weight="400" fill="#506577" text-anchor="start">3,951 pending subjects   /   paired change in correct decisions   /   simultaneous 95% intervals</text>
+<text x="32" y="120" font-size="16" font-weight="650" fill="#193243" text-anchor="start">Effect</text>
+<text x="1166" y="120" font-size="16" font-weight="650" fill="#193243" text-anchor="end">Gain in points  [lower, upper]</text>
+<rect x="20" y="137" width="1160" height="186" fill="#eff3f2"/>
+<rect x="382" y="137" width="112" height="186" fill="#dce4e6"/>
+<rect x="20" y="340" width="1160" height="188" fill="#eff3f2"/>
+<rect x="382" y="340" width="112" height="188" fill="#dce4e6"/>
+<rect x="20" y="545" width="1160" height="99" fill="#eff3f2"/>
+<rect x="382" y="545" width="112" height="99" fill="#dce4e6"/>
+<path d="M382 132 L382 644" stroke="#d0dadb" stroke-width="1"/>
+<text x="382" y="120" font-size="15" font-weight="600" fill="#193243" text-anchor="middle">−2</text>
+<path d="M438 132 L438 644" stroke="#617684" stroke-width="1.6"/>
+<text x="438" y="120" font-size="15" font-weight="600" fill="#193243" text-anchor="middle">0</text>
+<path d="M494 132 L494 644" stroke="#d0dadb" stroke-width="1"/>
+<text x="494" y="120" font-size="15" font-weight="600" fill="#193243" text-anchor="middle">2</text>
+<path d="M550 132 L550 644" stroke="#d0dadb" stroke-width="1"/>
+<text x="550" y="120" font-size="15" font-weight="600" fill="#193243" text-anchor="middle">4</text>
+<path d="M606 132 L606 644" stroke="#d0dadb" stroke-width="1"/>
+<text x="606" y="120" font-size="15" font-weight="600" fill="#193243" text-anchor="middle">6</text>
+<path d="M662 132 L662 644" stroke="#d0dadb" stroke-width="1"/>
+<text x="662" y="120" font-size="15" font-weight="600" fill="#193243" text-anchor="middle">8</text>
+<path d="M718 132 L718 644" stroke="#d0dadb" stroke-width="1"/>
+<text x="718" y="120" font-size="15" font-weight="600" fill="#193243" text-anchor="middle">10</text>
+<path d="M774 132 L774 644" stroke="#d0dadb" stroke-width="1"/>
+<text x="774" y="120" font-size="15" font-weight="600" fill="#193243" text-anchor="middle">12</text>
+<path d="M830 132 L830 644" stroke="#d0dadb" stroke-width="1"/>
+<text x="830" y="120" font-size="15" font-weight="600" fill="#193243" text-anchor="middle">14</text>
+<path d="M886 132 L886 644" stroke="#d0dadb" stroke-width="1"/>
+<text x="886" y="120" font-size="15" font-weight="600" fill="#193243" text-anchor="middle">16</text>
+<text x="32" y="168" font-size="17" font-weight="600" fill="#304e77" text-anchor="start">Both inputs together</text>
+<path d="M707.84267128 162 L834.6482422 162" stroke="#304e77" stroke-width="3"/>
+<path d="M707.84267128 156 L707.84267128 168" stroke="#304e77" stroke-width="2"/>
+<path d="M834.6482422 156 L834.6482422 168" stroke="#304e77" stroke-width="2"/>
+<circle cx="771.7889141989369" cy="162" r="5.5" fill="#304e77"/>
+<text x="1166" y="168" font-size="16" font-weight="600" fill="#193243" text-anchor="end">+11.92  [+9.64, +14.17]</text>
+<text x="32" y="212" font-size="17" font-weight="600" fill="#0c6959" text-anchor="start">Main contribution</text>
+<path d="M738.07958778 206 L853.18537452 206" stroke="#0c6959" stroke-width="3"/>
+<path d="M738.07958778 200 L738.07958778 212" stroke="#0c6959" stroke-width="2"/>
+<path d="M853.18537452 200 L853.18537452 212" stroke="#0c6959" stroke-width="2"/>
+<circle cx="796.2384206529993" cy="206" r="5.5" fill="#0c6959"/>
+<text x="1166" y="212" font-size="16" font-weight="600" fill="#193243" text-anchor="end">+12.79  [+10.72, +14.83]</text>
+<text x="32" y="256" font-size="17" font-weight="600" fill="#91491c" text-anchor="start">Calibration contribution</text>
+<path d="M375.36810844 250 L451.832903 250" stroke="#91491c" stroke-width="3"/>
+<path d="M375.36810844 244 L375.36810844 256" stroke="#91491c" stroke-width="2"/>
+<path d="M451.832903 244 L451.832903 256" stroke="#91491c" stroke-width="2"/>
+<circle cx="413.55049354593774" cy="250" r="5.5" fill="#91491c"/>
+<text x="1166" y="256" font-size="16" font-weight="600" fill="#193243" text-anchor="end">−0.87  [−2.24, +0.49]</text>
+<text x="32" y="300" font-size="17" font-weight="600" fill="#304e77" text-anchor="start">Interaction</text>
+<path d="M379.20967232 294 L532.13926144 294" stroke="#304e77" stroke-width="3"/>
+<path d="M379.20967232 288 L379.20967232 300" stroke="#304e77" stroke-width="2"/>
+<path d="M532.13926144 288 L532.13926144 300" stroke="#304e77" stroke-width="2"/>
+<circle cx="455.717033662364" cy="294" r="5.5" fill="#304e77"/>
+<text x="1166" y="300" font-size="16" font-weight="600" fill="#193243" text-anchor="end">+0.63  [−2.10, +3.36]</text>
+<text x="32" y="373" font-size="17" font-weight="600" fill="#0c6959" text-anchor="start">Main restored first</text>
+<path d="M731.40374588 367 L842.15405072 367" stroke="#0c6959" stroke-width="3"/>
+<path d="M731.40374588 361 L731.40374588 373" stroke="#0c6959" stroke-width="2"/>
+<path d="M842.15405072 361 L842.15405072 373" stroke="#0c6959" stroke-width="2"/>
+<circle cx="787.3799038218173" cy="367" r="5.5" fill="#0c6959"/>
+<text x="1166" y="373" font-size="16" font-weight="600" fill="#193243" text-anchor="end">+12.48  [+10.48, +14.43]</text>
+<text x="32" y="417" font-size="17" font-weight="600" fill="#0c6959" text-anchor="start">Main restored last</text>
+<path d="M744.7554296799999 411 L864.21669832 411" stroke="#0c6959" stroke-width="3"/>
+<path d="M744.7554296799999 405 L744.7554296799999 417" stroke="#0c6959" stroke-width="2"/>
+<path d="M864.21669832 405 L864.21669832 417" stroke="#0c6959" stroke-width="2"/>
+<circle cx="805.0969374841811" cy="411" r="5.5" fill="#0c6959"/>
+<text x="1166" y="417" font-size="16" font-weight="600" fill="#193243" text-anchor="end">+13.11  [+10.96, +15.22]</text>
+<text x="32" y="461" font-size="17" font-weight="600" fill="#91491c" text-anchor="start">Calibration restored first</text>
+<path d="M370.5853632 455 L438.94118136 455" stroke="#91491c" stroke-width="3"/>
+<path d="M370.5853632 449 L370.5853632 461" stroke="#91491c" stroke-width="2"/>
+<path d="M438.94118136 449 L438.94118136 461" stroke="#91491c" stroke-width="2"/>
+<circle cx="404.69197671475575" cy="455" r="5.5" fill="#91491c"/>
+<text x="1166" y="461" font-size="16" font-weight="600" fill="#193243" text-anchor="end">−1.19  [−2.41, +0.03]</text>
+<text x="32" y="505" font-size="17" font-weight="600" fill="#91491c" text-anchor="start">Calibration restored last</text>
+<path d="M380.15085368 499 L464.72462464 499" stroke="#91491c" stroke-width="3"/>
+<path d="M380.15085368 493 L380.15085368 505" stroke="#91491c" stroke-width="2"/>
+<path d="M464.72462464 493 L464.72462464 505" stroke="#91491c" stroke-width="2"/>
+<circle cx="422.4090103771197" cy="499" r="5.5" fill="#91491c"/>
+<text x="1166" y="505" font-size="16" font-weight="600" fill="#193243" text-anchor="end">−0.56  [−2.07, +0.95]</text>
+<text x="32" y="577" font-size="17" font-weight="600" fill="#304e77" text-anchor="start">Main minus calibration</text>
+<path d="M758.52287232 571 L881.59108164 571" stroke="#304e77" stroke-width="3"/>
+<path d="M758.52287232 565 L758.52287232 577" stroke="#304e77" stroke-width="2"/>
+<path d="M881.59108164 565 L881.59108164 577" stroke="#304e77" stroke-width="2"/>
+<circle cx="820.6879271070616" cy="571" r="5.5" fill="#304e77"/>
+<text x="1166" y="577" font-size="16" font-weight="600" fill="#193243" text-anchor="end">+13.67  [+11.45, +15.84]</text>
+<text x="32" y="623" font-size="17" font-weight="600" fill="#304e77" text-anchor="start">Both pending (n = 2,397)</text>
+<path d="M506.75949248 617 L639.4602514400001 617" stroke="#304e77" stroke-width="3"/>
+<path d="M506.75949248 611 L506.75949248 623" stroke="#304e77" stroke-width="2"/>
+<path d="M639.4602514400001 611 L639.4602514400001 623" stroke="#304e77" stroke-width="2"/>
+<circle cx="573.5027117229871" cy="617" r="5.5" fill="#304e77"/>
+<text x="1166" y="623" font-size="16" font-weight="600" fill="#193243" text-anchor="end">+4.84  [+2.46, +7.20]</text>
+<text x="32" y="681" font-size="16" font-weight="600" fill="#193243" text-anchor="start">The shaded band spans ±2 percentage points. The last row repeats the earlier comparison on an eligible subset.</text>
+<text x="32" y="705" font-size="15" font-weight="400" fill="#506577" text-anchor="start">An independent sample from the same population replaces a stream for scoring only. The subject supplies every scientific verdict.</text>
+</g></svg>

@@ -1,0 +1,20 @@
+{
+  "wrong_unchosen": 0,
+  "verified_unchosen": 422,
+  "subjects": 211,
+  "selected_losses": 16,
+  "correct": {
+    "uniform_calibrate": 80,
+    "uniform_measure": 153,
+    "cross_measure": 185,
+    "cross_calibrate": 182
+  },
+  "correct_among_losses": {
+    "uniform_calibrate": 0,
+    "uniform_measure": 16,
+    "cross_measure": 16,
+    "cross_calibrate": 0
+  },
+  "records_sha256": "d6b36c9dc67225135494b3da2abaf28db12d036c6b27478a864628bc788363ee",
+  "note_sha256": "015c8e68015026e8c3d6405d03ff0404c2292b5ab77b0a86e7bbf9699f02b7b6"
+}

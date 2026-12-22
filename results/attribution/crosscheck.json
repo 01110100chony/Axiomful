@@ -1,0 +1,8 @@
+{
+  "units": 8000,
+  "pending": 3951,
+  "matched": 2397,
+  "intervals": 115,
+  "max_outward_difference": 1.806116645131084e-10,
+  "component_identities": true
+}

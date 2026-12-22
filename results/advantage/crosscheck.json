@@ -1,0 +1,42 @@
+{
+  "matched": {
+    "development": 4800,
+    "validation": 9600
+  },
+  "fit_bins": 36,
+  "intervals": 18,
+  "max_outward_difference": 1.613478239903543e-10,
+  "max_forecast_difference": 9.744982598647312e-13,
+  "validation": {
+    "triage": {
+      "correct": 7503,
+      "covered": 9600,
+      "observed_boxes": 9341,
+      "spend": 58322944
+    },
+    "learned": {
+      "correct": 7499,
+      "covered": 9600,
+      "observed_boxes": 9341,
+      "spend": 58322944
+    },
+    "balance": {
+      "correct": 7269,
+      "covered": 9600,
+      "observed_boxes": 9345,
+      "spend": 58322944
+    },
+    "measure": {
+      "correct": 5788,
+      "covered": 9600,
+      "observed_boxes": 9367,
+      "spend": 58322944
+    },
+    "calibrate": {
+      "correct": 6728,
+      "covered": 9599,
+      "observed_boxes": 9332,
+      "spend": 58322944
+    }
+  }
+}

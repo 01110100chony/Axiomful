@@ -1,0 +1,14 @@
+{
+  "pending_per_suite": 60,
+  "plans_and_terminals": 240,
+  "planning_ms": {
+    "triage": {
+      "mean": 90.0291275,
+      "median": 90.34705
+    },
+    "adjusted": {
+      "mean": 90.32469833333333,
+      "median": 91.5359
+    }
+  }
+}

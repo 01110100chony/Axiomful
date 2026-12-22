@@ -1,0 +1,110 @@
+{
+  "inputs": {
+    "protocol.json": "b43a960ff7e5bc78eef5044e9cf057395d7d3738831119752f5e5e31722adcab",
+    "PROTOCOL.md": "601771b5a5931a976edf88ad12dc3ef2e6ec91cec52032cc5732ee017c757f7c",
+    "../frequencies/protocol.json": "5621e2fb9d3d8d090b70cfbe7fd1e04540d58450f97344974386da18af871c23"
+  },
+  "cells": {
+    "part_00": {
+      "verified": 1741,
+      "failures": 0,
+      "projections": 456,
+      "attempts": 29,
+      "records_sha256": "aff17d44c481d6f99819804fb2bffb3f958e8e2c1c586d426afa712cb85493ef",
+      "verified_sha256": "8972edca3f06238201540d1adb1b8c04d4c94c73cc0af8c4c394a713ad12f312"
+    },
+    "part_01": {
+      "verified": 1718,
+      "failures": 0,
+      "projections": 444,
+      "attempts": 30,
+      "records_sha256": "a93a927e41c10cc5f7e17a32b5b64f6be720e92ee2fd51a69d744fbda4d5a4ca",
+      "verified_sha256": "b67e997aadab06422999cdfdfc68f9ce8ba13d4ec0962b24b5d6860d81157bfb"
+    },
+    "part_02": {
+      "verified": 1731,
+      "failures": 0,
+      "projections": 450,
+      "attempts": 31,
+      "records_sha256": "0424a2f1981b6b528d14a535ecbe06d28f5dba17ec04285c4cd5cb37739aa5c7",
+      "verified_sha256": "2b28a6d424a5da2d1150e4176d81f517d5c72a9d3399264c949684aa001f8988"
+    },
+    "part_03": {
+      "verified": 1812,
+      "failures": 0,
+      "projections": 488,
+      "attempts": 36,
+      "records_sha256": "b509d4e0bb73fb96d4d67ae6b93a75381a7bc1e02ff14ea06a7129c320583657",
+      "verified_sha256": "1230eda60f5bb1f7eccc57eaf5df87fc74d8d7ac6a72bf9f161be763bed5077c"
+    },
+    "part_04": {
+      "verified": 1782,
+      "failures": 0,
+      "projections": 476,
+      "attempts": 30,
+      "records_sha256": "f35a3ac661c752c3c71cef4cd1489e64ffea49bbd9caa4eb35c3db0a9cf7f82d",
+      "verified_sha256": "85146219e738df7d064d4cfec81d4ac7034db0c330ead269bd3b06d99db7f845"
+    },
+    "part_05": {
+      "verified": 1792,
+      "failures": 0,
+      "projections": 480,
+      "attempts": 32,
+      "records_sha256": "efa634a0fa8b9b5e48846a886402ab1b53d39877fa506707a627b63cdf5981f2",
+      "verified_sha256": "02e4c4de580bcb3980534201f0ad4bb2cc2b721e4cd46d2ef7bfe7407b149707"
+    },
+    "part_06": {
+      "verified": 1761,
+      "failures": 0,
+      "projections": 468,
+      "attempts": 25,
+      "records_sha256": "f6358b719971725815abe59dd596a057eb920b0f5a0ad5c54faafdd43234b0bb",
+      "verified_sha256": "6dcf48c2ace5f18cb6e79fac11c56384036cd0057fd62052f0d69d499671c026"
+    },
+    "part_07": {
+      "verified": 1757,
+      "failures": 0,
+      "projections": 464,
+      "attempts": 29,
+      "records_sha256": "8cde712ef31138a9337df825f1770fd41d84cc4ff81c38f4fab7e5dee0b7266a",
+      "verified_sha256": "9c9684c939439545edb011ae3289d5f7e3e73b8343808d355df698990fffd36d"
+    },
+    "part_08": {
+      "verified": 1797,
+      "failures": 0,
+      "projections": 484,
+      "attempts": 29,
+      "records_sha256": "b865e913c62602805b82aff5aa7b117db35d7bfb4ea839fbee345add1c1beb71",
+      "verified_sha256": "fab570875ca2c15bada2f69d304c06a8f292c811cf139dbb0fef71d54566eb16"
+    },
+    "part_09": {
+      "verified": 1766,
+      "failures": 0,
+      "projections": 470,
+      "attempts": 26,
+      "records_sha256": "8d892a20a7d5355326f20b565ffa0ba1443e0d3b99343fdcdf9edbd5f3b8ca8c",
+      "verified_sha256": "d8825fe9e28495f23830aa6c97beeb88fae69d5ef57ee8da737db0a72baaeb7c"
+    },
+    "part_10": {
+      "verified": 1723,
+      "failures": 0,
+      "projections": 448,
+      "attempts": 27,
+      "records_sha256": "2861d67082ebf7f56d0c9e42e59dd505367f0ff1e7a79505337c99218aaea050",
+      "verified_sha256": "2bb8bf916afbc734822cd1ca5819259524eff24f05fba5d653e8ec70bb310e54"
+    },
+    "part_11": {
+      "verified": 1686,
+      "failures": 0,
+      "projections": 432,
+      "attempts": 22,
+      "records_sha256": "cfff80e2ee2358a7b322948d510be6b005e5409d37db9b498f3516de73f6fc3d",
+      "verified_sha256": "5775714de38df22fd6f190df6bfc216ca9dac4cd9cdc7527f3fce464e2985494"
+    }
+  },
+  "trials": 4800,
+  "verified": 21066,
+  "failures": 0,
+  "projections": 5560,
+  "attempts": 346
+}

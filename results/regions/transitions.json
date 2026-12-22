@@ -1,0 +1,41 @@
+{
+  "transitions": {
+    "stop to stop": {
+      "subjects": 1854,
+      "wins": 0,
+      "losses": 0
+    },
+    "calibrate to calibrate": {
+      "subjects": 463,
+      "wins": 91,
+      "losses": 0
+    },
+    "measure to measure": {
+      "subjects": 589,
+      "wins": 102,
+      "losses": 0
+    },
+    "calibrate to stop": {
+      "subjects": 413,
+      "wins": 9,
+      "losses": 0
+    },
+    "measure to calibrate": {
+      "subjects": 211,
+      "wins": 45,
+      "losses": 16
+    },
+    "measure to stop": {
+      "subjects": 70,
+      "wins": 7,
+      "losses": 0
+    }
+  },
+  "aligned_with_mapped_row": [
+    3600,
+    2912,
+    2912,
+    2912,
+    2531
+  ]
+}

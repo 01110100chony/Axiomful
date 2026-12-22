@@ -1,0 +1,1158 @@
+{
+  "original": {
+    "n": 1816,
+    "arms": {
+      "uniform": {
+        "actions": {
+          "measure": 455,
+          "calibrate": 421,
+          "stop": 940
+        },
+        "decisions": {
+          "at_or_below": 849,
+          "above": 684,
+          "inconclusive": 283
+        },
+        "verified": 1816,
+        "correct": 1533,
+        "wrong": 0,
+        "covered": 1816,
+        "mean_spend": 5927.471365638767,
+        "mean_width": 0.0649805031645717
+      },
+      "focus": {
+        "actions": {
+          "measure": 298,
+          "stop": 1192,
+          "calibrate": 326
+        },
+        "decisions": {
+          "at_or_below": 906,
+          "above": 751,
+          "inconclusive": 159
+        },
+        "verified": 1816,
+        "correct": 1657,
+        "wrong": 0,
+        "covered": 1816,
+        "mean_spend": 4222.308370044053,
+        "mean_width": 0.060985922987817937,
+        "row_frequencies": [
+          {
+            "3": 1816
+          },
+          {
+            "3": 1816
+          },
+          {
+            "3": 1816
+          },
+          {
+            "3": 1816
+          },
+          {
+            "3": 1816
+          }
+        ]
+      },
+      "cross": {
+        "actions": {
+          "measure": 302,
+          "stop": 1160,
+          "calibrate": 354
+        },
+        "decisions": {
+          "at_or_below": 906,
+          "above": 751,
+          "inconclusive": 159
+        },
+        "verified": 1816,
+        "correct": 1657,
+        "wrong": 0,
+        "covered": 1816,
+        "mean_spend": 4438.837004405286,
+        "mean_width": 0.06171547496363648,
+        "row_frequencies": [
+          {
+            "3": 1816
+          },
+          {
+            "3": 1452,
+            "0": 364
+          },
+          {
+            "3": 1452,
+            "0": 364
+          },
+          {
+            "3": 1452,
+            "0": 364
+          },
+          {
+            "3": 1261,
+            "0": 364,
+            "2": 191
+          }
+        ]
+      }
+    }
+  },
+  "swapped": {
+    "n": 1784,
+    "arms": {
+      "uniform": {
+        "actions": {
+          "stop": 914,
+          "calibrate": 455,
+          "measure": 415
+        },
+        "decisions": {
+          "at_or_below": 797,
+          "above": 723,
+          "inconclusive": 264
+        },
+        "verified": 1784,
+        "correct": 1520,
+        "wrong": 0,
+        "covered": 1784,
+        "mean_spend": 5992.466367713005,
+        "mean_width": 0.06673512969494683
+      },
+      "focus": {
+        "actions": {
+          "stop": 661,
+          "calibrate": 541,
+          "measure": 582
+        },
+        "decisions": {
+          "at_or_below": 728,
+          "above": 583,
+          "inconclusive": 473
+        },
+        "verified": 1784,
+        "correct": 1311,
+        "wrong": 0,
+        "covered": 1784,
+        "mean_spend": 7735.103139013453,
+        "mean_width": 0.07046961562767512,
+        "row_frequencies": [
+          {
+            "3": 1784
+          },
+          {
+            "3": 1784
+          },
+          {
+            "3": 1784
+          },
+          {
+            "3": 1784
+          },
+          {
+            "3": 1784
+          }
+        ]
+      },
+      "cross": {
+        "actions": {
+          "stop": 1177,
+          "calibrate": 320,
+          "measure": 287
+        },
+        "decisions": {
+          "at_or_below": 839,
+          "above": 795,
+          "inconclusive": 150
+        },
+        "verified": 1784,
+        "correct": 1634,
+        "wrong": 0,
+        "covered": 1784,
+        "mean_spend": 4180.95067264574,
+        "mean_width": 0.06354809255657491,
+        "row_frequencies": [
+          {
+            "0": 1784
+          },
+          {
+            "0": 1460,
+            "3": 324
+          },
+          {
+            "0": 1460,
+            "3": 324
+          },
+          {
+            "0": 1460,
+            "3": 324
+          },
+          {
+            "0": 1270,
+            "3": 324,
+            "2": 190
+          }
+        ]
+      }
+    }
+  },
+  "worlds": {
+    "0": {
+      "name": "clean",
+      "theta": "117/500",
+      "n": 372,
+      "arms": {
+        "uniform": {
+          "actions": {
+            "stop": 232,
+            "measure": 133,
+            "calibrate": 7
+          },
+          "decisions": {
+            "at_or_below": 352,
+            "inconclusive": 20
+          },
+          "verified": 372,
+          "correct": 352,
+          "wrong": 0,
+          "covered": 372,
+          "mean_spend": 4624.5161290322585,
+          "mean_width": 0.028810337150578583
+        },
+        "focus": {
+          "actions": {
+            "stop": 231,
+            "measure": 134,
+            "calibrate": 7
+          },
+          "decisions": {
+            "at_or_below": 357,
+            "inconclusive": 15
+          },
+          "verified": 372,
+          "correct": 357,
+          "wrong": 0,
+          "covered": 372,
+          "mean_spend": 4657.548387096775,
+          "mean_width": 0.02848123413028615,
+          "row_frequencies": [
+            {
+              "3": 372
+            },
+            {
+              "3": 372
+            },
+            {
+              "3": 372
+            },
+            {
+              "3": 372
+            },
+            {
+              "3": 372
+            }
+          ]
+        },
+        "cross": {
+          "actions": {
+            "stop": 275,
+            "measure": 92,
+            "calibrate": 5
+          },
+          "decisions": {
+            "at_or_below": 366,
+            "inconclusive": 6
+          },
+          "verified": 372,
+          "correct": 366,
+          "wrong": 0,
+          "covered": 372,
+          "mean_spend": 3204.1290322580644,
+          "mean_width": 0.026618888641630815,
+          "row_frequencies": [
+            {
+              "0": 176,
+              "3": 196
+            },
+            {
+              "0": 176,
+              "3": 196
+            },
+            {
+              "0": 176,
+              "3": 196
+            },
+            {
+              "0": 176,
+              "3": 196
+            },
+            {
+              "0": 176,
+              "3": 196
+            }
+          ]
+        }
+      }
+    },
+    "1": {
+      "name": "clean",
+      "theta": "133/500",
+      "n": 393,
+      "arms": {
+        "uniform": {
+          "actions": {
+            "stop": 176,
+            "measure": 183,
+            "calibrate": 34
+          },
+          "decisions": {
+            "above": 339,
+            "inconclusive": 54
+          },
+          "verified": 393,
+          "correct": 339,
+          "wrong": 0,
+          "covered": 393,
+          "mean_spend": 6784.977099236641,
+          "mean_width": 0.028973660698695728
+        },
+        "focus": {
+          "actions": {
+            "stop": 179,
+            "calibrate": 35,
+            "measure": 179
+          },
+          "decisions": {
+            "above": 325,
+            "inconclusive": 68
+          },
+          "verified": 393,
+          "correct": 325,
+          "wrong": 0,
+          "covered": 393,
+          "mean_spend": 6691.175572519084,
+          "mean_width": 0.02880197785388786,
+          "row_frequencies": [
+            {
+              "3": 393
+            },
+            {
+              "3": 393
+            },
+            {
+              "3": 393
+            },
+            {
+              "3": 393
+            },
+            {
+              "3": 393
+            }
+          ]
+        },
+        "cross": {
+          "actions": {
+            "stop": 239,
+            "measure": 122,
+            "calibrate": 32
+          },
+          "decisions": {
+            "above": 371,
+            "inconclusive": 22
+          },
+          "verified": 393,
+          "correct": 371,
+          "wrong": 0,
+          "covered": 393,
+          "mean_spend": 4815.145038167939,
+          "mean_width": 0.027109255012173983,
+          "row_frequencies": [
+            {
+              "0": 194,
+              "3": 199
+            },
+            {
+              "0": 194,
+              "3": 199
+            },
+            {
+              "0": 194,
+              "3": 199
+            },
+            {
+              "0": 194,
+              "3": 199
+            },
+            {
+              "0": 194,
+              "3": 199
+            }
+          ]
+        }
+      }
+    },
+    "2": {
+      "name": "middle",
+      "theta": "11/50",
+      "n": 364,
+      "arms": {
+        "uniform": {
+          "actions": {
+            "stop": 236,
+            "calibrate": 73,
+            "measure": 55
+          },
+          "decisions": {
+            "at_or_below": 337,
+            "inconclusive": 27
+          },
+          "verified": 364,
+          "correct": 337,
+          "wrong": 0,
+          "covered": 364,
+          "mean_spend": 4321.054945054945,
+          "mean_width": 0.05471674469025775
+        },
+        "focus": {
+          "actions": {
+            "stop": 230,
+            "measure": 58,
+            "calibrate": 76
+          },
+          "decisions": {
+            "at_or_below": 338,
+            "inconclusive": 26
+          },
+          "verified": 364,
+          "correct": 338,
+          "wrong": 0,
+          "covered": 364,
+          "mean_spend": 4523.604395604396,
+          "mean_width": 0.05401001278526451,
+          "row_frequencies": [
+            {
+              "3": 364
+            },
+            {
+              "3": 364
+            },
+            {
+              "3": 364
+            },
+            {
+              "3": 364
+            },
+            {
+              "3": 364
+            }
+          ]
+        },
+        "cross": {
+          "actions": {
+            "stop": 293,
+            "calibrate": 47,
+            "measure": 24
+          },
+          "decisions": {
+            "at_or_below": 356,
+            "inconclusive": 8
+          },
+          "verified": 364,
+          "correct": 356,
+          "wrong": 0,
+          "covered": 364,
+          "mean_spend": 2396.835164835165,
+          "mean_width": 0.05046082336950444,
+          "row_frequencies": [
+            {
+              "0": 174,
+              "3": 190
+            },
+            {
+              "0": 174,
+              "3": 190
+            },
+            {
+              "0": 174,
+              "3": 190
+            },
+            {
+              "0": 174,
+              "3": 190
+            },
+            {
+              "0": 174,
+              "3": 190
+            }
+          ]
+        }
+      }
+    },
+    "3": {
+      "name": "middle",
+      "theta": "7/25",
+      "n": 363,
+      "arms": {
+        "uniform": {
+          "actions": {
+            "measure": 81,
+            "calibrate": 116,
+            "stop": 166
+          },
+          "decisions": {
+            "above": 309,
+            "inconclusive": 54
+          },
+          "verified": 363,
+          "correct": 309,
+          "wrong": 0,
+          "covered": 363,
+          "mean_spend": 6668.694214876033,
+          "mean_width": 0.05514555481845183
+        },
+        "focus": {
+          "actions": {
+            "measure": 77,
+            "calibrate": 125,
+            "stop": 161
+          },
+          "decisions": {
+            "above": 286,
+            "inconclusive": 77
+          },
+          "verified": 363,
+          "correct": 286,
+          "wrong": 0,
+          "covered": 363,
+          "mean_spend": 6837.9504132231405,
+          "mean_width": 0.055102493182257684,
+          "row_frequencies": [
+            {
+              "3": 363
+            },
+            {
+              "3": 363
+            },
+            {
+              "3": 363
+            },
+            {
+              "3": 363
+            },
+            {
+              "3": 363
+            }
+          ]
+        },
+        "cross": {
+          "actions": {
+            "calibrate": 86,
+            "stop": 244,
+            "measure": 33
+          },
+          "decisions": {
+            "above": 343,
+            "inconclusive": 20
+          },
+          "verified": 363,
+          "correct": 343,
+          "wrong": 0,
+          "covered": 363,
+          "mean_spend": 4028.2975206611573,
+          "mean_width": 0.05136439932065152,
+          "row_frequencies": [
+            {
+              "0": 196,
+              "3": 167
+            },
+            {
+              "0": 196,
+              "3": 167
+            },
+            {
+              "0": 196,
+              "3": 167
+            },
+            {
+              "0": 196,
+              "3": 167
+            },
+            {
+              "0": 196,
+              "3": 167
+            }
+          ]
+        }
+      }
+    },
+    "4": {
+      "name": "leaky",
+      "theta": "177/1000",
+      "n": 381,
+      "arms": {
+        "uniform": {
+          "actions": {
+            "calibrate": 218,
+            "stop": 163
+          },
+          "decisions": {
+            "inconclusive": 41,
+            "at_or_below": 340
+          },
+          "verified": 381,
+          "correct": 340,
+          "wrong": 0,
+          "covered": 381,
+          "mean_spend": 7030.929133858268,
+          "mean_width": 0.13470410753123227
+        },
+        "focus": {
+          "actions": {
+            "calibrate": 220,
+            "stop": 161
+          },
+          "decisions": {
+            "inconclusive": 51,
+            "at_or_below": 330
+          },
+          "verified": 381,
+          "correct": 330,
+          "wrong": 0,
+          "covered": 381,
+          "mean_spend": 7095.433070866142,
+          "mean_width": 0.13339894704864425,
+          "row_frequencies": [
+            {
+              "3": 381
+            },
+            {
+              "3": 381
+            },
+            {
+              "3": 381
+            },
+            {
+              "3": 381
+            },
+            {
+              "3": 381
+            }
+          ]
+        },
+        "cross": {
+          "actions": {
+            "calibrate": 163,
+            "stop": 218
+          },
+          "decisions": {
+            "at_or_below": 364,
+            "inconclusive": 17
+          },
+          "verified": 381,
+          "correct": 364,
+          "wrong": 0,
+          "covered": 381,
+          "mean_spend": 5257.070866141732,
+          "mean_width": 0.12839235309353758,
+          "row_frequencies": [
+            {
+              "0": 190,
+              "3": 191
+            },
+            {
+              "0": 190,
+              "3": 191
+            },
+            {
+              "0": 190,
+              "3": 191
+            },
+            {
+              "0": 190,
+              "3": 191
+            },
+            {
+              "2": 381
+            }
+          ]
+        }
+      }
+    },
+    "5": {
+      "name": "leaky",
+      "theta": "323/1000",
+      "n": 357,
+      "arms": {
+        "uniform": {
+          "actions": {
+            "calibrate": 239,
+            "stop": 118
+          },
+          "decisions": {
+            "above": 297,
+            "inconclusive": 60
+          },
+          "verified": 357,
+          "correct": 297,
+          "wrong": 0,
+          "covered": 357,
+          "mean_spend": 8226.420168067227,
+          "mean_width": 0.13665831234363104
+        },
+        "focus": {
+          "actions": {
+            "calibrate": 237,
+            "stop": 120
+          },
+          "decisions": {
+            "inconclusive": 76,
+            "above": 281
+          },
+          "verified": 357,
+          "correct": 281,
+          "wrong": 0,
+          "covered": 357,
+          "mean_spend": 8157.579831932773,
+          "mean_width": 0.13655770120889157,
+          "row_frequencies": [
+            {
+              "3": 357
+            },
+            {
+              "3": 357
+            },
+            {
+              "3": 357
+            },
+            {
+              "3": 357
+            },
+            {
+              "3": 357
+            }
+          ]
+        },
+        "cross": {
+          "actions": {
+            "calibrate": 157,
+            "stop": 200
+          },
+          "decisions": {
+            "above": 334,
+            "inconclusive": 23
+          },
+          "verified": 357,
+          "correct": 334,
+          "wrong": 0,
+          "covered": 357,
+          "mean_spend": 5403.966386554622,
+          "mean_width": 0.12935235307355558,
+          "row_frequencies": [
+            {
+              "0": 188,
+              "3": 169
+            },
+            {
+              "0": 188,
+              "3": 169
+            },
+            {
+              "0": 188,
+              "3": 169
+            },
+            {
+              "0": 188,
+              "3": 169
+            },
+            {
+              "0": 188,
+              "3": 169
+            }
+          ]
+        }
+      }
+    },
+    "6": {
+      "name": "detector_0.55",
+      "theta": "11/50",
+      "n": 349,
+      "arms": {
+        "uniform": {
+          "actions": {
+            "measure": 183,
+            "calibrate": 64,
+            "stop": 102
+          },
+          "decisions": {
+            "at_or_below": 252,
+            "inconclusive": 97
+          },
+          "verified": 349,
+          "correct": 252,
+          "wrong": 0,
+          "covered": 349,
+          "mean_spend": 8696.664756446991,
+          "mean_width": 0.06014244630051207
+        },
+        "focus": {
+          "actions": {
+            "measure": 190,
+            "stop": 102,
+            "calibrate": 57
+          },
+          "decisions": {
+            "at_or_below": 244,
+            "inconclusive": 105
+          },
+          "verified": 349,
+          "correct": 244,
+          "wrong": 0,
+          "covered": 349,
+          "mean_spend": 8696.664756446991,
+          "mean_width": 0.06101538278300046,
+          "row_frequencies": [
+            {
+              "3": 349
+            },
+            {
+              "3": 349
+            },
+            {
+              "3": 349
+            },
+            {
+              "3": 349
+            },
+            {
+              "3": 349
+            }
+          ]
+        },
+        "cross": {
+          "actions": {
+            "measure": 138,
+            "stop": 153,
+            "calibrate": 58
+          },
+          "decisions": {
+            "at_or_below": 294,
+            "inconclusive": 55
+          },
+          "verified": 349,
+          "correct": 294,
+          "wrong": 0,
+          "covered": 349,
+          "mean_spend": 6900.997134670487,
+          "mean_width": 0.05823712487009858,
+          "row_frequencies": [
+            {
+              "3": 174,
+              "0": 175
+            },
+            {
+              "3": 174,
+              "0": 175
+            },
+            {
+              "3": 174,
+              "0": 175
+            },
+            {
+              "3": 174,
+              "0": 175
+            },
+            {
+              "3": 174,
+              "0": 175
+            }
+          ]
+        }
+      }
+    },
+    "7": {
+      "name": "detector_0.55",
+      "theta": "7/25",
+      "n": 333,
+      "arms": {
+        "uniform": {
+          "actions": {
+            "calibrate": 87,
+            "measure": 203,
+            "stop": 43
+          },
+          "decisions": {
+            "above": 139,
+            "inconclusive": 194
+          },
+          "verified": 333,
+          "correct": 139,
+          "wrong": 0,
+          "covered": 333,
+          "mean_spend": 10701.261261261261,
+          "mean_width": 0.06370748283301171
+        },
+        "focus": {
+          "actions": {
+            "stop": 48,
+            "measure": 205,
+            "calibrate": 80
+          },
+          "decisions": {
+            "above": 120,
+            "inconclusive": 213
+          },
+          "verified": 333,
+          "correct": 120,
+          "wrong": 0,
+          "covered": 333,
+          "mean_spend": 10516.756756756757,
+          "mean_width": 0.06479713098332432,
+          "row_frequencies": [
+            {
+              "3": 333
+            },
+            {
+              "3": 333
+            },
+            {
+              "3": 333
+            },
+            {
+              "3": 333
+            },
+            {
+              "3": 333
+            }
+          ]
+        },
+        "cross": {
+          "actions": {
+            "stop": 78,
+            "measure": 167,
+            "calibrate": 88
+          },
+          "decisions": {
+            "above": 176,
+            "inconclusive": 157
+          },
+          "verified": 333,
+          "correct": 176,
+          "wrong": 0,
+          "covered": 333,
+          "mean_spend": 9409.72972972973,
+          "mean_width": 0.061160379843205465,
+          "row_frequencies": [
+            {
+              "3": 166,
+              "0": 167
+            },
+            {
+              "3": 166,
+              "0": 167
+            },
+            {
+              "3": 166,
+              "0": 167
+            },
+            {
+              "3": 166,
+              "0": 167
+            },
+            {
+              "3": 166,
+              "0": 167
+            }
+          ]
+        }
+      }
+    },
+    "8": {
+      "name": "leitura_11",
+      "theta": "219/1000",
+      "n": 365,
+      "arms": {
+        "uniform": {
+          "actions": {
+            "stop": 349,
+            "measure": 14,
+            "calibrate": 2
+          },
+          "decisions": {
+            "at_or_below": 365
+          },
+          "verified": 365,
+          "correct": 365,
+          "wrong": 0,
+          "covered": 365,
+          "mean_spend": 538.6520547945205,
+          "mean_width": 0.045226148429451586
+        },
+        "focus": {
+          "actions": {
+            "stop": 348,
+            "measure": 17
+          },
+          "decisions": {
+            "at_or_below": 365
+          },
+          "verified": 365,
+          "correct": 365,
+          "wrong": 0,
+          "covered": 365,
+          "mean_spend": 572.3178082191781,
+          "mean_width": 0.044792437504359614,
+          "row_frequencies": [
+            {
+              "3": 365
+            },
+            {
+              "3": 365
+            },
+            {
+              "3": 365
+            },
+            {
+              "3": 365
+            },
+            {
+              "3": 365
+            }
+          ]
+        },
+        "cross": {
+          "actions": {
+            "stop": 356,
+            "measure": 6,
+            "calibrate": 3
+          },
+          "decisions": {
+            "at_or_below": 365
+          },
+          "verified": 365,
+          "correct": 365,
+          "wrong": 0,
+          "covered": 365,
+          "mean_spend": 302.9917808219178,
+          "mean_width": 0.04427906668853452,
+          "row_frequencies": [
+            {
+              "3": 195,
+              "0": 170
+            },
+            {
+              "0": 195,
+              "3": 170
+            },
+            {
+              "0": 195,
+              "3": 170
+            },
+            {
+              "0": 195,
+              "3": 170
+            },
+            {
+              "0": 195,
+              "3": 170
+            }
+          ]
+        }
+      }
+    },
+    "9": {
+      "name": "leitura_11",
+      "theta": "281/1000",
+      "n": 323,
+      "arms": {
+        "uniform": {
+          "actions": {
+            "stop": 269,
+            "calibrate": 36,
+            "measure": 18
+          },
+          "decisions": {
+            "above": 323
+          },
+          "verified": 323,
+          "correct": 323,
+          "wrong": 0,
+          "covered": 323,
+          "mean_spend": 2054.340557275542,
+          "mean_width": 0.050155131227850314
+        },
+        "focus": {
+          "actions": {
+            "stop": 273,
+            "calibrate": 30,
+            "measure": 20
+          },
+          "decisions": {
+            "above": 322,
+            "inconclusive": 1
+          },
+          "verified": 323,
+          "correct": 322,
+          "wrong": 0,
+          "covered": 323,
+          "mean_spend": 1902.1671826625386,
+          "mean_width": 0.04982982445416849,
+          "row_frequencies": [
+            {
+              "3": 323
+            },
+            {
+              "3": 323
+            },
+            {
+              "3": 323
+            },
+            {
+              "3": 323
+            },
+            {
+              "3": 323
+            }
+          ]
+        },
+        "cross": {
+          "actions": {
+            "stop": 281,
+            "calibrate": 35,
+            "measure": 7
+          },
+          "decisions": {
+            "above": 322,
+            "inconclusive": 1
+          },
+          "verified": 323,
+          "correct": 322,
+          "wrong": 0,
+          "covered": 323,
+          "mean_spend": 1597.8204334365325,
+          "mean_width": 0.0493084217209358,
+          "row_frequencies": [
+            {
+              "0": 154,
+              "3": 169
+            },
+            {
+              "3": 154,
+              "0": 169
+            },
+            {
+              "3": 154,
+              "0": 169
+            },
+            {
+              "3": 154,
+              "0": 169
+            },
+            {
+              "3": 154,
+              "0": 169
+            }
+          ]
+        }
+      }
+    }
+  }
+}

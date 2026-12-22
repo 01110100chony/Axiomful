@@ -1,0 +1,52 @@
+{
+  "matched_trials": 7200,
+  "intervals": 10,
+  "max_outward_difference": 1.9050051813795932e-10,
+  "max_forecast_difference": 9.42051991970061e-13,
+  "paths": {
+    "reference": {
+      "triage": {
+        "target": 3600,
+        "correct": 3284,
+        "observed_boxes": 3507
+      },
+      "adjusted": {
+        "target": 3600,
+        "correct": 3286,
+        "observed_boxes": 3508
+      },
+      "measure": {
+        "target": 3600,
+        "correct": 3208,
+        "observed_boxes": 3516
+      },
+      "calibrate": {
+        "target": 3600,
+        "correct": 3037,
+        "observed_boxes": 3502
+      }
+    },
+    "transfer": {
+      "triage": {
+        "target": 3600,
+        "correct": 2307,
+        "observed_boxes": 3488
+      },
+      "adjusted": {
+        "target": 3600,
+        "correct": 2307,
+        "observed_boxes": 3488
+      },
+      "measure": {
+        "target": 3600,
+        "correct": 1489,
+        "observed_boxes": 3517
+      },
+      "calibrate": {
+        "target": 3600,
+        "correct": 2307,
+        "observed_boxes": 3488
+      }
+    }
+  }
+}

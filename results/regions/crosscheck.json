@@ -1,0 +1,28 @@
+{
+  "trials": 3600,
+  "arms": {
+    "uniform": {
+      "baseline_boxes": 3544,
+      "all_observed_boxes": 3531,
+      "target": 3600,
+      "correct": 3053,
+      "blocks": 1746
+    },
+    "focus": {
+      "baseline_boxes": 3532,
+      "all_observed_boxes": 3521,
+      "target": 3600,
+      "correct": 2968,
+      "blocks": 1747
+    },
+    "cross": {
+      "baseline_boxes": 3535,
+      "all_observed_boxes": 3522,
+      "target": 3600,
+      "correct": 3291,
+      "blocks": 1263
+    }
+  },
+  "intervals": 6,
+  "max_outward_difference": 1.77284673053002e-10
+}

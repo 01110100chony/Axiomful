@@ -1,0 +1,123 @@
+{
+  "inputs": {
+    "protocol.json": "2affb86862a543e03dc1e8ab04f293b569033dee1c372ee56f76029f300e7415",
+    "PROTOCOL.md": "702e5387bedbabc31aef11c362f8ff64044f1668e95f03f57f14a514c3270fef",
+    "../frequencies/protocol.json": "5621e2fb9d3d8d090b70cfbe7fd1e04540d58450f97344974386da18af871c23"
+  },
+  "cells": {
+    "part_00": {
+      "verified": 2037,
+      "failures": 0,
+      "attempts": 0,
+      "projections": 758,
+      "terminals": 379,
+      "records_sha256": "7d6ace8891802bb7009120425f135f9e0110911aa4de885fb8b568133ebed27a",
+      "verified_sha256": "fd2ba9942177534af3ed7a26d8f693292f000f179e98022006b3481bf446016e"
+    },
+    "part_01": {
+      "verified": 2037,
+      "failures": 0,
+      "attempts": 0,
+      "projections": 758,
+      "terminals": 379,
+      "records_sha256": "05c391b24c25a6f9423acfaf5f357be5bba6bf242ca72334a93a9a0fd33f83d7",
+      "verified_sha256": "b7b3526d1586d73381c61a6afb979eb3ed00cd3ef827d6f3de1d10ebe3012205"
+    },
+    "part_02": {
+      "verified": 2100,
+      "failures": 0,
+      "attempts": 0,
+      "projections": 800,
+      "terminals": 400,
+      "records_sha256": "74ce2f480fa4546d07f27a9229a73296395360ca845e666427c572da6322e4d8",
+      "verified_sha256": "06137d305988992bef38c60cfb1bc188d3f452a4073e83f170b32e47f436e0ee"
+    },
+    "part_03": {
+      "verified": 2139,
+      "failures": 0,
+      "attempts": 0,
+      "projections": 826,
+      "terminals": 413,
+      "records_sha256": "440a1c6725ee6d8d6566fcc40648ff2c88f6381698d3123de9399d6c010b1d40",
+      "verified_sha256": "0cac816a27952419fa9b1597c8257c9846d7fa0d9ce060079363ce3452cffd17"
+    },
+    "part_04": {
+      "verified": 2127,
+      "failures": 0,
+      "attempts": 0,
+      "projections": 818,
+      "terminals": 409,
+      "records_sha256": "b8103ac3ae7977b935ed7c387b824d0b09a37f0d583ba5a8a93bdb8991f7dccd",
+      "verified_sha256": "03b44a85f6d40a4a942e51dbf996394675bdba6d6a4418e3f7a1b7b887c2d0ef"
+    },
+    "part_05": {
+      "verified": 2010,
+      "failures": 0,
+      "attempts": 0,
+      "projections": 740,
+      "terminals": 370,
+      "records_sha256": "1bf66bacdcde5c1285e8252e086718424d5593b7ca06d3bba30375d3e34fe4d6",
+      "verified_sha256": "36abd61b813ed55844719254c2f2b360ff510bf601985ae08cf9bf1316c49012"
+    },
+    "part_06": {
+      "verified": 2277,
+      "failures": 0,
+      "attempts": 0,
+      "projections": 918,
+      "terminals": 459,
+      "records_sha256": "0a8258105ea5cc6d648eca12557a2f383ca9b8af4e955be3b412932217202e91",
+      "verified_sha256": "70e128107e62ce5b3cbd84831a31b1cbcb432dec0d732c70ec40a51ab57b68e1"
+    },
+    "part_07": {
+      "verified": 2124,
+      "failures": 0,
+      "attempts": 0,
+      "projections": 816,
+      "terminals": 408,
+      "records_sha256": "275b11801ca588d23cb24862c193bdcdffee0c8ccb5acc97a7138660c2b72c2d",
+      "verified_sha256": "6e28143befd170cadae217431df6f06803cc58a059708a0d6c3fb70fee9c8a1f"
+    },
+    "part_08": {
+      "verified": 2061,
+      "failures": 0,
+      "attempts": 0,
+      "projections": 774,
+      "terminals": 387,
+      "records_sha256": "7cd50f6b25aa4f7ffd70f0b5e4d16ab6ab68d8581bff3742162a47ee4faf0dfe",
+      "verified_sha256": "8f89c4ceb2df2545273c95b3601a7a8f24a997e2d7880d607fc24ff579c4640e"
+    },
+    "part_09": {
+      "verified": 1998,
+      "failures": 0,
+      "attempts": 0,
+      "projections": 732,
+      "terminals": 366,
+      "records_sha256": "6190f478faec565de3e38aa4bffba303fac8b60fc1d08d6e737f7f1d0c4baaf7",
+      "verified_sha256": "bb6c7001087b03e1acdd1ff296c93e8c5c236f5fe9539563fff4623b132d861d"
+    },
+    "part_10": {
+      "verified": 2052,
+      "failures": 0,
+      "attempts": 0,
+      "projections": 768,
+      "terminals": 384,
+      "records_sha256": "ba4fa2422974e4178a1d21448e92747970e4a2e7e2734b5a3f91c9b8b3acb668",
+      "verified_sha256": "004d17dea04c5a58476e02d2e71e4bd4598365d84f2e23ac919be11542a5d905"
+    },
+    "part_11": {
+      "verified": 2106,
+      "failures": 0,
+      "attempts": 0,
+      "projections": 804,
+      "terminals": 402,
+      "records_sha256": "efee489add22c4658f5cb6b2ae994db42cb64cc0ee7b34a85ab5ca00d1fd14ec",
+      "verified_sha256": "dfb2762b06bd6571d4b74eaa19d22d08915bd911f4c03c9523d39202420b0168"
+    }
+  },
+  "trials": 3600,
+  "verified": 25068,
+  "failures": 0,
+  "projections": 9512,
+  "attempts": 0,
+  "terminals": 4756
+}

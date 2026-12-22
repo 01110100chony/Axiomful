@@ -1,0 +1,78 @@
+{
+  "trials": 8000,
+  "pending": 3951,
+  "matched": 2397,
+  "outcomes": 32000,
+  "wrong": 0,
+  "uncovered": 0,
+  "failed": 0,
+  "fallbacks": 0,
+  "status": "complete",
+  "larger_contribution": "main",
+  "tests": {
+    "total": {
+      "positive": true,
+      "practical": true,
+      "harm": false,
+      "equivalent": false
+    },
+    "main_last": {
+      "positive": true,
+      "practical": true,
+      "harm": false,
+      "equivalent": false
+    },
+    "cal_last": {
+      "positive": false,
+      "practical": false,
+      "harm": false,
+      "equivalent": false
+    },
+    "main_first": {
+      "positive": true,
+      "practical": true,
+      "harm": false,
+      "equivalent": false
+    },
+    "cal_first": {
+      "positive": false,
+      "practical": false,
+      "harm": false,
+      "equivalent": false
+    },
+    "difference": {
+      "positive": true,
+      "practical": true,
+      "harm": false,
+      "equivalent": false
+    },
+    "replication": {
+      "positive": true,
+      "practical": true,
+      "harm": false,
+      "equivalent": false
+    },
+    "main_average": {
+      "positive": true,
+      "practical": true,
+      "harm": false,
+      "equivalent": false
+    },
+    "cal_average": {
+      "positive": false,
+      "practical": false,
+      "harm": false,
+      "equivalent": false
+    },
+    "interaction": {
+      "positive": false,
+      "practical": false,
+      "harm": false,
+      "equivalent": false
+    }
+  },
+  "dispensable": {
+    "main": false,
+    "cal": false
+  }
+}

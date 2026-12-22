@@ -1,0 +1,28 @@
+{
+  "python": "3.12.10",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "scope": "First 200 native baselines, alternating order, fresh tail cache per plan",
+  "resolution": {
+    "n": 200,
+    "median_ms": 32.6036,
+    "mean_ms": 54.2537615
+  },
+  "triage": {
+    "n": 200,
+    "median_ms": 33.659099999999995,
+    "mean_ms": 55.755047000000005
+  },
+  "paired_extra": {
+    "n": 200,
+    "median_ms": 1.2699499999999997,
+    "mean_ms": 1.5012854999999998
+  },
+  "stress_endpoint_only": {
+    "n": 346,
+    "median_ms": 6.56205,
+    "mean_ms": 6.889189306358382
+  },
+  "native_actions_on_stress_attempts": {
+    "stop": 346
+  }
+}

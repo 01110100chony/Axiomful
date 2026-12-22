@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="742" viewBox="0 0 1080 742" role="img" aria-labelledby="title desc">
+<title id="title">Acquisition choice in two synthetic suites</title>
+<desc id="desc">The new adjustment fails to clear a one percentage point improvement. In transfer, neither selector beats always recalibrating.</desc>
+<rect width="1080" height="742" fill="#ffffff"/>
+<g font-family="Arial, sans-serif">
+<text x="38" y="47" fill="#172c40" font-size="29" font-weight="700" text-anchor="start">Does adjusting the forecast improve the choice?</text>
+<text x="38" y="78" fill="#455f73" font-size="17" font-weight="400" text-anchor="start">Gain in correct decisions among pending cases, in percentage points. Positive values favor the first rule.</text>
+<text x="38" y="107" fill="#006c67" font-size="14" font-weight="700" text-anchor="start">REFERENCE    n = 1,290</text>
+<text x="269" y="107" fill="#9e4820" font-size="14" font-weight="700" text-anchor="start">TRANSFER    n = 2,962</text>
+<text x="1040" y="107" fill="#455f73" font-size="14" font-weight="400" text-anchor="end">AXIOM   /   0.8     •     Paired simulations</text>
+<path d="M38 124 L1040 124" stroke="#d6e0e6" stroke-width="1"/>
+<text x="38" y="156" fill="#172c40" font-size="18" font-weight="700" text-anchor="start">01   Candidate versus incumbent</text>
+<text x="1040" y="156" fill="#455f73" font-size="14" font-weight="400" text-anchor="end">Gain  [simultaneous interval]</text>
+<path d="M337.0 185 L337.0 250" stroke="#d6e0e6" stroke-width="1"/>
+<text x="337.0" y="271" fill="#455f73" font-size="13" font-weight="400" text-anchor="middle">-1.5</text>
+<path d="M419.0 185 L419.0 250" stroke="#d6e0e6" stroke-width="1"/>
+<text x="419.0" y="271" fill="#455f73" font-size="13" font-weight="400" text-anchor="middle">-1</text>
+<path d="M501.0 185 L501.0 250" stroke="#d6e0e6" stroke-width="1"/>
+<text x="501.0" y="271" fill="#455f73" font-size="13" font-weight="400" text-anchor="middle">-0.5</text>
+<path d="M583.0 185 L583.0 250" stroke="#172c40" stroke-width="1.4"/>
+<text x="583.0" y="271" fill="#455f73" font-size="13" font-weight="400" text-anchor="middle">0</text>
+<path d="M665.0 185 L665.0 250" stroke="#d6e0e6" stroke-width="1"/>
+<text x="665.0" y="271" fill="#455f73" font-size="13" font-weight="400" text-anchor="middle">0.5</text>
+<path d="M747.0 185 L747.0 250" stroke="#d6e0e6" stroke-width="1"/>
+<text x="747.0" y="271" fill="#455f73" font-size="13" font-weight="400" text-anchor="middle">1</text>
+<path d="M829.0 185 L829.0 250" stroke="#d6e0e6" stroke-width="1"/>
+<text x="829.0" y="271" fill="#455f73" font-size="13" font-weight="400" text-anchor="middle">1.5</text>
+<path d="M747.0 185 L747.0 250" stroke="#a3690b" stroke-width="2"/>
+<text x="747.0" y="179" fill="#83530a" font-size="13" font-weight="700" text-anchor="middle">+1 target</text>
+<text x="38" y="207" fill="#172c40" font-size="15" font-weight="700" text-anchor="start">Adjusted vs triage</text>
+<text x="226" y="207" fill="#006c67" font-size="14" font-weight="700" text-anchor="start">Reference</text>
+<path d="M449.92 202 L765.89 202" stroke="#006c67" stroke-width="3"/>
+<path d="M449.92 196 L449.92 208" stroke="#006c67" stroke-width="2"/>
+<path d="M765.89 196 L765.89 208" stroke="#006c67" stroke-width="2"/>
+<circle cx="608.43" cy="202" r="5.7" fill="#006c67" stroke="white" stroke-width="1.2"/>
+<text x="1040" y="207" fill="#006c67" font-size="15" font-weight="700" text-anchor="end">+0.16   [-0.81, 1.12]</text>
+<text x="226" y="234" fill="#9e4820" font-size="14" font-weight="700" text-anchor="start">Transfer</text>
+<path d="M546.03 229 L619.97 229" stroke="#9e4820" stroke-width="3"/>
+<path d="M546.03 223 L546.03 235" stroke="#9e4820" stroke-width="2"/>
+<path d="M619.97 223 L619.97 235" stroke="#9e4820" stroke-width="2"/>
+<circle cx="583.0" cy="229" r="5.7" fill="#9e4820" stroke="white" stroke-width="1.2"/>
+<text x="1040" y="234" fill="#9e4820" font-size="15" font-weight="700" text-anchor="end">+0.00   [-0.23, 0.23]</text>
+<path d="M38 292 L1040 292" stroke="#d6e0e6" stroke-width="1"/>
+<text x="38" y="328" fill="#172c40" font-size="18" font-weight="700" text-anchor="start">02   Both selectors versus fixed actions</text>
+<text x="1040" y="328" fill="#455f73" font-size="14" font-weight="400" text-anchor="end">Gain  [simultaneous interval]</text>
+<path d="M378.0 357 L378.0 656" stroke="#172c40" stroke-width="1.4"/>
+<text x="378.0" y="677" fill="#455f73" font-size="13" font-weight="400" text-anchor="middle">0</text>
+<path d="M446.33 357 L446.33 656" stroke="#d6e0e6" stroke-width="1"/>
+<text x="446.33" y="677" fill="#455f73" font-size="13" font-weight="400" text-anchor="middle">5</text>
+<path d="M514.67 357 L514.67 656" stroke="#d6e0e6" stroke-width="1"/>
+<text x="514.67" y="677" fill="#455f73" font-size="13" font-weight="400" text-anchor="middle">10</text>
+<path d="M583.0 357 L583.0 656" stroke="#d6e0e6" stroke-width="1"/>
+<text x="583.0" y="677" fill="#455f73" font-size="13" font-weight="400" text-anchor="middle">15</text>
+<path d="M651.33 357 L651.33 656" stroke="#d6e0e6" stroke-width="1"/>
+<text x="651.33" y="677" fill="#455f73" font-size="13" font-weight="400" text-anchor="middle">20</text>
+<path d="M719.67 357 L719.67 656" stroke="#d6e0e6" stroke-width="1"/>
+<text x="719.67" y="677" fill="#455f73" font-size="13" font-weight="400" text-anchor="middle">25</text>
+<path d="M788.0 357 L788.0 656" stroke="#d6e0e6" stroke-width="1"/>
+<text x="788.0" y="677" fill="#455f73" font-size="13" font-weight="400" text-anchor="middle">30</text>
+<text x="38" y="379" fill="#172c40" font-size="15" font-weight="700" text-anchor="start">Triage vs measure</text>
+<text x="226" y="379" fill="#006c67" font-size="14" font-weight="700" text-anchor="start">Reference</text>
+<path d="M399.94 374 L516.22 374" stroke="#006c67" stroke-width="3"/>
+<path d="M399.94 368 L399.94 380" stroke="#006c67" stroke-width="2"/>
+<path d="M516.22 368 L516.22 380" stroke="#006c67" stroke-width="2"/>
+<circle cx="458.52" cy="374" r="5.7" fill="#006c67" stroke="white" stroke-width="1.2"/>
+<text x="1040" y="379" fill="#006c67" font-size="15" font-weight="700" text-anchor="end">+5.89   [1.61, 10.11]</text>
+<text x="226" y="406" fill="#9e4820" font-size="14" font-weight="700" text-anchor="start">Transfer</text>
+<path d="M704.13 401 L805.04 401" stroke="#9e4820" stroke-width="3"/>
+<path d="M704.13 395 L704.13 407" stroke="#9e4820" stroke-width="2"/>
+<path d="M805.04 395 L805.04 407" stroke="#9e4820" stroke-width="2"/>
+<circle cx="755.43" cy="401" r="5.7" fill="#9e4820" stroke="white" stroke-width="1.2"/>
+<text x="1040" y="406" fill="#9e4820" font-size="15" font-weight="700" text-anchor="end">+27.62   [23.86, 31.25]</text>
+<path d="M38 426 L1040 426" stroke="#d6e0e6" stroke-width="1"/>
+<text x="38" y="457" fill="#172c40" font-size="15" font-weight="700" text-anchor="start">Adjusted vs measure</text>
+<text x="226" y="457" fill="#006c67" font-size="14" font-weight="700" text-anchor="start">Reference</text>
+<path d="M403.13 452 L517.24 452" stroke="#006c67" stroke-width="3"/>
+<path d="M403.13 446 L403.13 458" stroke="#006c67" stroke-width="2"/>
+<path d="M517.24 446 L517.24 458" stroke="#006c67" stroke-width="2"/>
+<circle cx="460.64" cy="452" r="5.7" fill="#006c67" stroke="white" stroke-width="1.2"/>
+<text x="1040" y="457" fill="#006c67" font-size="15" font-weight="700" text-anchor="end">+6.05   [1.84, 10.19]</text>
+<text x="226" y="484" fill="#9e4820" font-size="14" font-weight="700" text-anchor="start">Transfer</text>
+<path d="M704.13 479 L805.04 479" stroke="#9e4820" stroke-width="3"/>
+<path d="M704.13 473 L704.13 485" stroke="#9e4820" stroke-width="2"/>
+<path d="M805.04 473 L805.04 485" stroke="#9e4820" stroke-width="2"/>
+<circle cx="755.43" cy="479" r="5.7" fill="#9e4820" stroke="white" stroke-width="1.2"/>
+<text x="1040" y="484" fill="#9e4820" font-size="15" font-weight="700" text-anchor="end">+27.62   [23.86, 31.25]</text>
+<path d="M38 504 L1040 504" stroke="#d6e0e6" stroke-width="1"/>
+<text x="38" y="535" fill="#172c40" font-size="15" font-weight="700" text-anchor="start">Triage vs calibrate</text>
+<text x="226" y="535" fill="#006c67" font-size="14" font-weight="700" text-anchor="start">Reference</text>
+<path d="M571.6 530 L704.98 530" stroke="#006c67" stroke-width="3"/>
+<path d="M571.6 524 L571.6 536" stroke="#006c67" stroke-width="2"/>
+<path d="M704.98 524 L704.98 536" stroke="#006c67" stroke-width="2"/>
+<circle cx="639.68" cy="530" r="5.7" fill="#006c67" stroke="white" stroke-width="1.2"/>
+<text x="1040" y="535" fill="#006c67" font-size="15" font-weight="700" text-anchor="end">+19.15   [14.17, 23.93]</text>
+<text x="226" y="562" fill="#9e4820" font-size="14" font-weight="700" text-anchor="start">Transfer</text>
+<path d="M374.92 557 L381.08 557" stroke="#9e4820" stroke-width="3"/>
+<path d="M374.92 551 L374.92 563" stroke="#9e4820" stroke-width="2"/>
+<path d="M381.08 551 L381.08 563" stroke="#9e4820" stroke-width="2"/>
+<circle cx="378.0" cy="557" r="5.7" fill="#9e4820" stroke="white" stroke-width="1.2"/>
+<text x="1040" y="562" fill="#9e4820" font-size="15" font-weight="700" text-anchor="end">+0.00   [-0.23, 0.23]</text>
+<path d="M38 582 L1040 582" stroke="#d6e0e6" stroke-width="1"/>
+<text x="38" y="613" fill="#172c40" font-size="15" font-weight="700" text-anchor="start">Adjusted vs calibrate</text>
+<text x="226" y="613" fill="#006c67" font-size="14" font-weight="700" text-anchor="start">Reference</text>
+<path d="M572.94 608 L707.85 608" stroke="#006c67" stroke-width="3"/>
+<path d="M572.94 602 L572.94 614" stroke="#006c67" stroke-width="2"/>
+<path d="M707.85 602 L707.85 614" stroke="#006c67" stroke-width="2"/>
+<circle cx="641.8" cy="608" r="5.7" fill="#006c67" stroke="white" stroke-width="1.2"/>
+<text x="1040" y="613" fill="#006c67" font-size="15" font-weight="700" text-anchor="end">+19.30   [14.26, 24.14]</text>
+<text x="226" y="640" fill="#9e4820" font-size="14" font-weight="700" text-anchor="start">Transfer</text>
+<path d="M374.92 635 L381.08 635" stroke="#9e4820" stroke-width="3"/>
+<path d="M374.92 629 L374.92 641" stroke="#9e4820" stroke-width="2"/>
+<path d="M381.08 629 L381.08 641" stroke="#9e4820" stroke-width="2"/>
+<circle cx="378.0" cy="635" r="5.7" fill="#9e4820" stroke="white" stroke-width="1.2"/>
+<text x="1040" y="640" fill="#9e4820" font-size="15" font-weight="700" text-anchor="end">+0.00   [-0.23, 0.23]</text>
+<path d="M38 693 L1040 693" stroke="#d6e0e6" stroke-width="1"/>
+<text x="38" y="721" fill="#455f73" font-size="15" font-weight="400" text-anchor="start">Axes differ by panel. Family coverage is at least 95% across ten contrasts. Endpoints shown to nearest 0.01 pp.</text>
+</g></svg>

@@ -1,0 +1,208 @@
+{
+  "python": "3.12.10",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "workers": 5,
+  "split": "validation",
+  "inputs": {
+    "protocol.json": "f5a85187f98081d37559d13efb59819c3d58f30505866329d1409916d28f88c1",
+    "PROTOCOL.md": "7a5c35fbdb70295901b3491dad78f8a30adde547338417948cfd88924c7d6d7b",
+    "model": "76608e05065f9dfcbb655b8bcb1baf3c12d8d80ab6b3e4c21e8cdf6c855c09c4"
+  },
+  "cells": {
+    "validation_00": {
+      "elapsed_s": 43.31842610001331,
+      "spawn_key": [
+        0
+      ]
+    },
+    "validation_01": {
+      "elapsed_s": 41.31513709999854,
+      "spawn_key": [
+        1
+      ]
+    },
+    "validation_02": {
+      "elapsed_s": 42.60132059996249,
+      "spawn_key": [
+        2
+      ]
+    },
+    "validation_03": {
+      "elapsed_s": 40.92181510000955,
+      "spawn_key": [
+        3
+      ]
+    },
+    "validation_04": {
+      "elapsed_s": 43.29762719996506,
+      "spawn_key": [
+        4
+      ]
+    },
+    "validation_05": {
+      "elapsed_s": 36.470140999997966,
+      "spawn_key": [
+        5
+      ]
+    },
+    "validation_06": {
+      "elapsed_s": 34.932305500027724,
+      "spawn_key": [
+        6
+      ]
+    },
+    "validation_07": {
+      "elapsed_s": 36.83199809998041,
+      "spawn_key": [
+        7
+      ]
+    },
+    "validation_08": {
+      "elapsed_s": 36.65103579999413,
+      "spawn_key": [
+        8
+      ]
+    },
+    "validation_09": {
+      "elapsed_s": 36.92239939997671,
+      "spawn_key": [
+        9
+      ]
+    },
+    "validation_10": {
+      "elapsed_s": 30.06217029999243,
+      "spawn_key": [
+        10
+      ]
+    },
+    "validation_11": {
+      "elapsed_s": 32.222082299995236,
+      "spawn_key": [
+        11
+      ]
+    },
+    "validation_12": {
+      "elapsed_s": 31.137050099961925,
+      "spawn_key": [
+        12
+      ]
+    },
+    "validation_13": {
+      "elapsed_s": 32.19002789998194,
+      "spawn_key": [
+        13
+      ]
+    },
+    "validation_14": {
+      "elapsed_s": 32.219204500026535,
+      "spawn_key": [
+        14
+      ]
+    },
+    "validation_15": {
+      "elapsed_s": 33.819854100001976,
+      "spawn_key": [
+        15
+      ]
+    },
+    "validation_16": {
+      "elapsed_s": 35.298743700026534,
+      "spawn_key": [
+        16
+      ]
+    },
+    "validation_17": {
+      "elapsed_s": 36.19038730004104,
+      "spawn_key": [
+        17
+      ]
+    },
+    "validation_18": {
+      "elapsed_s": 34.731440800009295,
+      "spawn_key": [
+        18
+      ]
+    },
+    "validation_19": {
+      "elapsed_s": 33.317064100003336,
+      "spawn_key": [
+        19
+      ]
+    },
+    "validation_20": {
+      "elapsed_s": 35.03317450004397,
+      "spawn_key": [
+        20
+      ]
+    },
+    "validation_21": {
+      "elapsed_s": 33.52895870001521,
+      "spawn_key": [
+        21
+      ]
+    },
+    "validation_22": {
+      "elapsed_s": 34.263904399995226,
+      "spawn_key": [
+        22
+      ]
+    },
+    "validation_23": {
+      "elapsed_s": 36.09321230003843,
+      "spawn_key": [
+        23
+      ]
+    },
+    "validation_24": {
+      "elapsed_s": 33.90011990000494,
+      "spawn_key": [
+        24
+      ]
+    },
+    "validation_25": {
+      "elapsed_s": 34.38144979998469,
+      "spawn_key": [
+        25
+      ]
+    },
+    "validation_26": {
+      "elapsed_s": 33.98318239999935,
+      "spawn_key": [
+        26
+      ]
+    },
+    "validation_27": {
+      "elapsed_s": 36.63099259999581,
+      "spawn_key": [
+        27
+      ]
+    },
+    "validation_28": {
+      "elapsed_s": 35.75030519999564,
+      "spawn_key": [
+        28
+      ]
+    },
+    "validation_29": {
+      "elapsed_s": 36.307838700013235,
+      "spawn_key": [
+        29
+      ]
+    },
+    "validation_30": {
+      "elapsed_s": 29.452575200004503,
+      "spawn_key": [
+        30
+      ]
+    },
+    "validation_31": {
+      "elapsed_s": 30.16026380000403,
+      "spawn_key": [
+        31
+      ]
+    }
+  },
+  "elapsed_s": 245.86963460000698
+}

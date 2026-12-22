@@ -1,0 +1,157 @@
+{
+  "n": 3600,
+  "arms": {
+    "uniform": {
+      "actions": {
+        "stop": 1854,
+        "calibrate": 876,
+        "measure": 870
+      },
+      "decisions": {
+        "at_or_below": 1646,
+        "above": 1407,
+        "inconclusive": 547
+      },
+      "verified": 3600,
+      "correct": 3053,
+      "wrong": 0,
+      "covered": 3600,
+      "mean_spend": 5959.68,
+      "mean_width": 0.06585001808962426
+    },
+    "focus": {
+      "actions": {
+        "stop": 1853,
+        "calibrate": 867,
+        "measure": 880
+      },
+      "decisions": {
+        "at_or_below": 1634,
+        "above": 1334,
+        "inconclusive": 632
+      },
+      "verified": 3600,
+      "correct": 2968,
+      "wrong": 0,
+      "covered": 3600,
+      "mean_spend": 5963.093333333333,
+      "mean_width": 0.0656856195626805,
+      "row_frequencies": [
+        {
+          "3": 3600
+        },
+        {
+          "3": 3600
+        },
+        {
+          "3": 3600
+        },
+        {
+          "3": 3600
+        },
+        {
+          "3": 3600
+        }
+      ]
+    },
+    "cross": {
+      "actions": {
+        "stop": 2337,
+        "calibrate": 674,
+        "measure": 589
+      },
+      "decisions": {
+        "at_or_below": 1745,
+        "above": 1546,
+        "inconclusive": 309
+      },
+      "verified": 3600,
+      "correct": 3291,
+      "wrong": 0,
+      "covered": 3600,
+      "mean_spend": 4311.04,
+      "mean_width": 0.06262363879302597,
+      "row_frequencies": [
+        {
+          "0": 1784,
+          "3": 1816
+        },
+        {
+          "0": 1824,
+          "3": 1776
+        },
+        {
+          "0": 1824,
+          "3": 1776
+        },
+        {
+          "0": 1824,
+          "3": 1776
+        },
+        {
+          "0": 1634,
+          "3": 1585,
+          "2": 381
+        }
+      ]
+    }
+  },
+  "effects": {
+    "focus": {
+      "correct": {
+        "n": 3600,
+        "wins": 144,
+        "losses": 229,
+        "estimate": -0.02361111111111111,
+        "low": "-224371087/5000000000",
+        "high": "-22649437/10000000000"
+      },
+      "saving": {
+        "n": 3600,
+        "wins": 252,
+        "losses": 253,
+        "estimate": -0.0002777777777777778,
+        "low": "-249518829/10000000000",
+        "high": "15248297/625000000"
+      },
+      "swapped_correct": {
+        "n": 1784,
+        "wins": 9,
+        "losses": 218,
+        "estimate": -0.11715246636771301,
+        "low": "-1443981723/10000000000",
+        "high": "-222418073/2500000000"
+      },
+      "meets_criteria": false,
+      "robust": false
+    },
+    "cross": {
+      "correct": {
+        "n": 3600,
+        "wins": 254,
+        "losses": 16,
+        "estimate": 0.0661111111111111,
+        "low": "50232639/1000000000",
+        "high": "817113389/10000000000"
+      },
+      "saving": {
+        "n": 3600,
+        "wins": 483,
+        "losses": 0,
+        "estimate": 0.13416666666666666,
+        "low": "583197283/5000000000",
+        "high": "37793401/250000000"
+      },
+      "swapped_correct": {
+        "n": 1784,
+        "wins": 119,
+        "losses": 5,
+        "estimate": 0.06390134529147982,
+        "low": "211547693/5000000000",
+        "high": "106085653/1250000000"
+      },
+      "meets_criteria": true,
+      "robust": true
+    }
+  }
+}

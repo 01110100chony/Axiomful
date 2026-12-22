@@ -1,0 +1,834 @@
+{
+  "sharp": {
+    "total": 1137,
+    "pending": {
+      "n": 663,
+      "best_realized": 433,
+      "arms": {
+        "triage": {
+          "actions": {
+            "measure": 357,
+            "calibrate": 306
+          },
+          "correct": 416,
+          "regret": 17,
+          "inconclusive": 247,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 663,
+          "mean_width": 0.040776755533182954
+        },
+        "balance": {
+          "actions": {
+            "measure": 407,
+            "calibrate": 256
+          },
+          "correct": 414,
+          "regret": 19,
+          "inconclusive": 249,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 663,
+          "mean_width": 0.040482222638625984
+        },
+        "measure": {
+          "actions": {
+            "measure": 663
+          },
+          "correct": 304,
+          "regret": 129,
+          "inconclusive": 359,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 663,
+          "mean_width": 0.04425688210191883
+        },
+        "calibrate": {
+          "actions": {
+            "calibrate": 663
+          },
+          "correct": 249,
+          "regret": 184,
+          "inconclusive": 414,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 662,
+          "mean_width": 0.04652797949700825
+        },
+        "learned": {
+          "actions": {
+            "measure": 393,
+            "calibrate": 270
+          },
+          "correct": 416,
+          "regret": 17,
+          "inconclusive": 247,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 663,
+          "mean_width": 0.04051644930418854
+        }
+      },
+      "total_spend": 6598656,
+      "mean_spend": 9952.723981900452
+    },
+    "strata": {
+      "0_0_high": 132,
+      "2_0_high": 144,
+      "2_1_high": 112,
+      "1_1_high": 82,
+      "0_1_high": 122,
+      "1_0_high": 71
+    },
+    "transitions": {
+      "measure_to_measure": {
+        "n": 357,
+        "wins": 0,
+        "losses": 0
+      },
+      "measure_to_calibrate": {
+        "n": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "calibrate_to_measure": {
+        "n": 36,
+        "wins": 4,
+        "losses": 4
+      },
+      "calibrate_to_calibrate": {
+        "n": 270,
+        "wins": 0,
+        "losses": 0
+      }
+    }
+  },
+  "skew": {
+    "total": 1156,
+    "pending": {
+      "n": 653,
+      "best_realized": 445,
+      "arms": {
+        "triage": {
+          "actions": {
+            "measure": 280,
+            "calibrate": 373
+          },
+          "correct": 429,
+          "regret": 16,
+          "inconclusive": 224,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 653,
+          "mean_width": 0.062150137068372115
+        },
+        "balance": {
+          "actions": {
+            "measure": 376,
+            "calibrate": 277
+          },
+          "correct": 422,
+          "regret": 23,
+          "inconclusive": 231,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 653,
+          "mean_width": 0.06214467161639518
+        },
+        "measure": {
+          "actions": {
+            "measure": 653
+          },
+          "correct": 269,
+          "regret": 176,
+          "inconclusive": 384,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 653,
+          "mean_width": 0.0714072453445356
+        },
+        "calibrate": {
+          "actions": {
+            "calibrate": 653
+          },
+          "correct": 313,
+          "regret": 132,
+          "inconclusive": 340,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 653,
+          "mean_width": 0.06694220842290174
+        },
+        "learned": {
+          "actions": {
+            "measure": 315,
+            "calibrate": 338
+          },
+          "correct": 427,
+          "regret": 18,
+          "inconclusive": 226,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 653,
+          "mean_width": 0.061917971015386285
+        }
+      },
+      "total_spend": 6643712,
+      "mean_spend": 10174.137825421134
+    },
+    "strata": {
+      "1_0_high": 67,
+      "0_0_high": 116,
+      "2_1_high": 130,
+      "1_1_high": 87,
+      "0_1_high": 106,
+      "2_0_high": 147
+    },
+    "transitions": {
+      "measure_to_measure": {
+        "n": 280,
+        "wins": 0,
+        "losses": 0
+      },
+      "measure_to_calibrate": {
+        "n": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "calibrate_to_measure": {
+        "n": 35,
+        "wins": 5,
+        "losses": 7
+      },
+      "calibrate_to_calibrate": {
+        "n": 338,
+        "wins": 0,
+        "losses": 0
+      }
+    }
+  },
+  "asymmetric": {
+    "total": 1190,
+    "pending": {
+      "n": 685,
+      "best_realized": 468,
+      "arms": {
+        "triage": {
+          "actions": {
+            "calibrate": 445,
+            "measure": 240
+          },
+          "correct": 463,
+          "regret": 5,
+          "inconclusive": 222,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 685,
+          "mean_width": 0.09045392201226972
+        },
+        "balance": {
+          "actions": {
+            "calibrate": 302,
+            "measure": 383
+          },
+          "correct": 439,
+          "regret": 29,
+          "inconclusive": 246,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 685,
+          "mean_width": 0.09097964014250691
+        },
+        "measure": {
+          "actions": {
+            "measure": 685
+          },
+          "correct": 256,
+          "regret": 212,
+          "inconclusive": 429,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 685,
+          "mean_width": 0.10688458161077195
+        },
+        "calibrate": {
+          "actions": {
+            "calibrate": 685
+          },
+          "correct": 369,
+          "regret": 99,
+          "inconclusive": 316,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 685,
+          "mean_width": 0.09605461410311382
+        },
+        "learned": {
+          "actions": {
+            "calibrate": 395,
+            "measure": 290
+          },
+          "correct": 463,
+          "regret": 5,
+          "inconclusive": 222,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 685,
+          "mean_width": 0.09015267205039507
+        }
+      },
+      "total_spend": 6922240,
+      "mean_spend": 10105.459854014598
+    },
+    "strata": {
+      "2_0_high": 153,
+      "2_1_high": 149,
+      "0_1_high": 108,
+      "1_1_high": 78,
+      "0_0_high": 126,
+      "1_0_high": 71
+    },
+    "transitions": {
+      "measure_to_measure": {
+        "n": 240,
+        "wins": 0,
+        "losses": 0
+      },
+      "measure_to_calibrate": {
+        "n": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "calibrate_to_measure": {
+        "n": 50,
+        "wins": 2,
+        "losses": 2
+      },
+      "calibrate_to_calibrate": {
+        "n": 395,
+        "wins": 0,
+        "losses": 0
+      }
+    }
+  },
+  "high_background": {
+    "total": 1197,
+    "pending": {
+      "n": 676,
+      "best_realized": 499,
+      "arms": {
+        "triage": {
+          "actions": {
+            "calibrate": 477,
+            "measure": 199
+          },
+          "correct": 488,
+          "regret": 11,
+          "inconclusive": 188,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 676,
+          "mean_width": 0.11156880923327744
+        },
+        "balance": {
+          "actions": {
+            "calibrate": 328,
+            "measure": 348
+          },
+          "correct": 455,
+          "regret": 44,
+          "inconclusive": 221,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 676,
+          "mean_width": 0.11302948755499323
+        },
+        "measure": {
+          "actions": {
+            "measure": 676
+          },
+          "correct": 240,
+          "regret": 259,
+          "inconclusive": 436,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 676,
+          "mean_width": 0.1371050020198476
+        },
+        "calibrate": {
+          "actions": {
+            "calibrate": 676
+          },
+          "correct": 388,
+          "regret": 111,
+          "inconclusive": 288,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 676,
+          "mean_width": 0.11717754157850047
+        },
+        "learned": {
+          "actions": {
+            "calibrate": 427,
+            "measure": 249
+          },
+          "correct": 486,
+          "regret": 13,
+          "inconclusive": 190,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 676,
+          "mean_width": 0.11160725024598779
+        }
+      },
+      "total_spend": 6873088,
+      "mean_spend": 10167.289940828403
+    },
+    "strata": {
+      "2_1_high": 155,
+      "0_1_high": 118,
+      "1_0_high": 78,
+      "2_0_high": 173,
+      "0_0_high": 91,
+      "1_1_high": 61
+    },
+    "transitions": {
+      "measure_to_measure": {
+        "n": 199,
+        "wins": 0,
+        "losses": 0
+      },
+      "measure_to_calibrate": {
+        "n": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "calibrate_to_measure": {
+        "n": 50,
+        "wins": 1,
+        "losses": 3
+      },
+      "calibrate_to_calibrate": {
+        "n": 427,
+        "wins": 0,
+        "losses": 0
+      }
+    }
+  },
+  "washed": {
+    "total": 1278,
+    "pending": {
+      "n": 769,
+      "best_realized": 500,
+      "arms": {
+        "triage": {
+          "actions": {
+            "measure": 200,
+            "calibrate": 569
+          },
+          "correct": 487,
+          "regret": 13,
+          "inconclusive": 282,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 769,
+          "mean_width": 0.1975436985370872
+        },
+        "balance": {
+          "actions": {
+            "measure": 399,
+            "calibrate": 370
+          },
+          "correct": 448,
+          "regret": 52,
+          "inconclusive": 321,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 769,
+          "mean_width": 0.20141641333771687
+        },
+        "measure": {
+          "actions": {
+            "measure": 769
+          },
+          "correct": 239,
+          "regret": 261,
+          "inconclusive": 530,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 769,
+          "mean_width": 0.24106050087334407
+        },
+        "calibrate": {
+          "actions": {
+            "calibrate": 769
+          },
+          "correct": 408,
+          "regret": 92,
+          "inconclusive": 361,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 769,
+          "mean_width": 0.20477611915337882
+        },
+        "learned": {
+          "actions": {
+            "measure": 221,
+            "calibrate": 548
+          },
+          "correct": 486,
+          "regret": 14,
+          "inconclusive": 283,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 769,
+          "mean_width": 0.1966603403011415
+        }
+      },
+      "total_spend": 7499776,
+      "mean_spend": 9752.634590377113
+    },
+    "strata": {
+      "0_0_low": 106,
+      "2_0_low": 217,
+      "1_1_low": 87,
+      "1_0_low": 92,
+      "2_1_low": 153,
+      "0_1_low": 114
+    },
+    "transitions": {
+      "measure_to_measure": {
+        "n": 200,
+        "wins": 0,
+        "losses": 0
+      },
+      "measure_to_calibrate": {
+        "n": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "calibrate_to_measure": {
+        "n": 21,
+        "wins": 0,
+        "losses": 1
+      },
+      "calibrate_to_calibrate": {
+        "n": 548,
+        "wins": 0,
+        "losses": 0
+      }
+    }
+  },
+  "inverted": {
+    "total": 1274,
+    "pending": {
+      "n": 743,
+      "best_realized": 495,
+      "arms": {
+        "triage": {
+          "actions": {
+            "calibrate": 538,
+            "measure": 205
+          },
+          "correct": 476,
+          "regret": 19,
+          "inconclusive": 267,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 743,
+          "mean_width": 0.1972430237892247
+        },
+        "balance": {
+          "actions": {
+            "calibrate": 346,
+            "measure": 397
+          },
+          "correct": 437,
+          "regret": 58,
+          "inconclusive": 306,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 743,
+          "mean_width": 0.20149806593408184
+        },
+        "measure": {
+          "actions": {
+            "measure": 743
+          },
+          "correct": 222,
+          "regret": 273,
+          "inconclusive": 521,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 743,
+          "mean_width": 0.2407229095810072
+        },
+        "calibrate": {
+          "actions": {
+            "calibrate": 743
+          },
+          "correct": 405,
+          "regret": 90,
+          "inconclusive": 338,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 743,
+          "mean_width": 0.20521684059519665
+        },
+        "learned": {
+          "actions": {
+            "calibrate": 523,
+            "measure": 220
+          },
+          "correct": 476,
+          "regret": 19,
+          "inconclusive": 267,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 743,
+          "mean_width": 0.19654551422891334
+        }
+      },
+      "total_spend": 7663616,
+      "mean_spend": 10314.42261103634
+    },
+    "strata": {
+      "2_1_low": 179,
+      "1_1_low": 87,
+      "2_0_low": 167,
+      "0_0_low": 108,
+      "0_1_low": 110,
+      "1_0_low": 92
+    },
+    "transitions": {
+      "measure_to_measure": {
+        "n": 205,
+        "wins": 0,
+        "losses": 0
+      },
+      "measure_to_calibrate": {
+        "n": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "calibrate_to_measure": {
+        "n": 15,
+        "wins": 0,
+        "losses": 0
+      },
+      "calibrate_to_calibrate": {
+        "n": 523,
+        "wins": 0,
+        "losses": 0
+      }
+    }
+  },
+  "two_rows": {
+    "total": 1211,
+    "pending": {
+      "n": 849,
+      "best_realized": 419,
+      "arms": {
+        "triage": {
+          "actions": {
+            "calibrate": 587,
+            "measure": 262
+          },
+          "correct": 405,
+          "regret": 14,
+          "inconclusive": 444,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 849,
+          "mean_width": 0.24463002714062895
+        },
+        "balance": {
+          "actions": {
+            "calibrate": 359,
+            "measure": 490
+          },
+          "correct": 344,
+          "regret": 75,
+          "inconclusive": 505,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 849,
+          "mean_width": 0.24990641946012668
+        },
+        "measure": {
+          "actions": {
+            "measure": 849
+          },
+          "correct": 172,
+          "regret": 247,
+          "inconclusive": 677,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 849,
+          "mean_width": 0.28050122286346174
+        },
+        "calibrate": {
+          "actions": {
+            "calibrate": 849
+          },
+          "correct": 342,
+          "regret": 77,
+          "inconclusive": 507,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 849,
+          "mean_width": 0.2526276394558366
+        },
+        "learned": {
+          "actions": {
+            "calibrate": 584,
+            "measure": 265
+          },
+          "correct": 405,
+          "regret": 14,
+          "inconclusive": 444,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 849,
+          "mean_width": 0.24454696427346578
+        }
+      },
+      "total_spend": 8761344,
+      "mean_spend": 10319.604240282686
+    },
+    "strata": {
+      "2_0_low": 178,
+      "0_0_low": 134,
+      "1_0_low": 107,
+      "1_1_low": 125,
+      "0_1_low": 124,
+      "2_1_low": 181
+    },
+    "transitions": {
+      "measure_to_measure": {
+        "n": 262,
+        "wins": 0,
+        "losses": 0
+      },
+      "measure_to_calibrate": {
+        "n": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "calibrate_to_measure": {
+        "n": 3,
+        "wins": 0,
+        "losses": 0
+      },
+      "calibrate_to_calibrate": {
+        "n": 584,
+        "wins": 0,
+        "losses": 0
+      }
+    }
+  },
+  "broad": {
+    "total": 1157,
+    "pending": {
+      "n": 705,
+      "best_realized": 494,
+      "arms": {
+        "triage": {
+          "actions": {
+            "calibrate": 521,
+            "measure": 184
+          },
+          "correct": 482,
+          "regret": 12,
+          "inconclusive": 223,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 705,
+          "mean_width": 0.15279099972660662
+        },
+        "balance": {
+          "actions": {
+            "calibrate": 331,
+            "measure": 374
+          },
+          "correct": 453,
+          "regret": 41,
+          "inconclusive": 252,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 705,
+          "mean_width": 0.15564055882561975
+        },
+        "measure": {
+          "actions": {
+            "measure": 705
+          },
+          "correct": 229,
+          "regret": 265,
+          "inconclusive": 476,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 705,
+          "mean_width": 0.19092810919326952
+        },
+        "calibrate": {
+          "actions": {
+            "calibrate": 705
+          },
+          "correct": 397,
+          "regret": 97,
+          "inconclusive": 308,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 705,
+          "mean_width": 0.15872873892396702
+        },
+        "learned": {
+          "actions": {
+            "calibrate": 498,
+            "measure": 207
+          },
+          "correct": 483,
+          "regret": 11,
+          "inconclusive": 222,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 705,
+          "mean_width": 0.1519095223176997
+        }
+      },
+      "total_spend": 7360512,
+      "mean_spend": 10440.44255319149
+    },
+    "strata": {
+      "2_1_low": 179,
+      "0_1_low": 100,
+      "1_0_low": 82,
+      "0_0_low": 107,
+      "2_0_low": 152,
+      "1_1_low": 85
+    },
+    "transitions": {
+      "measure_to_measure": {
+        "n": 184,
+        "wins": 0,
+        "losses": 0
+      },
+      "measure_to_calibrate": {
+        "n": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "calibrate_to_measure": {
+        "n": 23,
+        "wins": 1,
+        "losses": 0
+      },
+      "calibrate_to_calibrate": {
+        "n": 498,
+        "wins": 0,
+        "losses": 0
+      }
+    }
+  }
+}

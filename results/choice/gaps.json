@@ -1,0 +1,116 @@
+{
+  "analysis": "post hoc, descriptive only",
+  "scale": 1000000000000,
+  "reference": [
+    {
+      "from_tick": -1000000000000,
+      "before_tick": -200000000000,
+      "n": 195,
+      "predicted_difference": -0.32167751926233334,
+      "realized_difference": -0.2512820512820513,
+      "measure_only": 15,
+      "calibrate_only": 64
+    },
+    {
+      "from_tick": -200000000000,
+      "before_tick": -50000000000,
+      "n": 405,
+      "predicted_difference": -0.11594896269278025,
+      "realized_difference": -0.07407407407407407,
+      "measure_only": 26,
+      "calibrate_only": 56
+    },
+    {
+      "from_tick": -50000000000,
+      "before_tick": 0,
+      "n": 77,
+      "predicted_difference": -0.020985990014506493,
+      "realized_difference": 0.03896103896103896,
+      "measure_only": 11,
+      "calibrate_only": 8
+    },
+    {
+      "from_tick": 0,
+      "before_tick": 50000000000,
+      "n": 145,
+      "predicted_difference": 0.01905962363488276,
+      "realized_difference": 0.041379310344827586,
+      "measure_only": 17,
+      "calibrate_only": 11
+    },
+    {
+      "from_tick": 50000000000,
+      "before_tick": 200000000000,
+      "n": 248,
+      "predicted_difference": 0.11072590363311693,
+      "realized_difference": 0.3467741935483871,
+      "measure_only": 102,
+      "calibrate_only": 16
+    },
+    {
+      "from_tick": 200000000000,
+      "before_tick": 1000000000001,
+      "n": 220,
+      "predicted_difference": 0.46707431996053184,
+      "realized_difference": 0.7045454545454546,
+      "measure_only": 161,
+      "calibrate_only": 6
+    }
+  ],
+  "transfer": [
+    {
+      "from_tick": -1000000000000,
+      "before_tick": -200000000000,
+      "n": 1641,
+      "predicted_difference": -0.36811331996622915,
+      "realized_difference": -0.39061547836684946,
+      "measure_only": 111,
+      "calibrate_only": 752
+    },
+    {
+      "from_tick": -200000000000,
+      "before_tick": -50000000000,
+      "n": 689,
+      "predicted_difference": -0.12987305861042817,
+      "realized_difference": -0.23947750362844702,
+      "measure_only": 4,
+      "calibrate_only": 169
+    },
+    {
+      "from_tick": -50000000000,
+      "before_tick": 0,
+      "n": 629,
+      "predicted_difference": -0.01078813344764229,
+      "realized_difference": -0.019077901430842606,
+      "measure_only": 1,
+      "calibrate_only": 13
+    },
+    {
+      "from_tick": 0,
+      "before_tick": 50000000000,
+      "n": 3,
+      "predicted_difference": 0.0,
+      "realized_difference": 0.0,
+      "measure_only": 0,
+      "calibrate_only": 0
+    },
+    {
+      "from_tick": 50000000000,
+      "before_tick": 200000000000,
+      "n": 0,
+      "predicted_difference": null,
+      "realized_difference": null,
+      "measure_only": 0,
+      "calibrate_only": 0
+    },
+    {
+      "from_tick": 200000000000,
+      "before_tick": 1000000000001,
+      "n": 0,
+      "predicted_difference": null,
+      "realized_difference": null,
+      "measure_only": 0,
+      "calibrate_only": 0
+    }
+  ]
+}

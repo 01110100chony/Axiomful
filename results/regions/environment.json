@@ -1,0 +1,87 @@
+{
+  "python": "3.12.10",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "workers": 4,
+  "inputs": {
+    "protocol.json": "2affb86862a543e03dc1e8ab04f293b569033dee1c372ee56f76029f300e7415",
+    "PROTOCOL.md": "702e5387bedbabc31aef11c362f8ff64044f1668e95f03f57f14a514c3270fef",
+    "../frequencies/protocol.json": "5621e2fb9d3d8d090b70cfbe7fd1e04540d58450f97344974386da18af871c23"
+  },
+  "cells": {
+    "part_00": {
+      "elapsed_s": 49.86486600001808,
+      "spawn_key": [
+        0
+      ]
+    },
+    "part_01": {
+      "elapsed_s": 48.841310399991926,
+      "spawn_key": [
+        1
+      ]
+    },
+    "part_02": {
+      "elapsed_s": 51.732092100020964,
+      "spawn_key": [
+        2
+      ]
+    },
+    "part_03": {
+      "elapsed_s": 52.129049799987115,
+      "spawn_key": [
+        3
+      ]
+    },
+    "part_04": {
+      "elapsed_s": 44.22003289998975,
+      "spawn_key": [
+        4
+      ]
+    },
+    "part_05": {
+      "elapsed_s": 42.79443300003186,
+      "spawn_key": [
+        5
+      ]
+    },
+    "part_06": {
+      "elapsed_s": 48.26568700000644,
+      "spawn_key": [
+        6
+      ]
+    },
+    "part_07": {
+      "elapsed_s": 44.85483500000555,
+      "spawn_key": [
+        7
+      ]
+    },
+    "part_08": {
+      "elapsed_s": 42.09830799995689,
+      "spawn_key": [
+        8
+      ]
+    },
+    "part_09": {
+      "elapsed_s": 40.04083080001874,
+      "spawn_key": [
+        9
+      ]
+    },
+    "part_10": {
+      "elapsed_s": 40.65815460000886,
+      "spawn_key": [
+        10
+      ]
+    },
+    "part_11": {
+      "elapsed_s": 41.67267970001558,
+      "spawn_key": [
+        11
+      ]
+    }
+  },
+  "elapsed_s": 143.76617680001073
+}

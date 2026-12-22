@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1190 872" width="1190" height="872" role="img" aria-labelledby="title desc">
+<title id="title">Measurement minus recalibration at fixed additional cost</title>
+<desc id="desc">Simultaneous confidence intervals for twelve baseline strata. The numerical results are also provided in the study report.</desc>
+<rect width="1190" height="872" fill="white"/><g font-family="Arial, sans-serif">
+<text x="38" y="45" font-size="31" fill="#122d41" font-weight="700" text-anchor="start">When does each action resolve more cases?</text>
+<text x="38" y="77" font-size="17" fill="#435e71" font-weight="400" text-anchor="start">Correct decisions among pending subjects. The gain is measurement minus recalibration, in percentage points.</text>
+<text x="1150" y="42" font-size="15" fill="#435e71" font-weight="700" text-anchor="end">AXIOM   /   0.9</text>
+<text x="38" y="118" font-size="15" fill="#435e71" font-weight="700" text-anchor="start">5,743 pending  /  9,600 validation subjects</text>
+<text x="435" y="118" font-size="15" fill="#a04818" font-weight="700" text-anchor="start">Favors recalibration</text>
+<text x="814" y="118" font-size="15" fill="#006c5e" font-weight="700" text-anchor="end">Favors measurement</text>
+<path d="M38 137 L1152 137" stroke="#d4dfe6" stroke-width="1"/>
+<text x="38" y="165" font-size="14" fill="#435e71" font-weight="700" text-anchor="start">N / K</text>
+<text x="128" y="165" font-size="14" fill="#435e71" font-weight="700" text-anchor="start">Budget</text>
+<text x="225" y="165" font-size="14" fill="#435e71" font-weight="700" text-anchor="start">Contrast</text>
+<text x="339" y="165" font-size="14" fill="#435e71" font-weight="700" text-anchor="start">Cases</text>
+<text x="860" y="165" font-size="14" fill="#435e71" font-weight="700" text-anchor="start">Gain  [95% interval]</text>
+<text x="1055" y="165" font-size="14" fill="#435e71" font-weight="700" text-anchor="start">Advantage</text>
+<rect x="27" y="369" width="1135" height="184" fill="#f3f7f8"/>
+<text x="415.0" y="165" font-size="14" fill="#435e71" font-weight="700" text-anchor="middle">-100</text>
+<path d="M415.0 185 L415.0 737" stroke="#d2dfe5" stroke-width="1"/>
+<text x="517.5" y="165" font-size="14" fill="#435e71" font-weight="700" text-anchor="middle">-50</text>
+<path d="M517.5 185 L517.5 737" stroke="#d2dfe5" stroke-width="1"/>
+<text x="620.0" y="165" font-size="14" fill="#435e71" font-weight="700" text-anchor="middle">0</text>
+<path d="M620.0 185 L620.0 737" stroke="#122d41" stroke-width="1.4"/>
+<text x="722.5" y="165" font-size="14" fill="#435e71" font-weight="700" text-anchor="middle">50</text>
+<path d="M722.5 185 L722.5 737" stroke="#d2dfe5" stroke-width="1"/>
+<text x="825.0" y="165" font-size="14" fill="#435e71" font-weight="700" text-anchor="middle">100</text>
+<path d="M825.0 185 L825.0 737" stroke="#d2dfe5" stroke-width="1"/>
+<path d="M38 185 L1152 185" stroke="#aec2cf" stroke-width="1"/>
+<text x="38" y="213" font-size="17" fill="#122d41" font-weight="700" text-anchor="start">1/4</text>
+<text x="128" y="213" font-size="16" fill="#122d41" font-weight="400" text-anchor="start">4,096</text>
+<text x="225" y="213" font-size="16" fill="#122d41" font-weight="400" text-anchor="start">Low</text>
+<text x="377" y="213" font-size="16" fill="#122d41" font-weight="400" text-anchor="end">455</text>
+<path d="M659.68 208 L700.84 208" stroke="#006c5e" stroke-width="3"/>
+<path d="M659.68 202 L659.68 214" stroke="#006c5e" stroke-width="2"/>
+<path d="M700.84 202 L700.84 214" stroke="#006c5e" stroke-width="2"/>
+<circle cx="681.27" cy="208" r="5.6" fill="#006c5e" stroke="white" stroke-width="1.3"/>
+<text x="860" y="213" font-size="15" fill="#006c5e" font-weight="700" text-anchor="start">+29.9  [+19.4, +39.4]</text>
+<text x="1055" y="213" font-size="16" fill="#006c5e" font-weight="700" text-anchor="start">Measure</text>
+<text x="225" y="259" font-size="16" fill="#122d41" font-weight="400" text-anchor="start">High</text>
+<text x="377" y="259" font-size="16" fill="#122d41" font-weight="400" text-anchor="end">465</text>
+<path d="M681.32 254 L719.11 254" stroke="#006c5e" stroke-width="3"/>
+<path d="M681.32 248 L681.32 260" stroke="#006c5e" stroke-width="2"/>
+<path d="M719.11 248 L719.11 260" stroke="#006c5e" stroke-width="2"/>
+<circle cx="701.56" cy="254" r="5.6" fill="#006c5e" stroke="white" stroke-width="1.3"/>
+<text x="860" y="259" font-size="15" fill="#006c5e" font-weight="700" text-anchor="start">+39.8  [+29.9, +48.3]</text>
+<text x="1055" y="259" font-size="16" fill="#006c5e" font-weight="700" text-anchor="start">Measure</text>
+<text x="128" y="305" font-size="16" fill="#122d41" font-weight="400" text-anchor="start">16,384</text>
+<text x="225" y="305" font-size="16" fill="#122d41" font-weight="400" text-anchor="start">Low</text>
+<text x="377" y="305" font-size="16" fill="#122d41" font-weight="400" text-anchor="end">448</text>
+<path d="M671.56 300 L714.22 300" stroke="#006c5e" stroke-width="3"/>
+<path d="M671.56 294 L671.56 306" stroke="#006c5e" stroke-width="2"/>
+<path d="M714.22 294 L714.22 306" stroke="#006c5e" stroke-width="2"/>
+<circle cx="694.13" cy="300" r="5.6" fill="#006c5e" stroke="white" stroke-width="1.3"/>
+<text x="860" y="305" font-size="15" fill="#006c5e" font-weight="700" text-anchor="start">+36.2  [+25.2, +46.0]</text>
+<text x="1055" y="305" font-size="16" fill="#006c5e" font-weight="700" text-anchor="start">Measure</text>
+<text x="225" y="351" font-size="16" fill="#122d41" font-weight="400" text-anchor="start">High</text>
+<text x="377" y="351" font-size="16" fill="#122d41" font-weight="400" text-anchor="end">454</text>
+<path d="M718.56 346 L752.51 346" stroke="#006c5e" stroke-width="3"/>
+<path d="M718.56 340 L718.56 352" stroke="#006c5e" stroke-width="2"/>
+<path d="M752.51 340 L752.51 352" stroke="#006c5e" stroke-width="2"/>
+<circle cx="737.4" cy="346" r="5.6" fill="#006c5e" stroke="white" stroke-width="1.3"/>
+<text x="860" y="351" font-size="15" fill="#006c5e" font-weight="700" text-anchor="start">+57.3  [+48.1, +64.6]</text>
+<text x="1055" y="351" font-size="16" fill="#006c5e" font-weight="700" text-anchor="start">Measure</text>
+<path d="M38 369 L1152 369" stroke="#aec2cf" stroke-width="1"/>
+<text x="38" y="397" font-size="17" fill="#122d41" font-weight="700" text-anchor="start">1</text>
+<text x="128" y="397" font-size="16" fill="#122d41" font-weight="400" text-anchor="start">4,096</text>
+<text x="225" y="397" font-size="16" fill="#122d41" font-weight="400" text-anchor="start">Low</text>
+<text x="377" y="397" font-size="16" fill="#122d41" font-weight="400" text-anchor="end">373</text>
+<path d="M575.18 392 L615.31 392" stroke="#a04818" stroke-width="3"/>
+<path d="M575.18 386 L575.18 398" stroke="#a04818" stroke-width="2"/>
+<path d="M615.31 386 L615.31 398" stroke="#a04818" stroke-width="2"/>
+<circle cx="594.72" cy="392" r="5.6" fill="#a04818" stroke="white" stroke-width="1.3"/>
+<text x="860" y="397" font-size="15" fill="#a04818" font-weight="700" text-anchor="start">-12.3  [-21.9, -2.3]</text>
+<text x="1055" y="397" font-size="16" fill="#a04818" font-weight="700" text-anchor="start">Recalibrate</text>
+<text x="225" y="443" font-size="16" fill="#122d41" font-weight="400" text-anchor="start">High</text>
+<text x="377" y="443" font-size="16" fill="#122d41" font-weight="400" text-anchor="end">287</text>
+<path d="M584.42 438 L637.5 438" stroke="#526477" stroke-width="3"/>
+<path d="M584.42 432 L584.42 444" stroke="#526477" stroke-width="2"/>
+<path d="M637.5 432 L637.5 444" stroke="#526477" stroke-width="2"/>
+<circle cx="610.71" cy="438" r="5.6" fill="#526477" stroke="white" stroke-width="1.3"/>
+<text x="860" y="443" font-size="15" fill="#526477" font-weight="700" text-anchor="start">-4.5  [-17.4, +8.5]</text>
+<text x="1055" y="443" font-size="16" fill="#526477" font-weight="700" text-anchor="start">Unclear</text>
+<text x="128" y="489" font-size="16" fill="#122d41" font-weight="400" text-anchor="start">16,384</text>
+<text x="225" y="489" font-size="16" fill="#122d41" font-weight="400" text-anchor="start">Low</text>
+<text x="377" y="489" font-size="16" fill="#122d41" font-weight="400" text-anchor="end">384</text>
+<path d="M534.41 484 L577.91 484" stroke="#a04818" stroke-width="3"/>
+<path d="M534.41 478 L534.41 490" stroke="#a04818" stroke-width="2"/>
+<path d="M577.91 478 L577.91 490" stroke="#a04818" stroke-width="2"/>
+<circle cx="554.87" cy="484" r="5.6" fill="#a04818" stroke="white" stroke-width="1.3"/>
+<text x="860" y="489" font-size="15" fill="#a04818" font-weight="700" text-anchor="start">-31.8  [-41.8, -20.5]</text>
+<text x="1055" y="489" font-size="16" fill="#a04818" font-weight="700" text-anchor="start">Recalibrate</text>
+<text x="225" y="535" font-size="16" fill="#122d41" font-weight="400" text-anchor="start">High</text>
+<text x="377" y="535" font-size="16" fill="#122d41" font-weight="400" text-anchor="end">308</text>
+<path d="M577.99 530 L634.74 530" stroke="#526477" stroke-width="3"/>
+<path d="M577.99 524 L577.99 536" stroke="#526477" stroke-width="2"/>
+<path d="M634.74 524 L634.74 536" stroke="#526477" stroke-width="2"/>
+<circle cx="606.02" cy="530" r="5.6" fill="#526477" stroke="white" stroke-width="1.3"/>
+<text x="860" y="535" font-size="15" fill="#526477" font-weight="700" text-anchor="start">-6.8  [-20.5, +7.2]</text>
+<text x="1055" y="535" font-size="16" fill="#526477" font-weight="700" text-anchor="start">Unclear</text>
+<path d="M38 553 L1152 553" stroke="#aec2cf" stroke-width="1"/>
+<text x="38" y="581" font-size="17" fill="#122d41" font-weight="700" text-anchor="start">4</text>
+<text x="128" y="581" font-size="16" fill="#122d41" font-weight="400" text-anchor="start">4,096</text>
+<text x="225" y="581" font-size="16" fill="#122d41" font-weight="400" text-anchor="start">Low</text>
+<text x="377" y="581" font-size="16" fill="#122d41" font-weight="400" text-anchor="end">714</text>
+<path d="M526.15 576 L552.42 576" stroke="#a04818" stroke-width="3"/>
+<path d="M526.15 570 L526.15 582" stroke="#a04818" stroke-width="2"/>
+<path d="M552.42 570 L552.42 582" stroke="#a04818" stroke-width="2"/>
+<circle cx="538.46" cy="576" r="5.6" fill="#a04818" stroke="white" stroke-width="1.3"/>
+<text x="860" y="581" font-size="15" fill="#a04818" font-weight="700" text-anchor="start">-39.8  [-45.8, -33.0]</text>
+<text x="1055" y="581" font-size="16" fill="#a04818" font-weight="700" text-anchor="start">Recalibrate</text>
+<text x="225" y="627" font-size="16" fill="#122d41" font-weight="400" text-anchor="start">High</text>
+<text x="377" y="627" font-size="16" fill="#122d41" font-weight="400" text-anchor="end">617</text>
+<path d="M508.65 622 L538.4 622" stroke="#a04818" stroke-width="3"/>
+<path d="M508.65 616 L508.65 628" stroke="#a04818" stroke-width="2"/>
+<path d="M538.4 616 L538.4 628" stroke="#a04818" stroke-width="2"/>
+<circle cx="522.32" cy="622" r="5.6" fill="#a04818" stroke="white" stroke-width="1.3"/>
+<text x="860" y="627" font-size="15" fill="#a04818" font-weight="700" text-anchor="start">-47.6  [-54.3, -39.8]</text>
+<text x="1055" y="627" font-size="16" fill="#a04818" font-weight="700" text-anchor="start">Recalibrate</text>
+<text x="128" y="673" font-size="16" fill="#122d41" font-weight="400" text-anchor="start">16,384</text>
+<text x="225" y="673" font-size="16" fill="#122d41" font-weight="400" text-anchor="start">Low</text>
+<text x="377" y="673" font-size="16" fill="#122d41" font-weight="400" text-anchor="end">692</text>
+<path d="M451.28 668 L474.47 668" stroke="#a04818" stroke-width="3"/>
+<path d="M451.28 662 L451.28 674" stroke="#a04818" stroke-width="2"/>
+<path d="M474.47 662 L474.47 674" stroke="#a04818" stroke-width="2"/>
+<circle cx="461.21" cy="668" r="5.6" fill="#a04818" stroke="white" stroke-width="1.3"/>
+<text x="860" y="673" font-size="15" fill="#a04818" font-weight="700" text-anchor="start">-77.5  [-82.3, -71.0]</text>
+<text x="1055" y="673" font-size="16" fill="#a04818" font-weight="700" text-anchor="start">Recalibrate</text>
+<text x="225" y="719" font-size="16" fill="#122d41" font-weight="400" text-anchor="start">High</text>
+<text x="377" y="719" font-size="16" fill="#122d41" font-weight="400" text-anchor="end">546</text>
+<path d="M469.04 714 L499.16 714" stroke="#a04818" stroke-width="3"/>
+<path d="M469.04 708 L469.04 720" stroke="#a04818" stroke-width="2"/>
+<path d="M499.16 708 L499.16 720" stroke="#a04818" stroke-width="2"/>
+<circle cx="482.21" cy="714" r="5.6" fill="#a04818" stroke="white" stroke-width="1.3"/>
+<text x="860" y="719" font-size="15" fill="#a04818" font-weight="700" text-anchor="start">-67.2  [-73.6, -58.9]</text>
+<text x="1055" y="719" font-size="16" fill="#a04818" font-weight="700" text-anchor="start">Recalibrate</text>
+<path d="M38 737 L1152 737" stroke="#aec2cf" stroke-width="1"/>
+<text x="38" y="773" font-size="16" fill="#435e71" font-weight="400" text-anchor="start">N counts main observations. K counts calibration observations across four states. N + K = 20,480 throughout.</text>
+<text x="38" y="804" font-size="15" fill="#435e71" font-weight="400" text-anchor="start">High contrast starts at 0.50. Intervals have at least 95% simultaneous coverage over 12 strata and 6 policy comparisons.</text>
+<text x="38" y="835" font-size="15" fill="#435e71" font-weight="400" text-anchor="start">The estimates describe synthetic groups at equal block cost. A group average cannot predict each individual outcome.</text>
+</g></svg>

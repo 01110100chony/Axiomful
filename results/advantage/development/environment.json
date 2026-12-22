@@ -1,0 +1,111 @@
+{
+  "python": "3.12.10",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "workers": 5,
+  "split": "development",
+  "inputs": {
+    "protocol.json": "f5a85187f98081d37559d13efb59819c3d58f30505866329d1409916d28f88c1",
+    "PROTOCOL.md": "7a5c35fbdb70295901b3491dad78f8a30adde547338417948cfd88924c7d6d7b"
+  },
+  "cells": {
+    "development_00": {
+      "elapsed_s": 34.09777590003796,
+      "spawn_key": [
+        0
+      ]
+    },
+    "development_01": {
+      "elapsed_s": 34.80743350001285,
+      "spawn_key": [
+        1
+      ]
+    },
+    "development_02": {
+      "elapsed_s": 33.94637700001476,
+      "spawn_key": [
+        2
+      ]
+    },
+    "development_03": {
+      "elapsed_s": 33.30801079998491,
+      "spawn_key": [
+        3
+      ]
+    },
+    "development_04": {
+      "elapsed_s": 32.41876889998093,
+      "spawn_key": [
+        4
+      ]
+    },
+    "development_05": {
+      "elapsed_s": 29.81756029999815,
+      "spawn_key": [
+        5
+      ]
+    },
+    "development_06": {
+      "elapsed_s": 28.663386599975638,
+      "spawn_key": [
+        6
+      ]
+    },
+    "development_07": {
+      "elapsed_s": 29.745047600008547,
+      "spawn_key": [
+        7
+      ]
+    },
+    "development_08": {
+      "elapsed_s": 29.33445229998324,
+      "spawn_key": [
+        8
+      ]
+    },
+    "development_09": {
+      "elapsed_s": 28.121322499995586,
+      "spawn_key": [
+        9
+      ]
+    },
+    "development_10": {
+      "elapsed_s": 26.90183829999296,
+      "spawn_key": [
+        10
+      ]
+    },
+    "development_11": {
+      "elapsed_s": 29.38486260001082,
+      "spawn_key": [
+        11
+      ]
+    },
+    "development_12": {
+      "elapsed_s": 30.898386999964714,
+      "spawn_key": [
+        12
+      ]
+    },
+    "development_13": {
+      "elapsed_s": 28.822490600054152,
+      "spawn_key": [
+        13
+      ]
+    },
+    "development_14": {
+      "elapsed_s": 28.17931919998955,
+      "spawn_key": [
+        14
+      ]
+    },
+    "development_15": {
+      "elapsed_s": 26.683281599951442,
+      "spawn_key": [
+        15
+      ]
+    }
+  },
+  "elapsed_s": 118.47513829998206
+}
