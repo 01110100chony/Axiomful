@@ -1,5 +1,6 @@
 """A vacuous lower bound that passes the legacy checker on an empty set."""
 
+from fractions import Fraction
 import hashlib
 import json
 from pathlib import Path
@@ -10,7 +11,7 @@ import zipfile
 
 from axiom.legacy import adapt
 from axiom.lp import InferenceError
-from axiom_portable.verify import GRID, digest, verify
+from axiom_portable.verify import GRID, bound, check_box, digest, verify
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -29,9 +30,22 @@ def example():
     )
 
 
-def main():
-    old = example()
-    archive = ROOT / "reference/Unfold_Axiom_Piloto.zip"
+def dual_limits(old):
+    """Check all marginal tails and reconstruct the vacuous bounds without a witness."""
+    rate = Fraction(1, 800)
+    low, high = old["R"]
+    left, right = old["q"]
+    totals = list(map(sum, zip(*old["cal"], strict=True)))
+    for i, count in enumerate(old["y"]):
+        check_box(count, sum(old["y"]), left[i], right[i], rate)
+        for j, k in enumerate(old["cal"][i]):
+            check_box(k, totals[j], low[i][j], high[i][j], rate)
+    data = dict(old, target=3)
+    plus, minus = old["dual"]
+    return [str(bound(data, 4, 4, 1, plus)), str(-bound(data, 4, 4, -1, minus))]
+
+
+def replay(archive, old, limits):
     if (
         hashlib.sha256(archive.read_bytes()).hexdigest()
         != "15b17eade270ac78190e79c7c3b8ba5ba7438b939c1c6d69ae541c642c9dc35c"
@@ -43,8 +57,16 @@ def main():
         raw = subprocess.check_output(
             [sys.executable, "-I", "-S", "verificar.py", "empty.json"], cwd=tmp
         )
-        if b"49/50 1" not in raw:
+        if " ".join(limits).encode("ascii") not in raw:
             raise RuntimeError(raw)
+
+
+def main():
+    old = example()
+    limits = dual_limits(old)
+    archive = ROOT / "reference/Unfold_Axiom_Piloto.zip"
+    if archive.exists():
+        replay(archive, old, limits)
     try:
         adapt(old)
     except InferenceError as e:
@@ -70,7 +92,10 @@ def main():
     else:
         raise RuntimeError("unexpected certificate acceptance")
     result = dict(
-        legacy_limits=["49/50", "1"], adapter_rejection=solver_error, checker_rejection=check_error
+        legacy_limits=limits,
+        legacy_checker_ran=archive.exists(),
+        adapter_rejection=solver_error,
+        checker_rejection=check_error,
     )
     print(json.dumps(result, indent=2))
 

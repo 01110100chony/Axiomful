@@ -134,6 +134,7 @@ def test_reference_counterexample():
     result = json.loads(
         subprocess.check_output([sys.executable, str(ROOT / "scripts/counterexample.py")])
     )
+    assert result["legacy_checker_ran"] == (ROOT / "reference/Unfold_Axiom_Piloto.zip").exists()
     assert result["legacy_limits"] == ["49/50", "1"]
     assert "infeasible" in result["adapter_rejection"].lower()
     assert "infeasible" in result["checker_rejection"]
