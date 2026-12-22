@@ -1,0 +1,14 @@
+{
+  "seed": 640293817,
+  "shards": 12,
+  "per_shard": 300,
+  "reference": "../frequencies/protocol.json",
+  "arms": ["uniform", "focus", "cross"],
+  "row": 3,
+  "swap": [0, 3],
+  "focus_share": "0.75",
+  "family_error": "0.05",
+  "family": 6,
+  "minimum_gain": "0.02",
+  "maximum_extra_blocks": "0.01"
+}

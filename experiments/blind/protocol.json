@@ -1,0 +1,23 @@
+{
+  "version": "0.26",
+  "seed": 2617601521,
+  "replicates": 16384,
+  "cycles": 512,
+  "slots": 10,
+  "batch": 512,
+  "x_percent": [45,48,50,52,55],
+  "risk": "1/20",
+  "false_alert": "1/20",
+  "mc_family_alpha": "1/100",
+  "profiles": [
+    {"id":"clean","baseline":[100,0],"replacement":0,"recognition":0},
+    {"id":"noisy","baseline":[98,3],"replacement":0,"recognition":0},
+    {"id":"shared_drift","baseline":[100,0],"replacement":0,"recognition":0,"epochs":[0,3,6,9]},
+    {"id":"weak","baseline":[100,0],"replacement":2,"recognition":0},
+    {"id":"up","baseline":[100,0],"replacement":10,"recognition":0},
+    {"id":"down","baseline":[100,0],"replacement":-10,"recognition":0},
+    {"id":"noisy_up","baseline":[98,3],"replacement":10,"recognition":0},
+    {"id":"partial","baseline":[100,0],"replacement":10,"recognition":75},
+    {"id":"recognized","baseline":[100,0],"replacement":10,"recognition":100}
+  ]
+}

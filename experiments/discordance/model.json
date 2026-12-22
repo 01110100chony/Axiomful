@@ -1,0 +1,162 @@
+{
+  "source": "0.12 pending",
+  "sha256_of_stream_digests": "4344458034224a6f2f1beb352c934ffcdd4faacea07fbda4e1cec540762900db",
+  "n": 4820,
+  "discordant": 678,
+  "bins": [
+    {
+      "n": 2451,
+      "discordant": 15,
+      "groups": {
+        "8192_measure": {
+          "measure": 7,
+          "calibrate": 0
+        },
+        "8192_calibrate": {
+          "measure": 0,
+          "calibrate": 2
+        },
+        "8960_measure": {
+          "measure": 1,
+          "calibrate": 0
+        },
+        "8960_calibrate": {
+          "measure": 0,
+          "calibrate": 5
+        }
+      }
+    },
+    {
+      "n": 548,
+      "discordant": 94,
+      "groups": {
+        "8192_measure": {
+          "measure": 28,
+          "calibrate": 8
+        },
+        "8192_calibrate": {
+          "measure": 8,
+          "calibrate": 10
+        },
+        "8960_measure": {
+          "measure": 4,
+          "calibrate": 2
+        },
+        "8960_calibrate": {
+          "measure": 13,
+          "calibrate": 21
+        }
+      }
+    },
+    {
+      "n": 326,
+      "discordant": 126,
+      "groups": {
+        "8192_measure": {
+          "measure": 21,
+          "calibrate": 18
+        },
+        "8192_calibrate": {
+          "measure": 16,
+          "calibrate": 12
+        },
+        "8960_measure": {
+          "measure": 3,
+          "calibrate": 4
+        },
+        "8960_calibrate": {
+          "measure": 20,
+          "calibrate": 32
+        }
+      }
+    },
+    {
+      "n": 295,
+      "discordant": 155,
+      "groups": {
+        "8192_measure": {
+          "measure": 10,
+          "calibrate": 4
+        },
+        "8192_calibrate": {
+          "measure": 22,
+          "calibrate": 39
+        },
+        "8960_measure": {
+          "measure": 0,
+          "calibrate": 1
+        },
+        "8960_calibrate": {
+          "measure": 23,
+          "calibrate": 56
+        }
+      }
+    },
+    {
+      "n": 350,
+      "discordant": 144,
+      "groups": {
+        "8192_measure": {
+          "measure": 1,
+          "calibrate": 1
+        },
+        "8192_calibrate": {
+          "measure": 21,
+          "calibrate": 57
+        },
+        "8960_measure": {
+          "measure": 1,
+          "calibrate": 0
+        },
+        "8960_calibrate": {
+          "measure": 20,
+          "calibrate": 43
+        }
+      }
+    },
+    {
+      "n": 288,
+      "discordant": 86,
+      "groups": {
+        "8192_measure": {
+          "measure": 0,
+          "calibrate": 0
+        },
+        "8192_calibrate": {
+          "measure": 15,
+          "calibrate": 25
+        },
+        "8960_measure": {
+          "measure": 0,
+          "calibrate": 0
+        },
+        "8960_calibrate": {
+          "measure": 12,
+          "calibrate": 34
+        }
+      }
+    },
+    {
+      "n": 562,
+      "discordant": 58,
+      "groups": {
+        "8192_measure": {
+          "measure": 0,
+          "calibrate": 0
+        },
+        "8192_calibrate": {
+          "measure": 9,
+          "calibrate": 22
+        },
+        "8960_measure": {
+          "measure": 0,
+          "calibrate": 0
+        },
+        "8960_calibrate": {
+          "measure": 2,
+          "calibrate": 25
+        }
+      }
+    }
+  ]
+}

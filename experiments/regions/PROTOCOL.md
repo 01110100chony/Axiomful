@@ -1,0 +1,17 @@
+# AXIOM 0.7 · local study protocol
+
+Freeze both study files and hash them with the inherited design before generating new outcomes. This is a local record without an external timestamp. Earlier evidence includes the ten-world response design and the v0.6 numerical study.
+
+## Design
+
+Compare three simultaneous regions within the same one-block triage algorithm. Keep the target, threshold, sample sizes, costs, symmetric protection, alpha and ten equiprobable source populations of the frequency study. Use fresh PCG64 draws in twelve spawned substreams. For each subject draw a world and an independent fair binary label permutation. On heads exchange observed rows 0 and 3 throughout the trial, including all increments. The prepared columns and truth keep their labels. Then generate main and uniform calibration observations in displayed row order. Freeze all three choices before drawing both potential increments in measurement then calibration order, including for stops. Analyze only each arm's own selected prefix. Do not replace a trial or inspect outcomes to tune the design.
+
+The control uses the v0.6 uniform Bonferroni boxes. Focus prespecifies measured row 3 in every stream. Cross uses a different, leave-one-stream-out assignment. For the main stream use the largest absolute difference between target calibration and the unweighted mean of the other columns. For the target calibration use the main frequencies versus the mean of the other columns. For each remaining calibration use the target calibration versus main frequencies. Break exact ties at the lowest row. Freeze these assignments from baseline throughout forecasting and extension. For either new method each stream spends 3/4 of its share of the error probability on the selected row and 1/4 equally on the rest. Use equal tails, outward checked Clopper–Pearson limits and the original LP. Assume independent streams for cross. Use binary64 dual export throughout.
+
+## Estimands and decision
+
+Use 3,600 paired subjects. Compare each alternative with uniform on correct-decision rate and blocks avoided over all subjects. Also compare each with uniform on correct-decision rate within the swapped stratum as a prespecified robustness check. Positive effects favor the alternative. Six two-sided simultaneous intervals use a Bonferroni split of 0.05 across contrasts and four tails per contrast for exact binomial bounds on the two discordance probabilities. Analyze the random swapped denominator conditionally. For an empty stratum report no conclusion.
+
+Declare practical benefit on the mixture only when the simultaneous lower correct-gain bound exceeds two percentage points and the lower block-saving bound exceeds minus one percentage point. Require the lower swapped correct-gain bound to exceed zero for a label-robust benefit. No promotion if there is a missing or rejected proof. Failures count as no correct answer and receive no saving credit. Do not select an arm after seeing a subject's counts.
+
+Report action mix, width, mean observation spend, errors, inconclusives, target coverage, simultaneous box containment along the observed path, paired wins and losses, selection frequencies and timing. Original-order and world splits are descriptive. Independently regenerate all inputs, check every public certificate in standard Python and repeat all proof streams. Include exact small-sample checks of the coverage argument independent of aggregate performance. These synthetic results cannot validate real instrument assumptions.

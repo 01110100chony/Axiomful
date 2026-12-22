@@ -1,0 +1,25 @@
+{
+  "version":"0.24",
+  "seed":2448726931,
+  "replicates":65536,
+  "epochs":4,
+  "cycles_per_epoch":128,
+  "slots":10,
+  "total":5120,
+  "population_percent":[45,48,50,52,55],
+  "alpha":"0.05",
+  "mc_family_alpha":"0.01",
+  "threshold":"0.50",
+  "factor_denominator":16,
+  "e_cut":20,
+  "arms":["random_product","random_pool","random_epochs","locked_product","locked_pool"],
+  "profiles":[
+    {"id":"stable","baseline":[100,0],"epoch_percent":[0,0,0,0]},
+    {"id":"ramp","baseline":[100,0],"epoch_percent":[0,3,6,9]},
+    {"id":"jump","baseline":[100,0],"epoch_percent":[0,0,10,10]},
+    {"id":"alternating","baseline":[100,0],"epoch_percent":[10,-10,10,-10]},
+    {"id":"phase_up","baseline":[100,0],"slot_percent":[0,10,10,10,10,10,10,10,10,0]},
+    {"id":"phase_down","baseline":[100,0],"slot_percent":[0,-10,-10,-10,-10,-10,-10,-10,-10,0]},
+    {"id":"noisy_phase","baseline":[98,3],"slot_percent":[0,10,10,10,10,10,10,10,10,0]}
+  ]
+}

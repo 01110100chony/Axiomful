@@ -1,0 +1,30 @@
+# AXIOM 0.5 — factorial attribution of frequency information
+
+Freeze before sampling. The question is which part of the subject's own frequencies improves the resolution policy's decision to measure or calibrate within the same generating population. No tuning of the policy, populations, mixture, stopping rules or endpoints. The matched samples are experimental controls, never new hardware instructions.
+
+## Sampling and isolation
+
+Use 8,000 independent units with a fresh PCG64 SeedSequence child per ordered shard. Reuse the ten equiprobable populations, draw order and scientific design of v0.4. Draw an integer in [0,10) per unit. Its quotient by two selects a response, the remainder selects threshold minus or plus the specified margin. Generate the subject A, then an independent donor D under exactly that population. Draw 12,288 main observations followed by 3,072 calibration observations per column in order for each table. After locking all applicable scoring choices, draw both potential increments for A (main before calibration, same block sizes as the baselines) even on a stop. One subject is one unit. The donor supplies no scientific observations.
+
+Keep AXIOM resolution, threshold 0.25, target 3, symmetric protection, unit prices and 12,288 extra budget fixed. Decide eligibility exclusively from the subject's protected interval at alpha/2. Every arm shares a decisive initial stop and zero additional spend. No projection or terminal proof is required after a stop. On every pending subject compute the unchanged continuation scores from each table below. Neither the donor's own stop nor any hybrid verdict can stop the subject. The donor's protected prefix is checked solely for the prespecified v0.4 replication subset. Do not condition the primary factorial comparison on it. No planner receives truth, population labels, future draws or outcomes.
+
+| Arm | Main frequencies | Calibration frequencies |
+|---|---|---|
+| own | A | A |
+| main | A | D |
+| cal | D | A |
+| donor | D | D |
+
+For every arm project both actions even when a scoring-only table would itself have been decisive. Use the same forecast, per-cost ranking and ties as the ordinary resolution continuation. No hybrid baseline verdict is needed. Conditional on the population, measurement and calibration streams are independent. A hybrid therefore has the same unconditional law within that population, though eligibility changes the conditional distribution. A projected LP can still fail. On an inference failure in either projection record its diagnostic and use the predeclared cost-balance action (measurement at equality) for that arm as a descriptive fallback only. Do not redraw or drop difficult hybrids. No fallback can replace a failed scientific proof. Report failures and suppress all confirmatory claims on any missing required proof, fallback, wrong scientific decision or audit failure.
+
+Use only A and its chosen real increment for the terminal interval, with alpha/2 for both actions. Store both possible terminal proofs on pending cases and reuse them across arms. Exclude all donor counts and projections from final inference. Audit both endpoints, exact binomial checks, baseline, actions and eligibility in isolated standard Python. Independently reconstruct the streams and cross-check the intervals with SciPy. Repeat the full simulation and compare uncompressed scientific records by SHA-256.
+
+## Prespecified endpoints
+
+Y is one for a correct decisive conclusion and zero for an inconclusive or wrong conclusion. Report all four policy rates on all subjects and on pending subjects, coverage, wrong decisions, failures, costs, action counts, mean width and missed opportunities. Record paired differences, wins, losses, action switches, Monte Carlo SEs and exact conservative bounds. The primary estimands condition on A pending. They measure the value of matching this subject's realized frequencies for a fixed policy. They do not measure the performance of deleting an input or the value of learning which detector is in use.
+
+Protect one family of seven comparisons with total error 0.05. On all A-pending subjects estimate the six differences own−donor, own−cal, own−main, main−donor, cal−donor and main−cal. The seventh is own−donor conditional on both A and D pending, a replication of the v0.4 matched comparison. Use the mean and sample SD divided by sqrt(n) of within-subject differences. Bound probabilities of +1 and −1 separately by exact Clopper–Pearson inversion with tail 0.05/(4×7), subtract opposite endpoints and round outward to the 10^-10 grid. Use exact rationals for all criteria. Never pool the two runs. Random assignment of the population makes units iid, including within a fixed eligibility group conditional on its size.
+
+Allocate the total gain by averaging both paths of restoring the two inputs. Define M as half of [(main−donor)+(own−cal)] and C as half of [(cal−donor)+(own−main)]. Report interaction I=(own−cal)−(main−donor). Compute SEs on these per-subject combinations including covariance. For simultaneous intervals intersect the enclosures implied by both paths and by M=(total+main−cal)/2 and C=(total−main+cal)/2. For I intersect the bounds from the two equivalent differences of marginal effects. Empty intersections or empty required groups suppress conclusions. No percentage allocation by division through an uncertain total. Report the components in probability points.
+
+Support a positive contribution only for lower endpoint >0, a practical benefit only for lower endpoint >0.02, harm only for upper endpoint <0 and practical equivalence only for an interval strictly within [−0.02,+0.02]. Apply these rules separately to total, incremental effects, averaged contributions, interaction and replication. Rank contributions only via main−cal, equal to M−C. To treat an input as dispensable require equivalence on BOTH incremental paths, not just its average. Evidence for any one policy input is not a recommendation to deploy donor scoring. All results by response and sign and other diagnostics are exploratory. Keep the default acquisition policy unchanged.

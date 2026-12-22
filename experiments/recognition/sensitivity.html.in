@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>AXIOM · Recognition sensitivity</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,sans-serif;color:#163044;background:#f1f5f7}
+main{margin:4vh auto;padding:18px 28px;max-width:1020px}header,.row,.ends{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header{font:700 13px monospace;letter-spacing:.08em;color:#006e67;border-bottom:1px solid #b6cbd0;padding-bottom:15px}
+h1{font-size:clamp(26px,4vw,40px);line-height:1.17;letter-spacing:-.03em;margin:24px 0 10px}
+p{margin:7px 0 17px;color:#405b70}.panel{border:1px solid #c9d8df;background:white;border-radius:12px;padding:clamp(16px,3vw,32px);box-shadow:0 3px 10px #1233aa06}
+select{font:inherit;color:inherit;background:white;border:1px solid #809aa6;border-radius:6px;padding:8px 14px;max-width:100%}
+output{font-variant-numeric:tabular-nums;font-weight:700;font-size:23px;color:#006d67}
+.small,.ends,details{font-size:14px;color:#455e72}.sample{color:#3d5b71;font-size:15px;margin:14px 0}
+.control{padding:12px 0 19px;border-top:1px solid #dae4e9}input{width:100%;margin:10px 0 3px;accent-color:#00746b;cursor:pointer}
+.warning{border-left:4px solid #00746b;background:#edf7f4;padding:10px 15px;color:#104c46;font-size:15px}
+.warning.invalid{border-color:#ab4511;background:#fff3e9;color:#8b300b}
+.measure{padding:23px 0 10px}.measure output{font-size:clamp(19px,3vw,25px)}
+.track{position:relative;margin:43px 0 14px;height:26px;border-radius:4px;background:repeating-linear-gradient(to right,#d2e0e6 0 1px,transparent 1px 10%),#eaf0f4}
+#band{position:absolute;top:2px;bottom:2px;border-radius:4px;background:#00756d}
+#band.invalid{background:#b64a18}
+.centre{position:absolute;left:50%;top:-10px;bottom:-10px;border-left:2px dashed #18293e}
+.centre span{position:absolute;white-space:nowrap;transform:translate(-50%,-120%);font-size:13px;font-weight:700}
+#truth{position:absolute;top:50%;height:15px;width:15px;border-radius:50%;border:3px solid white;background:#132d45;transform:translate(-50%,-50%);box-shadow:0 0 0 1px #132d45}
+details{margin-top:16px;overflow-wrap:anywhere}summary{cursor:pointer;font-weight:600}footer{margin-top:18px}
+@media(max-width:520px){main{padding:10px 12px;margin:10px auto}header{font-size:11px}.row{gap:7px}select{width:100%}p{font-size:15px}}
+</style>
+<main>
+<header><span>AXIOM &nbsp; / &nbsp; 0.27</span><span>5,120 OBSERVATIONS · SYNTHETIC</span></header>
+<h1>How much recognition can the decision tolerate?</h1>
+<p>Choose a recorded experiment. Change only the assumed upper bound on the detector’s probability of recognizing each hidden control.</p>
+<section class="panel">
+<div class="row"><label for="case"><strong>Recorded experiment</strong></label><select id="case"></select></div>
+<div class="sample" id="sample"></div>
+<div class="control">
+<div class="row"><label for="cap"><strong>Assumed recognition limit</strong></label><output id="bound" for="cap"></output></div>
+<input type="range" min="0" max="100" step="1" id="cap" aria-describedby="support">
+<div class="ends"><span>0% · no recognition</span><span>100% · unrestricted</span></div>
+</div>
+<div id="support" class="warning" role="status"></div>
+<div class="measure" aria-live="polite">
+<div class="row"><strong>Compatible source probability</strong><output id="range" for="case cap"></output></div>
+<div class="track" aria-hidden="true"><div id="band"></div><div class="centre"><span>50% threshold</span></div><div id="truth"></div></div>
+<div class="ends"><span>0%</span><span>● Simulated truth</span><span>100%</span></div>
+<div class="row" style="margin-top:22px"><strong>Conditional verdict</strong><output id="decision" for="case cap"></output></div>
+</div>
+<details><summary>Exact endpoints and count record</summary><p id="exact"></p></details>
+</section>
+<footer class="small">The interval is rounded outward. The verdict uses exact fractions. The 5% error bound applies per run under the stationary mixture model and a valid external limit. A control alert is diagnostic here. With no external support the verifier withholds the decision. This display cannot validate a physical instrument.</footer>
+</main>
+<script>
+"use strict";
+const records={{records}};
+const el=id=>document.getElementById(id);
+const picker=el("case"),slider=el("cap");
+records.forEach((r,i)=>picker.add(new Option(r.label,String(i))));
+function show(){
+  const r=records[Number(picker.value)], k=Number(slider.value);
+  const [lo,hi,a,b,verdict]=r.curve[k], required=Math.max(...r.recognition), invalid=k<required;
+  el("sample").textContent="Source truth "+r.x+"%  ·  Actual recognition of C and D "+r.recognition.join("% and ")+"%  ·  "+(r.alert?"Control alert at cycle "+r.alert:"No control alert");
+  el("support").textContent=invalid?"Limit too low for this simulation. The conditional guarantee does not apply.":"This limit covers both recognition rates in the selected simulation.";
+  el("bound").textContent=k+"%";
+  el("range").textContent=(lo/100).toFixed(2)+"% – "+(hi/100).toFixed(2)+"%";
+  el("band").style.left=lo/100+"%";
+  el("band").style.width=(hi-lo)/100+"%";
+  el("truth").style.left=r.x+"%";
+  for(const id of ["support","band"])el(id).classList.toggle("invalid",invalid);
+  el("decision").textContent=({above:"Above 50%",at_or_below:"At or below 50%",inconclusive:"Inconclusive"})[verdict];
+  el("decision").style.color=invalid?"#98370e":"#006d67";
+  el("exact").textContent="["+a+", "+b+"]  ·  Zero counts for Q, A, B, C, D in order  ·  "+r.counts.join(", ")+"  ·  examples/recognition/"+r.name+".json";
+}
+function reset(){slider.value=records[Number(picker.value)].initial;show()}
+slider.addEventListener("input",show);picker.addEventListener("change",reset);reset();
+</script>
+</html>

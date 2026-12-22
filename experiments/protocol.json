@@ -1,0 +1,18 @@
+{
+  "seed": 90135713,
+  "runs": 300,
+  "shots": 16384,
+  "budget": 8192,
+  "pilot_per_column": 256,
+  "exploration": 0.2,
+  "smoothing": 0.5,
+  "alpha": "0.05",
+  "target": 3,
+  "cases": [
+    ["leitura_11", "0.43", ["0.39", "0.47"]],
+    ["detector_0.55", "0.08", ["0.05", "0.11"]],
+    ["detector_1.05", "0.15", ["0.05", "0.25"]]
+  ],
+  "policies": ["uniforme", "Neyman_local", "dual", "previsao", "uniforme_com_descarte"],
+  "contrasts": [["uniforme", "previsao"], ["uniforme_com_descarte", "previsao"], ["uniforme_com_descarte", "uniforme"]]
+}

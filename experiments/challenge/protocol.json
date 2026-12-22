@@ -1,0 +1,24 @@
+{
+  "seed": 386429751,
+  "fixture_seed": 1818521759,
+  "replicates": 8192,
+  "total": 5120,
+  "per_role": [100, 320, 640],
+  "primary": 320,
+  "x_percent": [40, 50, 52, 55, 60],
+  "grid": 10000000000,
+  "tails_per_1000": [12, 1, 1, 3, 3, 4, 4, 2],
+  "mc_family_alpha": "1/100",
+  "profiles": [
+    {"id":"clean", "visible":[100,0], "source":[100,0], "operating":[0,0], "probe":[0,0], "copy":[100,100,100]},
+    {"id":"up", "visible":[100,0], "source":[100,10], "operating":[0,0], "probe":[0,0], "copy":[100,100,100]},
+    {"id":"quarter", "visible":[100,0], "source":[100,10], "operating":[25,25], "probe":[25,25], "copy":[95,95,95]},
+    {"id":"partial", "visible":[100,0], "source":[100,10], "operating":[75,75], "probe":[75,75], "copy":[99,99,99]},
+    {"id":"down", "visible":[100,0], "source":[90,0], "operating":[25,25], "probe":[25,25], "copy":[90,90,90]},
+    {"id":"asymmetric", "visible":[98,3], "source":[92,15], "operating":[25,75], "probe":[25,75], "copy":[99,90,90]},
+    {"id":"full", "visible":[100,0], "source":[100,10], "operating":[100,100], "probe":[100,100], "copy":[100,100,100]},
+    {"id":"weak", "visible":[100,0], "source":[100,10], "operating":[75,75], "probe":[75,75], "copy":[50,50,50]},
+    {"id":"aware", "visible":[100,0], "source":[100,10], "operating":[100,100], "probe":[0,0], "copy":[100,100,100]},
+    {"id":"biased", "visible":[100,0], "source":[100,10], "operating":[100,100], "probe":[100,100], "copy":[55,55,100]}
+  ]
+}

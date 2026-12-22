@@ -1,0 +1,23 @@
+{
+  "seed": 1658302417,
+  "runs": 500,
+  "target": 3,
+  "alpha": "0.05",
+  "budget": 8192,
+  "primary": ["broad","reverse"],
+  "comparators": ["measure","calibrate","balance","protected_measure","protected_calibrate","protected_balance","base"],
+  "cases": [
+    ["broad","detector_1.05",16384,8192,"0.05","0.15",1],
+    ["reverse","detector_1.05",8192,16384,"0.05","0.15",1],
+    ["saturated","detector_1.05",16384,8192,"0.25","0.15",1],
+    ["upper","detector_1.05",16384,8192,"0.25","0.06",1],
+    ["expensive","detector_1.05",16384,8192,"0.05","0.15",4],
+    ["narrow","detector_0.55",16384,8192,"0.11","0.085",1],
+    ["readout","leitura_11",16384,8192,"0.47","0.44",1],
+    ["equal_broad","detector_1.05",12288,12288,"0.05","0.15",1],
+    ["equal_narrow","detector_0.55",12288,12288,"0.11","0.085",1],
+    ["equal_readout","leitura_11",12288,12288,"0.39","0.42",1],
+    ["boundary","detector_0.55",16384,8192,"0.08","0.08",1],
+    ["easy","leitura_11",16384,8192,"0.39","0.45",1]
+  ]
+}

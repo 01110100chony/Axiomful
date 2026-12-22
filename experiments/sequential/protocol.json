@@ -1,0 +1,22 @@
+{
+  "version":"0.25",
+  "seed":2551628879,
+  "replicates":32768,
+  "batch":1024,
+  "cycles":512,
+  "slots":10,
+  "population_percent":[45,48,49,50,51,52,55],
+  "alpha":"1/20",
+  "mc_family_alpha":"1/100",
+  "threshold":"1/2",
+  "factor_denominator":16,
+  "cut":20,
+  "profiles":[
+    {"id":"stable","baseline":[100,0],"epoch_percent":[0,0,0,0]},
+    {"id":"ramp","baseline":[100,0],"epoch_percent":[0,3,6,9]},
+    {"id":"alternating","baseline":[100,0],"epoch_percent":[10,-10,10,-10]},
+    {"id":"noisy_phase","baseline":[98,3],"slot_percent":[0,10,10,10,10,10,10,10,10,0]},
+    {"id":"feedback","baseline":[100,0],"epoch_percent":[-10,10]},
+    {"id":"anticipating","baseline":[100,0],"main_only_percent":10}
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "seed": 908317565,
+  "runs": 400,
+  "alpha": "0.05",
+  "target": 3,
+  "budget": 8192,
+  "primary": ["cost4","original","reverse"],
+  "cases": [
+    ["cost4","detector_1.05",16384,8192,"0.05","0.15",4,8192,"weighted"],
+    ["original","detector_1.05",16384,8192,"0.05","0.15",1,8192,"weighted"],
+    ["reverse","detector_1.05",8192,16384,"0.05","0.15",1,8192,"weighted"],
+    ["symmetric4","detector_1.05",16384,8192,"0.05","0.15",4,8192,"symmetric"],
+    ["limited","detector_1.05",16384,8192,"0.05","0.15",1,4096,"symmetric"],
+    ["limited_narrow","detector_0.55",16384,8192,"0.11","0.085",1,4096,"symmetric"],
+    ["limited_readout","leitura_11",12288,12288,"0.39","0.42",1,4096,"symmetric"],
+    ["upper","detector_1.05",16384,8192,"0.25","0.06",1,8192,"weighted"],
+    ["boundary","detector_0.55",16384,8192,"0.08","0.08",1,8192,"symmetric"],
+    ["easy","leitura_11",16384,8192,"0.39","0.45",1,8192,"symmetric"]
+  ]
+}

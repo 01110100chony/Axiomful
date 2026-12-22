@@ -1,0 +1,7 @@
+# Targeted replication on independent subjects
+
+This follow-up was designed after the first 13,500 cases. It does not change the original analysis or its 33 intervals. At N/K = 7/9 the original pooled upper gain endpoint was −0.00067754 percentage points, close to zero. At 7/13 and 2/3 the pooled signs remained unresolved.
+
+Freeze exactly three pooled comparisons before generating any additional cases. Use 1,800 new subjects per ratio in six shards of 300. Spawn PCG64 streams sequentially by size index then shard, from the separate seed in confirmation.json. Run the original draw procedure, consuming and discarding its first size draw and substituting the specified size. Keep every other parameter, randomization, gate and scoring rule fixed. Include every trial. No optional extension, model selection, data pooling or replacement.
+
+Recompute measurement minus recalibration among pending cases at each of these three ratios. Use the same discordance factorization with 0.05/(4 × 3) per tail for the three fresh comparisons. This family has its own simultaneous 95% guarantee conditional on the earlier study. There is no joint 95% guarantee across both families. Call the 7/9 result independently supported only for a strictly negative upper bound with no failures. Report the two adjacent estimates whether conclusive or not. Verify the raw paths in isolated Python, replay random inputs and compare the intervals to beta quantiles. The sample size is fixed for this local replication, with no promise of detecting arbitrarily small effects.

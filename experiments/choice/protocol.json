@@ -1,0 +1,19 @@
+{
+  "seed": 395861027,
+  "suites": ["reference", "transfer"],
+  "shards_per_suite": 12, "per_shard": 300,
+  "arms": ["triage", "adjusted", "measure", "calibrate"],
+  "family": 10, "family_error": "0.05",
+  "minimum_gain": "0.01",
+  "coefficients": [20,40,-2,0],
+  "selection_sha256": "d66f2e23255e95f2a3520cabb46d7597bdd9a079a830828b1a508dbea241b0cd",
+  "reference": "../frequencies/protocol.json",
+  "transfer": [
+    ["weak", "0.133", [25,50]],
+    ["moderate", "0.088", [13,45]],
+    ["depleted", "0.096", [34,3]],
+    ["split", "0.095", [[60,5,40,10],[5,60,40,10],[30,30,5,40],[5,5,15,40]]],
+    ["spread", "0.093", [[60,20,25,5],[20,60,25,5],[15,5,40,45],[5,15,10,45]]],
+    ["tied", "0.155", [[55,10,25,10],[10,55,25,10],[23,7,30,40],[12,28,20,40]]]
+  ]
+}

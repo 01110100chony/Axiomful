@@ -1,0 +1,32 @@
+# Do frequencies improve the decision to measure or recalibrate?
+
+Freeze this file and the adjacent JSON before drawing outcomes. AXIOM 0.3 did not distinguish recognizing an unknown instrument from exploiting fluctuations within a known population. Here all visible design information (including threshold, sample sizes, labels, prices, protection and menu) is constant. The only extra inputs are baseline counts. No fitted parameters. No selection of populations, error splits, thresholds or rules after the run.
+
+## Population and sampling
+
+4,800 independent evaluation units. Spawn one PCG64 child of the JSON SeedSequence per ordered shard. For every unit draw a uniform integer in [0,10). The quotient by two selects a response and the remainder selects below (0) or above (1) the threshold by the listed distance. Draw two independent baseline tables A and D under that same population, main before uniform calibration in column order. Freeze both sets of requests, then draw both independent potential extensions of A in main then calibration order, even on a stop. Only A supplies scientific outcomes. D is an independent negative control. Keep it out of all inference on A. No selector receives the population index, response law, sign, truth, stream seed, sibling, future draws or outcomes. Recompute both choices during the audit.
+
+For the first three responses the last outcome has probability u in each non-target column and v in the target column (second and third entries). Distribute remaining mass over the first three outcomes with probabilities 0.90 on the matching index and 0.05 on each other index, or uniformly for the target. Distribute the true non-target mass in proportions 1/2, 1/3, 1/6. These stress tests vary relative calibration and measurement uncertainty. The other two use the existing narrow Gaussian and two-bit readout populations, including their usual middle components. The margins are design choices near the expected uncertainty scales. Uniform mixing is artificial. No inference to other population weights.
+
+## Policies and estimands
+
+Use the shared two-prefix proof at alpha/2, common decisive baseline stop and equal spend on continuations. The two candidates are unchanged resolution and a calibration-only action score called contrast. At threshold t put nominal mass t on the target and (1−t)/(n−1) on every other state. For each row use p_ij=(2k_ij+1)/(2s_j+2) for column total s_j. Pick the largest absolute target minus mean non-target probability, ties by smaller row. Set q to the nominal mixture of these row probabilities. Compare the following predicted contractions of a single confidence constraint, with rho as in sensitivity and square roots floored to 10^-12 before summation.
+
+```text
+M = rho(N,B) sqrt(q(1−q)/N)
+C = sum_j w_j rho(s_j,h) sqrt(p_ij(1−p_ij)/s_j)
+```
+
+Here h=floor(B/(nc)), c=1. Compare the rational sums, break ties by lower existing investment and measure at equality. This approximation deliberately ignores the main frequencies for the action. Every protected policy uses both streams to test for an initial stop. Include v0.2 sensitivity as a descriptive comparator.
+
+The two constant protected continuation actions share the stop. Cost balance chooses protected measurement at equality and is the designated prior control. Also compare against both precommitted fixed arms using full alpha and the full budget without an initial look. Beating both constants on a common design implies beating any random mix independent of the counts on that same design. Fixed arms answer the operational question including the cost of protection. Record correct decision rate, inconclusives, wrong decisions, coverage, failures, actions, mean width and spend, potential resolutions missed and computational cost. Use both potential outcomes from the same unit. Do not use an oracle to plan.
+
+To isolate information within a population, condition on A and D both pending. Apply D's action to A's potential outcomes at the same protected rate. Compare A's native choice to this matched independent choice. This retains the conditional action distribution given population and pending status. It breaks the relation to the particular fluctuations of A. The conditional mixture reweights populations by squared pending probability. Report its sample size, disagreements and native wins/losses. Count each A once. Never treat the donor as a second trial.
+
+## Inference and gates
+
+Primary endpoint is the paired difference in correct-decision probability, candidate minus comparator. Include initial decisions in all contrasts except the matched comparison. Family F=11 consists of both candidates against each of the four controls, both against their own independent matched actions, and resolution against contrast. Use simultaneous at least 95% paired discordance intervals as in v0.3, with 0.05/(4F) per tail and unrounded rational comparisons. Random independent populations per trial make the pooled indicator pairs identically distributed. Conditional on the number of eligible matched pairs the same reasoning applies there. Include paired Monte Carlo standard errors.
+
+Require lower bounds above zero against both protected constants for evidence of useful frequencies under the mixture, above +2 percentage points against both for a practically important gain. Apply the same criteria separately against both fixed arms to assess deployment. For each matched comparison require lower bound above zero for within-population benefit, upper below zero for harm. Only an interval strictly inside [−2,+2] points supports practical equivalence. Require resolution to exceed contrast by a lower bound above +2 points to justify its extra computation on performance grounds. Suppress qualification on missing proofs, wrong decisions or failed fits. No pooling of independent repeats as new evidence. All remaining contrasts, strata and timings are descriptive. Retain negative results. No change to defaults based solely on this experiment.
+
+Report separate exact pointwise comparisons against both protected actions by response, and give both signs separately. Audit using Python without numerical packages and repeat the scientific streams byte for byte. Benchmark complete public plan generation on the first 12 A tables per shard under each policy on one process, warm up first and rotate order. Timing is machine-specific and excluded from scientific digests.

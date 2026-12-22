@@ -1,0 +1,12 @@
+{
+  "seed": 918372541,
+  "shards": 12,
+  "per_shard": 400,
+  "reference": "../frequencies/protocol.json",
+  "fractional_bits_stress": 8,
+  "family_error": "0.05",
+  "family": 6,
+  "minimum_saving": "0.01",
+  "maximum_loss": "0.01",
+  "conditions": ["native", "stress"]
+}

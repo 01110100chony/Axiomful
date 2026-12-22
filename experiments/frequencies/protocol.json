@@ -1,0 +1,24 @@
+{
+  "seed": 712946103,
+  "shards": 12,
+  "per_shard": 400,
+  "main": 12288,
+  "calibration": 12288,
+  "budget": 12288,
+  "cost": 1,
+  "alpha": "0.05",
+  "threshold": "0.25",
+  "target": 3,
+  "protection": "symmetric",
+  "family_error": "0.05",
+  "benefit": "0.02",
+  "responses": [
+    ["clean", "0.002", "0.995", "0.016"],
+    ["middle", "0.045", "0.93", "0.030"],
+    ["leaky", "0.20", "0.70", "0.073"],
+    ["detector_0.55", null, null, "0.030"],
+    ["leitura_11", null, null, "0.031"]
+  ],
+  "candidates": ["resolution", "contrast"],
+  "controls": ["protected_measure", "protected_calibrate", "fixed_measure", "fixed_calibrate"]
+}

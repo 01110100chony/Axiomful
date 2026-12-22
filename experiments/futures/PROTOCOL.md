@@ -1,0 +1,19 @@
+# AXIOM 0.17 · Simulating competing futures
+
+Local prospective specification. No fitting. Historical 0.16 part 00 is for parity and timing only. No fresh subjects used to choose cutoffs, compute budget or directions.
+
+## Sampling
+
+16 streams of 300 independent subjects. Use protocol.json and PCG64 with spawned outer streams. Draw independent uniform indices into the main sizes, budgets, prices, non-target shares 0 through 900, matrix families, sides and integer margins in that order. Permute measured rows uniformly. The target fraction is 0.25 plus the signed margin in thousandths. Allocate the remainder in proportions (900−h,h,100)/1000. Draw main counts and balanced calibration. Symmetric cross triage with frozen priority rows, alpha 0.05 and one additional block for pending cases. A subject stops if the baseline resolves. For every subject, after locking decisions generate two independent external pairs conditional on the same true population, main first then balanced calibration, even at stops. Only solve pending endpoints. First pair primary. Second pair descriptive. No exclusions or retries.
+
+## Predictive computation
+
+Use the selected and rejected resolution scores a and b. Round (1−a)b to the nearest 1e−12, ties to even. Simulate only pending cases with this proxy at least 0.08. Keep triage otherwise. No access to outer truth or increments. Independent internal root, key (stream index, subject index, batch index). Propose q and four columns from independent Dirichlet distributions with baseline counts plus 1/2. Keep physical solutions of Rx=q with nonnegative x, normalization and residual errors at most 1e−10. Use the first 256 accepted worlds from at most 16 chunks of 256 proposals per batch. Fall back to triage on insufficient proposals. For each world use fresh conditionally independent multinomial increments at full spend. Keep all baseline data fixed. Classify with outward rounded beta quantiles and the four-state cut algorithm. A correct decisive outcome earns one. Other outcomes including empty hypothetical regions earn zero.
+
+Use batch zero only. Compare the prefix of 32 and all 256 worlds by empirical reward with ties reverting to triage. Primary guarded rule requires more alternative-only wins than triage-only wins and an exact one-sided binomial upper tail at 1/2 at most 1/40 on discordant worlds in the full batch. Otherwise abstain from overriding. Batch one independently repeats the computation solely to assess stability. Compare to triage and both fixed actions on all pending cases. No adaptive extension.
+
+## Inference
+
+Twelve simultaneous quantities at family error 0.05. Five paired gains of guarded over the other rules on all pending subjects, two gains of short and long over triage on all pending subjects, three gains of short, long and guarded over triage inside the gate, and two disagreement rates between internal batches for short and long inside the gate (including fallback). Use outward Clopper–Pearson intervals with tail 0.05/(4×12), projecting the rectangle for discordance and conditional win onto paired gain. Zero discordances retain unknown conditional direction. For adoption require lower gain strictly over 0.01 versus triage and positive versus every other comparator on all pending subjects, no proof failures, full replay and parity checks. Failures earn zero and block adoption.
+
+Descriptive only. Report exclusive wins and ties, repeat pairs, Brier error for predicting triage losses versus the raw proxy within the gate on complete first banks, switch stability, false answers, coverage, computational cost, proposal exhaustion and stratification. Check both actions of the first two worlds from the first complete primary bank per stream using the standard certified pipeline. Check every external proof with the isolated verifier. Regenerate every record under a different worker count. No generalization claim for real hardware, other priors or other budgets.

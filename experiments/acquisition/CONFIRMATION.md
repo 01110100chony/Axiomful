@@ -1,0 +1,9 @@
+# Targeted confirmation of the allocation reversal
+
+This new plan follows inspection of the initial acquisition study. Its reversed allocation analysis was exploratory. Freeze this separate confirmation before generating any outcomes on seed 852706139. Do not combine the two studies. Only the broad response with truth .05 and threshold .15 is in scope. This selection limits generalization.
+
+Hypothesis: starting with 16,384 main and 8,192 calibration draws, spending 8,192 units on calibration is better than spending them on main draws. Starting with the totals swapped, measuring is better than calibrating. The first option in each recommendation reaches the identical balanced final design. Hold the cost of one calibration equal to one observation. Keep every rule fixed and use the same stationary synthetic model, target, interval, gap and endpoint checks as the initial study.
+
+Generate 1600 fresh independent paired replicates. Start PCG64 directly from the new seed. Use shared nested multinomial increments at the three sizes 8192, 16384, 24576 in both streams, increasing size then column, main first. The balanced design is a single common outcome for both paths. No double counting. No interim testing. Neither the simulation truth nor observed data select an arm.
+
+Use four paired comparisons in one new simultaneous family, each comparator in confirmation.json versus the balanced design. Use the initial study definition and outward binomial bounds at tail 0.05/16 per discordance rate. Confirmation requires all four lower endpoints to exceed five percentage points, no solver failures and no false decisions. Report each comparison even on failure. A single-arm proportion has worst-case Monte Carlo SE 1.25 points and a paired difference at most about 2.51 points. The study confirms or challenges this specific reversal only. It cannot establish an optimum at equal allocation or a rule for other devices, margins or costs.

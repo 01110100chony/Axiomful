@@ -1,0 +1,24 @@
+{
+  "version": "0.23",
+  "total": 5120,
+  "designs": [
+    {"name":"main_heavy", "n":4608, "h":256},
+    {"name":"balanced", "n":4096, "h":512},
+    {"name":"control_heavy", "n":3072, "h":1024}
+  ],
+  "primary": "balanced",
+  "threshold": "0.50",
+  "target": 0,
+  "alpha": "0.05",
+  "main_tail": "0.015",
+  "control_tail": "0.005",
+  "guard": "0.05",
+  "minimum_gain": "0.05",
+  "arms": ["ordinary", "fixed", "shared", "bypass"],
+  "populations_percent": [45,48,50,52,55],
+  "replacement_percent": [0,1,2,3,4,5,8,10],
+  "destinations": [0,1],
+  "identity_percent": [100,0],
+  "stress": {"response_percent":[98,3], "design":"balanced", "populations_percent":[50,52], "replacement_percent":[0,4]},
+  "crosscheck_absolute": "0.00000000003"
+}
