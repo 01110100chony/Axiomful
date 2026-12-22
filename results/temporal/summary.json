@@ -1,0 +1,48 @@
+{
+  "protocol": "c90f167799a7168995710af39229976661cfb67ebe40082826908c41264704fd",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "replicates": 65536,
+  "rows": 175,
+  "mc_rate": "1/140000",
+  "grid": 10000000000,
+  "phase_pass": true,
+  "ramp_pass": true,
+  "success": true,
+  "phase": {
+    "random_product": 415,
+    "random_pool": 27,
+    "random_epochs": 4,
+    "locked_product": 65529,
+    "locked_pool": 65521
+  },
+  "ramp": {
+    "net": 51474,
+    "low": 7772666103,
+    "high": 7932843134,
+    "profile": "ramp",
+    "x": 55,
+    "other": "random_epochs",
+    "wins": 51477,
+    "losses": 3,
+    "ties": 14056
+  },
+  "worst_random": {
+    "profile": "ramp",
+    "x": 50,
+    "arm": "random_product",
+    "correct": 454,
+    "wrong": 514,
+    "inconclusive": 64568,
+    "conflict": 0,
+    "correct_low": 56099313,
+    "correct_high": 84403885,
+    "wrong_low": 64360224,
+    "wrong_high": 94449092,
+    "inconclusive_low": 9830801090,
+    "inconclusive_high": 9871870643,
+    "conflict_low": 0,
+    "conflict_high": 1807912
+  },
+  "largest_random_upper": 94449092
+}

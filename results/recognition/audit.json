@@ -1,0 +1,9 @@
+{
+  "protocol": "9387473783d60aa087ffe3b05caac9a19bddeaeac5cc52d54f13dceebd71225d",
+  "laws": 48,
+  "probes": 96,
+  "projections": 576,
+  "count_intervals": 4099,
+  "mc_intervals": 2496,
+  "baseline_fallbacks": 10575
+}

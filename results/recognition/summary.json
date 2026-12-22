@@ -1,0 +1,25 @@
+{
+  "protocol": "9387473783d60aa087ffe3b05caac9a19bddeaeac5cc52d54f13dceebd71225d",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "pairs": 393216,
+  "replicates": 8192,
+  "rows": 384,
+  "valid_cells": 180,
+  "grid": 10000000000,
+  "mc_tail": "1/499200",
+  "passed": {
+    "recovery": true,
+    "coverage": true,
+    "underestimated": true
+  },
+  "success": true,
+  "recovery": [
+    9685914536,
+    9851278196
+  ],
+  "worst_miss_upper": 105855646,
+  "worst_wrong_upper": 72414871,
+  "false_cap_wrong": 8159,
+  "valid_cap_wrong": 0
+}

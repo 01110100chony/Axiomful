@@ -1,0 +1,22 @@
+{
+  "protocol": "09d3ad8268a006e5ccdbdd3c455ab5c985dee23900871a202a6152c70b813989",
+  "scenarios": 279,
+  "absolute_tolerance": 3e-11,
+  "replay": {
+    "small": {
+      "plans": 14,
+      "measurement_replays": 18,
+      "calibration_replays": 4
+    },
+    "large": {
+      "plans": 14,
+      "measurement_replays": 18,
+      "calibration_replays": 4
+    },
+    "scarce": {
+      "plans": 18,
+      "measurement_replays": 0,
+      "calibration_replays": 10
+    }
+  }
+}

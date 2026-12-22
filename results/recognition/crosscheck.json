@@ -1,0 +1,7 @@
+{
+  "streams": 48,
+  "pairs": 393216,
+  "intervals": 2359296,
+  "nested_pairs": 1966080,
+  "baseline_guard_replays": 0
+}

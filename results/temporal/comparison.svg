@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="585" viewBox="0 0 1120 585" role="img" aria-labelledby="title desc">
+<title id="title">Randomizing control positions under changing response</title>
+<desc id="desc">With an aligned oscillation, product errors drop from 99.989% to 0.633%. With a four-step drift, product decisions are correct in 99.591% of runs.</desc>
+<rect width="1120" height="585" fill="white"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="34" y="44" font-size="28" fill="#152d43" font-weight="700" text-anchor="start">When the detector changes during acquisition</text>
+<text x="34" y="77" font-size="17" fill="#456077" font-weight="400" text-anchor="start">5,120 observations per run    /    512 cycles of ten slots    /    65,536 simulated runs per condition</text>
+<path d="M34 100 L1085 100" stroke="#d0dbe4" stroke-dasharray="none" fill="none"/>
+<path d="M560 118 L560 505" stroke="#d0dbe4" stroke-dasharray="none" fill="none"/>
+<text x="36" y="142" font-size="21" fill="#152d43" font-weight="700" text-anchor="start">Wrong decisions at the threshold</text>
+<text x="36" y="172" font-size="16" fill="#456077" font-weight="400" text-anchor="start">Repeated ten-slot disturbance, 50% at source</text>
+<text x="36" y="216" font-size="16" fill="#152d43" font-weight="700" text-anchor="start">Fixed positions, pooled</text>
+<text x="519" y="216" font-size="18" fill="#aa3919" font-weight="700" text-anchor="end">99.977%</text>
+<rect x="36" y="228" width="483" height="14" rx="2" fill="#e9eff3"/>
+<rect x="36" y="228" width="482.889" height="14" fill="#aa3919"/>
+<text x="519" y="264" font-size="14" fill="#456077" font-weight="400" text-anchor="end">99% interval   99.940% to 99.994%</text>
+<path d="M60.15 223 L60.15 248" stroke="#152d43" stroke-dasharray="3 2" fill="none"/>
+<text x="36" y="303" font-size="16" fill="#152d43" font-weight="700" text-anchor="start">Fixed positions, product</text>
+<text x="519" y="303" font-size="18" fill="#aa3919" font-weight="700" text-anchor="end">99.989%</text>
+<rect x="36" y="315" width="483" height="14" rx="2" fill="#e9eff3"/>
+<rect x="36" y="315" width="482.948" height="14" fill="#aa3919"/>
+<text x="519" y="351" font-size="14" fill="#456077" font-weight="400" text-anchor="end">99% interval   99.959% to 99.999%</text>
+<path d="M60.15 310 L60.15 335" stroke="#152d43" stroke-dasharray="3 2" fill="none"/>
+<text x="36" y="390" font-size="16" fill="#152d43" font-weight="700" text-anchor="start">Random positions, product</text>
+<text x="519" y="390" font-size="18" fill="#006f68" font-weight="700" text-anchor="end">0.633%</text>
+<rect x="36" y="402" width="483" height="14" rx="2" fill="#e9eff3"/>
+<rect x="36" y="402" width="3.059" height="14" fill="#006f68"/>
+<text x="519" y="438" font-size="14" fill="#456077" font-weight="400" text-anchor="end">99% interval   0.508% to 0.778%</text>
+<path d="M60.15 397 L60.15 422" stroke="#152d43" stroke-dasharray="3 2" fill="none"/>
+<text x="36.0" y="484" font-size="14" fill="#456077" font-weight="400" text-anchor="middle">0%</text>
+<text x="156.75" y="484" font-size="14" fill="#456077" font-weight="400" text-anchor="middle">25%</text>
+<text x="277.5" y="484" font-size="14" fill="#456077" font-weight="400" text-anchor="middle">50%</text>
+<text x="398.25" y="484" font-size="14" fill="#456077" font-weight="400" text-anchor="middle">75%</text>
+<text x="519.0" y="484" font-size="14" fill="#456077" font-weight="400" text-anchor="middle">100%</text>
+<text x="596" y="142" font-size="21" fill="#152d43" font-weight="700" text-anchor="start">Correct decisions above the threshold</text>
+<text x="596" y="172" font-size="16" fill="#456077" font-weight="400" text-anchor="start">Four-step upward drift, 55% at source</text>
+<text x="596" y="216" font-size="16" fill="#152d43" font-weight="700" text-anchor="start">Four separate periods</text>
+<text x="1079" y="216" font-size="18" fill="#486884" font-weight="700" text-anchor="end">21.048%</text>
+<rect x="596" y="228" width="483" height="14" rx="2" fill="#e9eff3"/>
+<rect x="596" y="228" width="101.662" height="14" fill="#486884"/>
+<text x="1079" y="264" font-size="14" fill="#456077" font-weight="400" text-anchor="end">99% interval   20.362% to 21.745%</text>
+<text x="596" y="303" font-size="16" fill="#152d43" font-weight="700" text-anchor="start">Pooled counts</text>
+<text x="1079" y="303" font-size="18" fill="#486884" font-weight="700" text-anchor="end">95.581%</text>
+<rect x="596" y="315" width="483" height="14" rx="2" fill="#e9eff3"/>
+<rect x="596" y="315" width="461.656" height="14" fill="#486884"/>
+<text x="1079" y="351" font-size="14" fill="#456077" font-weight="400" text-anchor="end">99% interval   95.223% to 95.921%</text>
+<text x="596" y="390" font-size="16" fill="#152d43" font-weight="700" text-anchor="start">Product across cycles</text>
+<text x="1079" y="390" font-size="18" fill="#006f68" font-weight="700" text-anchor="end">99.591%</text>
+<rect x="596" y="402" width="483" height="14" rx="2" fill="#e9eff3"/>
+<rect x="596" y="402" width="481.025" height="14" fill="#006f68"/>
+<text x="1079" y="438" font-size="14" fill="#456077" font-weight="400" text-anchor="end">99% interval   99.472% to 99.690%</text>
+<text x="596.0" y="484" font-size="14" fill="#456077" font-weight="400" text-anchor="middle">0%</text>
+<text x="716.75" y="484" font-size="14" fill="#456077" font-weight="400" text-anchor="middle">25%</text>
+<text x="837.5" y="484" font-size="14" fill="#456077" font-weight="400" text-anchor="middle">50%</text>
+<text x="958.25" y="484" font-size="14" fill="#456077" font-weight="400" text-anchor="middle">75%</text>
+<text x="1079.0" y="484" font-size="14" fill="#456077" font-weight="400" text-anchor="middle">100%</text>
+<path d="M34 509 L1085 509" stroke="#d0dbe4" stroke-dasharray="none" fill="none"/>
+<text x="34" y="538" font-size="15" fill="#456077" font-weight="400" text-anchor="start">The dashed marks indicate the 5% error budget. Each panel uses all runs, including inconclusive ones.</text>
+<text x="34" y="563" font-size="14" fill="#456077" font-weight="400" text-anchor="start">Intervals account for Monte Carlo uncertainty across all 700 reported outcome proportions. Both panels use synthetic data.</text>
+</g>
+</svg>

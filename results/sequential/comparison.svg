@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+<title id="title">Stopping at the first crossing</title>
+<desc id="desc">Savings increase with distance from the threshold. At the threshold, the sequential rule makes more wrong decisions than a single fixed look in all five valid profiles.</desc>
+<rect width="1200" height="650" fill="#ffffff"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<text x="38" y="39" font-size="14" fill="#007369" font-weight="700" text-anchor="start">AXIOM  0.25   /   SEQUENTIAL DECISIONS</text>
+<text x="38" y="82" font-size="30" fill="#122c3f" font-weight="700" text-anchor="start">Early stopping saves the most observations away from 50%</text>
+<text x="38" y="113" font-size="17" fill="#485f71" font-weight="400" text-anchor="start">Paired synthetic runs    /    32,768 paths per condition    /    512 cycles of ten observations    /    One fixed source per run</text>
+<path d="M38 135 L1162 135" stroke="#d8e2e7" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<path d="M594 154 L594 501" stroke="#d8e2e7" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="38" y="175" font-size="22" fill="#122c3f" font-weight="700" text-anchor="start">Mean observations saved</text>
+<text x="38" y="202" font-size="16" fill="#485f71" font-weight="400" text-anchor="start">Relative to collecting all 5,120 observations</text>
+<circle cx="49" cy="232" r="5" fill="#007369"/>
+<text x="63" y="237" font-size="15" fill="#007369" font-weight="700" text-anchor="start">Gradual drift</text>
+<circle cx="231" cy="232" r="5" fill="#5c51a0"/>
+<text x="245" y="237" font-size="15" fill="#5c51a0" font-weight="700" text-anchor="start">Feedback from previous score</text>
+<path d="M93 462.0 L548 462.0" stroke="#d8e2e7" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="78" y="467.0" font-size="14" fill="#485f71" font-weight="400" text-anchor="end">0%</text>
+<path d="M93 412.0 L548 412.0" stroke="#d8e2e7" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="78" y="417.0" font-size="14" fill="#485f71" font-weight="400" text-anchor="end">20%</text>
+<path d="M93 362.0 L548 362.0" stroke="#d8e2e7" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="78" y="367.0" font-size="14" fill="#485f71" font-weight="400" text-anchor="end">40%</text>
+<path d="M93 312.0 L548 312.0" stroke="#d8e2e7" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="78" y="317.0" font-size="14" fill="#485f71" font-weight="400" text-anchor="end">60%</text>
+<path d="M93 262.0 L548 262.0" stroke="#d8e2e7" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="78" y="267.0" font-size="14" fill="#485f71" font-weight="400" text-anchor="end">80%</text>
+<path d="M323 262.0 L323 462.0" stroke="#9babba" stroke-width="1" stroke-dasharray="4 4" fill="none"/>
+<text x="123" y="485" font-size="14" fill="#122c3f" font-weight="400" text-anchor="middle">45%</text>
+<text x="243" y="485" font-size="14" fill="#122c3f" font-weight="400" text-anchor="middle">48%</text>
+<text x="283" y="485" font-size="14" fill="#122c3f" font-weight="400" text-anchor="middle">49%</text>
+<text x="323" y="485" font-size="14" fill="#122c3f" font-weight="700" text-anchor="middle">50%</text>
+<text x="363" y="485" font-size="14" fill="#122c3f" font-weight="400" text-anchor="middle">51%</text>
+<text x="403" y="485" font-size="14" fill="#122c3f" font-weight="400" text-anchor="middle">52%</text>
+<text x="523" y="485" font-size="14" fill="#122c3f" font-weight="400" text-anchor="middle">55%</text>
+<path d="M118 287.731874125 L118 280.7318736" stroke="#007369" stroke-width="1.8" stroke-dasharray="none" fill="none"/>
+<path d="M114 287.731874125 L122 287.731874125" stroke="#007369" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<path d="M114 280.7318736 L122 280.7318736" stroke="#007369" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<circle cx="118" cy="284.23187386989594" r="3" fill="#007369"/>
+<text x="118" y="271.23187386989594" font-size="14" fill="#007369" font-weight="700" text-anchor="middle">71.11%</text>
+<path d="M238 409.0678872 L238 402.067886675" stroke="#007369" stroke-width="1.8" stroke-dasharray="none" fill="none"/>
+<path d="M234 409.0678872 L242 409.0678872" stroke="#007369" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<path d="M234 402.067886675 L242 402.067886675" stroke="#007369" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<circle cx="238" cy="405.5678869485855" r="3" fill="#007369"/>
+<path d="M278 449.27439405 L278 442.274393525" stroke="#007369" stroke-width="1.8" stroke-dasharray="none" fill="none"/>
+<path d="M274 449.27439405 L282 449.27439405" stroke="#007369" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<path d="M274 442.274393525 L282 442.274393525" stroke="#007369" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<circle cx="278" cy="445.7743937969208" r="3" fill="#007369"/>
+<path d="M318 460.734906925 L318 453.7349064" stroke="#007369" stroke-width="1.8" stroke-dasharray="none" fill="none"/>
+<path d="M314 460.734906925 L322 460.734906925" stroke="#007369" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<path d="M314 453.7349064 L322 453.7349064" stroke="#007369" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<circle cx="318" cy="457.2349066734314" r="3" fill="#007369"/>
+<path d="M358 448.6216636 L358 441.621663075" stroke="#007369" stroke-width="1.8" stroke-dasharray="none" fill="none"/>
+<path d="M354 448.6216636 L362 448.6216636" stroke="#007369" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<path d="M354 441.621663075 L362 441.621663075" stroke="#007369" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<circle cx="358" cy="445.1216633319855" r="3" fill="#007369"/>
+<path d="M398 408.9626254 L398 401.962624875" stroke="#007369" stroke-width="1.8" stroke-dasharray="none" fill="none"/>
+<path d="M394 408.9626254 L402 408.9626254" stroke="#007369" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<path d="M394 401.962624875 L402 401.962624875" stroke="#007369" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<circle cx="398" cy="405.46262514591217" r="3" fill="#007369"/>
+<path d="M518 288.231003425 L518 281.2310029" stroke="#007369" stroke-width="1.8" stroke-dasharray="none" fill="none"/>
+<path d="M514 288.231003425 L522 288.231003425" stroke="#007369" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<path d="M514 281.2310029 L522 281.2310029" stroke="#007369" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<circle cx="518" cy="284.73100316524506" r="3" fill="#007369"/>
+<text x="518" y="271.73100316524506" font-size="14" fill="#007369" font-weight="700" text-anchor="middle">70.91%</text>
+<path d="M128 310.644480725 L128 303.6444802" stroke="#5c51a0" stroke-width="1.8" stroke-dasharray="none" fill="none"/>
+<path d="M124 310.644480725 L132 310.644480725" stroke="#5c51a0" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<path d="M124 303.6444802 L132 303.6444802" stroke="#5c51a0" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<circle cx="128" cy="307.14448046684265" r="3" fill="#5c51a0"/>
+<text x="128" y="331.14448046684265" font-size="14" fill="#5c51a0" font-weight="700" text-anchor="middle">61.94%</text>
+<path d="M248 423.582959325 L248 416.58295880000003" stroke="#5c51a0" stroke-width="1.8" stroke-dasharray="none" fill="none"/>
+<path d="M244 423.582959325 L252 423.582959325" stroke="#5c51a0" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<path d="M244 416.58295880000003 L252 416.58295880000003" stroke="#5c51a0" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<circle cx="248" cy="420.0829590559006" r="3" fill="#5c51a0"/>
+<path d="M288 449.8227419 L288 442.822741375" stroke="#5c51a0" stroke-width="1.8" stroke-dasharray="none" fill="none"/>
+<path d="M284 449.8227419 L292 449.8227419" stroke="#5c51a0" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<path d="M284 442.822741375 L292 442.822741375" stroke="#5c51a0" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<circle cx="288" cy="446.3227416276932" r="3" fill="#5c51a0"/>
+<path d="M328 457.900527275 L328 450.90052675" stroke="#5c51a0" stroke-width="1.8" stroke-dasharray="none" fill="none"/>
+<path d="M324 457.900527275 L332 457.900527275" stroke="#5c51a0" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<path d="M324 450.90052675 L332 450.90052675" stroke="#5c51a0" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<circle cx="328" cy="454.40052700042725" r="3" fill="#5c51a0"/>
+<path d="M368 449.9369444 L368 442.936943875" stroke="#5c51a0" stroke-width="1.8" stroke-dasharray="none" fill="none"/>
+<path d="M364 449.9369444 L372 449.9369444" stroke="#5c51a0" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<path d="M364 442.936943875 L372 442.936943875" stroke="#5c51a0" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<circle cx="368" cy="446.4369441270828" r="3" fill="#5c51a0"/>
+<path d="M408 423.536750825 L408 416.5367503" stroke="#5c51a0" stroke-width="1.8" stroke-dasharray="none" fill="none"/>
+<path d="M404 423.536750825 L412 423.536750825" stroke="#5c51a0" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<path d="M404 416.5367503 L412 416.5367503" stroke="#5c51a0" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<circle cx="408" cy="420.03675055503845" r="3" fill="#5c51a0"/>
+<path d="M528 309.308576725 L528 302.3085762" stroke="#5c51a0" stroke-width="1.8" stroke-dasharray="none" fill="none"/>
+<path d="M524 309.308576725 L532 309.308576725" stroke="#5c51a0" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<path d="M524 302.3085762 L532 302.3085762" stroke="#5c51a0" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<circle cx="528" cy="305.808576464653" r="3" fill="#5c51a0"/>
+<text x="528" y="329.808576464653" font-size="14" fill="#5c51a0" font-weight="700" text-anchor="middle">62.48%</text>
+<text x="316" y="515" font-size="15" fill="#485f71" font-weight="400" text-anchor="middle">True probability of state 0</text>
+<text x="624" y="175" font-size="22" fill="#122c3f" font-weight="700" text-anchor="start">Wrong decisions at the threshold</text>
+<text x="624" y="202" font-size="16" fill="#485f71" font-weight="400" text-anchor="start">Percentage of all runs with a true probability of 50%</text>
+<circle cx="630" cy="232" r="5" fill="#485f71"/>
+<text x="644" y="237" font-size="15" fill="#485f71" font-weight="700" text-anchor="start">Fixed horizon</text>
+<circle cx="810" cy="232" r="5" fill="#007369"/>
+<text x="824" y="237" font-size="15" fill="#007369" font-weight="700" text-anchor="start">First crossing</text>
+<text x="1150" y="237" font-size="14" fill="#a9391e" font-weight="700" text-anchor="end">5% limit</text>
+<path d="M764 260 L764 468" stroke="#d8e2e7" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="764" y="490" font-size="14" fill="#485f71" font-weight="400" text-anchor="middle">0%</text>
+<path d="M840 260 L840 468" stroke="#d8e2e7" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="840" y="490" font-size="14" fill="#485f71" font-weight="400" text-anchor="middle">1%</text>
+<path d="M916 260 L916 468" stroke="#d8e2e7" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="916" y="490" font-size="14" fill="#485f71" font-weight="400" text-anchor="middle">2%</text>
+<path d="M992 260 L992 468" stroke="#d8e2e7" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="992" y="490" font-size="14" fill="#485f71" font-weight="400" text-anchor="middle">3%</text>
+<path d="M1068 260 L1068 468" stroke="#d8e2e7" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="1068" y="490" font-size="14" fill="#485f71" font-weight="400" text-anchor="middle">4%</text>
+<path d="M1144 260 L1144 468" stroke="#a9391e" stroke-width="1" stroke-dasharray="5 4" fill="none"/>
+<text x="1144" y="490" font-size="14" fill="#a9391e" font-weight="700" text-anchor="middle">5%</text>
+<text x="624" y="281" font-size="15" fill="#122c3f" font-weight="400" text-anchor="start">Stable</text>
+<path d="M812.2421875 276 L916.1484375 276" stroke="#b0c3cb" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<path d="M799.41760132 276 L827.89941756 276" stroke="#485f71" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<path d="M799.41760132 272 L799.41760132 280" stroke="#485f71" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<path d="M827.89941756 272 L827.89941756 280" stroke="#485f71" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<circle cx="812.2421875" cy="276" r="5" fill="#485f71"/>
+<text x="834.89941756" y="269" font-size="13" fill="#485f71" font-weight="700" text-anchor="start">0.63%</text>
+<path d="M892.5370596 276 L942.50183232 276" stroke="#007369" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<path d="M892.5370596 272 L892.5370596 280" stroke="#007369" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<path d="M942.50183232 272 L942.50183232 280" stroke="#007369" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<circle cx="916.1484375" cy="276" r="5" fill="#007369"/>
+<text x="949.50183232" y="269" font-size="13" fill="#007369" font-weight="700" text-anchor="start">2.00%</text>
+<text x="624" y="325" font-size="15" fill="#122c3f" font-weight="400" text-anchor="start">Gradual drift</text>
+<path d="M821.51953125 320 L976.21923828125 320" stroke="#b0c3cb" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<path d="M807.40785372 320 L838.45452632 320" stroke="#485f71" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<path d="M807.40785372 316 L807.40785372 324" stroke="#485f71" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<path d="M838.45452632 316 L838.45452632 324" stroke="#485f71" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<circle cx="821.51953125" cy="320" r="5" fill="#485f71"/>
+<text x="845.45452632" y="313" font-size="13" fill="#485f71" font-weight="700" text-anchor="start">0.76%</text>
+<path d="M948.2082520399999 320 L1006.92460792 320" stroke="#007369" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<path d="M948.2082520399999 316 L948.2082520399999 324" stroke="#007369" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<path d="M1006.92460792 316 L1006.92460792 324" stroke="#007369" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<circle cx="976.21923828125" cy="320" r="5" fill="#007369"/>
+<text x="1013.92460792" y="313" font-size="13" fill="#007369" font-weight="700" text-anchor="start">2.79%</text>
+<text x="624" y="369" font-size="15" fill="#122c3f" font-weight="400" text-anchor="start">Feedback</text>
+<path d="M818.96826171875 364 L1005.44287109375 364" stroke="#b0c3cb" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<path d="M805.19930968 364 L835.56303944 364" stroke="#485f71" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<path d="M805.19930968 360 L805.19930968 368" stroke="#485f71" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<path d="M835.56303944 360 L835.56303944 368" stroke="#485f71" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<circle cx="818.96826171875" cy="364" r="5" fill="#485f71"/>
+<text x="842.56303944" y="357" font-size="13" fill="#485f71" font-weight="700" text-anchor="start">0.72%</text>
+<path d="M975.5360189200001 364 L1038.02130448 364" stroke="#007369" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<path d="M975.5360189200001 360 L975.5360189200001 368" stroke="#007369" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<path d="M1038.02130448 360 L1038.02130448 368" stroke="#007369" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<circle cx="1005.44287109375" cy="364" r="5" fill="#007369"/>
+<text x="1045.02130448" y="357" font-size="13" fill="#007369" font-weight="700" text-anchor="start">3.18%</text>
+<text x="624" y="413" font-size="15" fill="#122c3f" font-weight="400" text-anchor="start">Alternating</text>
+<path d="M821.75146484375 408 L1018.89501953125 408" stroke="#b0c3cb" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<path d="M807.6090166 408 L838.71700448 408" stroke="#485f71" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<path d="M807.6090166 404 L807.6090166 412" stroke="#485f71" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<path d="M838.71700448 404 L838.71700448 412" stroke="#485f71" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<circle cx="821.75146484375" cy="408" r="5" fill="#485f71"/>
+<text x="845.71700448" y="401" font-size="13" fill="#485f71" font-weight="700" text-anchor="start">0.76%</text>
+<path d="M988.1577151199999 408 L1052.29346304 408" stroke="#007369" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<path d="M988.1577151199999 404 L988.1577151199999 412" stroke="#007369" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<path d="M1052.29346304 404 L1052.29346304 412" stroke="#007369" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<circle cx="1018.89501953125" cy="408" r="5" fill="#007369"/>
+<text x="1059.29346304" y="401" font-size="13" fill="#007369" font-weight="700" text-anchor="start">3.35%</text>
+<text x="624" y="457" font-size="15" fill="#122c3f" font-weight="400" text-anchor="start">Noisy phase</text>
+<path d="M819.89599609375 452 L1036.05810546875 452" stroke="#b0c3cb" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<path d="M806.00149956 452 L836.61540232 452" stroke="#485f71" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<path d="M806.00149956 448 L806.00149956 456" stroke="#485f71" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<path d="M836.61540232 448 L836.61540232 456" stroke="#485f71" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<circle cx="819.89599609375" cy="452" r="5" fill="#485f71"/>
+<text x="843.61540232" y="445" font-size="13" fill="#485f71" font-weight="700" text-anchor="start">0.74%</text>
+<path d="M1004.29559008 452 L1070.46847848 452" stroke="#007369" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<path d="M1004.29559008 448 L1004.29559008 456" stroke="#007369" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<path d="M1070.46847848 448 L1070.46847848 456" stroke="#007369" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<circle cx="1036.05810546875" cy="452" r="5" fill="#007369"/>
+<text x="1077.46847848" y="445" font-size="13" fill="#007369" font-weight="700" text-anchor="start">3.58%</text>
+<rect x="38" y="540" width="1124" height="56" rx="5" fill="#fff2ed"/>
+<text x="56" y="574" font-size="17" fill="#a9391e" font-weight="700" text-anchor="start">Outside the model</text>
+<text x="245" y="574" font-size="17" fill="#122c3f" font-weight="400" text-anchor="start">When the detector altered only unknowns, the sequential error rate at 50% reached 99.997%.</text>
+<text x="38" y="626" font-size="15" fill="#485f71" font-weight="400" text-anchor="start">Whiskers show simultaneous 99% Monte Carlo bounds. Both rules count inconclusive runs in the denominator.</text>
+</g></svg>

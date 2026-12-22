@@ -1,0 +1,24 @@
+{
+  "protocol": "47eebd04e792ab76b97b328637b70741426d5e181aa55aa1c885939142009334",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "paths": 409600,
+  "comparisons": 400,
+  "family": 3900,
+  "tail": "1/780000",
+  "grid": 10000000000,
+  "calibrated_supported": 120,
+  "max_joint_upper": 68078754,
+  "max_under_upper": 20031127,
+  "gain": [
+    9361991878,
+    9606249651
+  ],
+  "aware_wrong": 7886,
+  "passed": {
+    "coverage": true,
+    "gain": true,
+    "stress": true
+  },
+  "success": true
+}

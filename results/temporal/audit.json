@@ -1,0 +1,10 @@
+{
+  "protocol": "c90f167799a7168995710af39229976661cfb67ebe40082826908c41264704fd",
+  "epoch_laws": 280,
+  "distinct_inputs": 90,
+  "direct_decisions": 540,
+  "mc_intervals": 700,
+  "inverse_moment": "264164575489609/268736000000000",
+  "locked_lower_floor_12": 996938180723,
+  "exact_fallbacks": 905
+}

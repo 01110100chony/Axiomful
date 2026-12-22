@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="540" viewBox="0 0 1060 540" role="img" aria-labelledby="title desc">
+<title id="title">False decisions under state replacement</title>
+<desc id="desc">In the large design the first observed risk above 5% occurs at 3% replacement for the original rule and 9% for the guard. The assumed replacement budget ends at 5%.</desc>
+<rect width="1060" height="540" fill="white"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<text x="38" y="44" font-size="28" fill="#142940" font-weight="700" text-anchor="start">When calibration and measurement disagree</text>
+<text x="38" y="76" font-size="17" fill="#465f74" font-weight="400" text-anchor="start">Large design   /   Target probability 50%   /   Replacement toward state 0   /   Strict threshold 50%</text>
+<path d="M38 99 L1022 99" stroke="#d3dfe7" stroke-width="1.4" stroke-dasharray="none" fill="none"/>
+<text x="38" y="135" font-size="19" fill="#142940" font-weight="700" text-anchor="start">Probability of a false decision</text>
+<text x="637" y="135" font-size="19" fill="#142940" font-weight="700" text-anchor="start">First tested points above 5%</text>
+<rect x="95" y="167" width="240" height="266" fill="#e2f3ef"/>
+<path d="M95 433.0 L575 433.0" stroke="#d3dfe7" stroke-width="1.4" stroke-dasharray="none" fill="none"/>
+<text x="81" y="438.0" font-size="15" fill="#465f74" font-weight="400" text-anchor="end">0%</text>
+<path d="M95 379.8 L575 379.8" stroke="#d3dfe7" stroke-width="1.4" stroke-dasharray="none" fill="none"/>
+<text x="81" y="384.8" font-size="15" fill="#465f74" font-weight="400" text-anchor="end">20%</text>
+<path d="M95 326.6 L575 326.6" stroke="#d3dfe7" stroke-width="1.4" stroke-dasharray="none" fill="none"/>
+<text x="81" y="331.6" font-size="15" fill="#465f74" font-weight="400" text-anchor="end">40%</text>
+<path d="M95 273.4 L575 273.4" stroke="#d3dfe7" stroke-width="1.4" stroke-dasharray="none" fill="none"/>
+<text x="81" y="278.4" font-size="15" fill="#465f74" font-weight="400" text-anchor="end">60%</text>
+<path d="M95 220.2 L575 220.2" stroke="#d3dfe7" stroke-width="1.4" stroke-dasharray="none" fill="none"/>
+<text x="81" y="225.2" font-size="15" fill="#465f74" font-weight="400" text-anchor="end">80%</text>
+<path d="M95 167.0 L575 167.0" stroke="#d3dfe7" stroke-width="1.4" stroke-dasharray="none" fill="none"/>
+<text x="81" y="172.0" font-size="15" fill="#465f74" font-weight="400" text-anchor="end">100%</text>
+<text x="95" y="458" font-size="15" fill="#465f74" font-weight="400" text-anchor="middle">0</text>
+<text x="143" y="458" font-size="15" fill="#465f74" font-weight="400" text-anchor="middle">1</text>
+<text x="191" y="458" font-size="15" fill="#465f74" font-weight="400" text-anchor="middle">2</text>
+<text x="239" y="458" font-size="15" fill="#465f74" font-weight="400" text-anchor="middle">3</text>
+<text x="287" y="458" font-size="15" fill="#465f74" font-weight="400" text-anchor="middle">4</text>
+<text x="335" y="458" font-size="15" fill="#465f74" font-weight="400" text-anchor="middle">5</text>
+<text x="383" y="458" font-size="15" fill="#465f74" font-weight="400" text-anchor="middle">6</text>
+<text x="431" y="458" font-size="15" fill="#465f74" font-weight="400" text-anchor="middle">7</text>
+<text x="479" y="458" font-size="15" fill="#465f74" font-weight="400" text-anchor="middle">8</text>
+<text x="527" y="458" font-size="15" fill="#465f74" font-weight="400" text-anchor="middle">9</text>
+<text x="575" y="458" font-size="15" fill="#465f74" font-weight="400" text-anchor="middle">10</text>
+<text x="335" y="486" font-size="16" fill="#142940" font-weight="400" text-anchor="middle">Replacement probability (%)</text>
+<path d="M95 419.7 L575 419.7" stroke="#142940" stroke-width="1.4" stroke-dasharray="5 4" fill="none"/>
+<text x="111" y="193" font-size="14" fill="#006b78" font-weight="700" text-anchor="start">Assumed range</text>
+<text x="111" y="214" font-size="14" fill="#006b78" font-weight="400" text-anchor="start">0 to 5% replacement</text>
+<polyline points="95,432.79 143,431.96 191,428.45 239,416.72 287,387.46 335,335.26 383,270.46 431,215.31 479,183.41 527,170.93 575,167.65" stroke="#b44321" fill="none" stroke-width="2"/>
+<circle cx="95" cy="432.79" r="5.5" fill="#b44321"/>
+<circle cx="143" cy="431.96" r="5.5" fill="#b44321"/>
+<circle cx="191" cy="428.45" r="5.5" fill="#b44321"/>
+<circle cx="239" cy="416.72" r="5.5" fill="#b44321"/>
+<circle cx="287" cy="387.46" r="5.5" fill="#b44321"/>
+<circle cx="335" cy="335.26" r="5.5" fill="#b44321"/>
+<circle cx="383" cy="270.46" r="5.5" fill="#b44321"/>
+<circle cx="431" cy="215.31" r="5.5" fill="#b44321"/>
+<circle cx="479" cy="183.41" r="5.5" fill="#b44321"/>
+<circle cx="527" cy="170.93" r="5.5" fill="#b44321"/>
+<circle cx="575" cy="167.65" r="5.5" fill="#b44321"/>
+<polyline points="95,433.00 143,433.00 191,433.00 239,433.00 287,432.98 335,432.90 383,432.55 431,431.22 479,427.21 527,417.32 575,397.46" stroke="#006b78" fill="none" stroke-width="2"/>
+<path d="M95 427.00 l6 6 -6 6 -6 -6 Z" fill="#006b78" stroke="white"/>
+<path d="M143 427.00 l6 6 -6 6 -6 -6 Z" fill="#006b78" stroke="white"/>
+<path d="M191 427.00 l6 6 -6 6 -6 -6 Z" fill="#006b78" stroke="white"/>
+<path d="M239 427.00 l6 6 -6 6 -6 -6 Z" fill="#006b78" stroke="white"/>
+<path d="M287 426.98 l6 6 -6 6 -6 -6 Z" fill="#006b78" stroke="white"/>
+<path d="M335 426.90 l6 6 -6 6 -6 -6 Z" fill="#006b78" stroke="white"/>
+<path d="M383 426.55 l6 6 -6 6 -6 -6 Z" fill="#006b78" stroke="white"/>
+<path d="M431 425.22 l6 6 -6 6 -6 -6 Z" fill="#006b78" stroke="white"/>
+<path d="M479 421.21 l6 6 -6 6 -6 -6 Z" fill="#006b78" stroke="white"/>
+<path d="M527 411.32 l6 6 -6 6 -6 -6 Z" fill="#006b78" stroke="white"/>
+<path d="M575 391.46 l6 6 -6 6 -6 -6 Z" fill="#006b78" stroke="white"/>
+<path d="M609 122 L609 490" stroke="#d3dfe7" stroke-width="1.4" stroke-dasharray="none" fill="none"/>
+<circle cx="645" cy="173.00" r="5.5" fill="#b44321"/>
+<text x="661" y="178" font-size="17" fill="#b44321" font-weight="700" text-anchor="start">Original decision</text>
+<path d="M645 315.00 l6 6 -6 6 -6 -6 Z" fill="#006b78" stroke="white"/>
+<text x="661" y="326" font-size="17" fill="#006b78" font-weight="700" text-anchor="start">Guard with a 5% budget</text>
+<text x="638" y="223" font-size="16" fill="#142940" font-weight="400" text-anchor="start">At 2%</text>
+<rect x="699" y="208" width="61.62" height="20" fill="#b44321" rx="2"/>
+<text x="771.6235322204" y="223" font-size="16" fill="#b44321" font-weight="700" text-anchor="start">1.71%</text>
+<text x="638" y="269" font-size="16" fill="#142940" font-weight="400" text-anchor="start">At 3%</text>
+<rect x="699" y="254" width="220.28" height="20" fill="#b44321" rx="2"/>
+<text x="930.2844590324" y="269" font-size="16" fill="#b44321" font-weight="700" text-anchor="start">6.12%</text>
+<text x="638" y="371" font-size="16" fill="#142940" font-weight="400" text-anchor="start">At 8%</text>
+<rect x="699" y="356" width="78.38" height="20" fill="#006b78" rx="2"/>
+<text x="788.384069702" y="371" font-size="16" fill="#006b78" font-weight="700" text-anchor="start">2.18%</text>
+<text x="638" y="417" font-size="16" fill="#142940" font-weight="400" text-anchor="start">At 9%</text>
+<rect x="699" y="402" width="212.17" height="20" fill="#006b78" rx="2"/>
+<text x="922.1651456408" y="417" font-size="16" fill="#006b78" font-weight="700" text-anchor="start">5.89%</text>
+<path d="M879 197 L879 284" stroke="#142940" stroke-width="1.4" stroke-dasharray="4 3" fill="none"/>
+<path d="M879 345 L879 432" stroke="#142940" stroke-width="1.4" stroke-dasharray="4 3" fill="none"/>
+<text x="879" y="458" font-size="15" fill="#142940" font-weight="400" text-anchor="middle">5% risk limit</text>
+<text x="38" y="523" font-size="14" fill="#465f74" font-weight="400" text-anchor="start">Only the first 11 levels are shown. Lines connect tested values. The full table extends to 30% replacement.</text>
+</g>
+</svg>

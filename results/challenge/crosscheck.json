@@ -1,0 +1,11 @@
+{
+  "protocol": "47eebd04e792ab76b97b328637b70741426d5e181aa55aa1c885939142009334",
+  "streams": 50,
+  "word_count": 11878400,
+  "paths": 409600,
+  "intervals": 2867200,
+  "paired_rows": 400,
+  "mc_bounds": 3900,
+  "grid_bands": 15978,
+  "portable_projections": 700
+}

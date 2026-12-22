@@ -1,0 +1,31 @@
+{
+  "physical_checks": 180,
+  "exact_paths": 90,
+  "mc_bounds": 630,
+  "integer_fallbacks": 43572,
+  "walk_alarm": {
+    "clean": 0.0,
+    "noisy": 0.016480973466,
+    "shared_drift": 0.015468077616,
+    "weak": 0.447258016297,
+    "up": 1.0,
+    "down": 1.0,
+    "noisy_up": 0.998888425744,
+    "partial": 0.733934665404,
+    "recognized": 0.0
+  },
+  "outside": [],
+  "no_alarm_12": {
+    "1/10": 0,
+    "1/40": 266065334596,
+    "1/50": 552741983703,
+    "0": 1000000000000
+  },
+  "partial_fourth": "8066243/8192000",
+  "partial_inverse": [
+    "464268621527/470288000000",
+    "35334883931/29120000000"
+  ],
+  "partial_miss_ceil_12": 44304556346,
+  "partial_wrong_floor_12": 221754528250
+}

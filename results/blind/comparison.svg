@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="646" viewBox="0 0 1160 646" role="img" aria-labelledby="title desc">
+<title id="title">A silent audit cannot establish successful blinding</title>
+<desc id="desc">At a true probability of 50%, replacing 10% of unknowns toward state zero produces fewer alerts and more errors as the detector recognizes more controls.</desc>
+<rect width="1160" height="646" fill="white"/><g font-family="Segoe UI,Arial,sans-serif">
+<text x="38" y="38" font-size="14" fill="#00736a" font-weight="700" text-anchor="start">AXIOM  0.26   /   HIDDEN CONTROLS</text>
+<text x="38" y="81" font-size="31" fill="#142c40" font-weight="700" text-anchor="start">A silent audit cannot establish successful blinding</text>
+<text x="38" y="112" font-size="17" fill="#465d71" font-weight="400" text-anchor="start">True state-0 probability of 50%    /    16,384 synthetic runs per condition    /    5,120 observations per audit</text>
+<path d="M38 134 L1122 134" stroke="#d7e1e9" stroke-width="1"/>
+<text x="38" y="170" font-size="18" fill="#142c40" font-weight="700" text-anchor="start">Detector behavior</text>
+<text x="308" y="170" font-size="18" fill="#00736a" font-weight="700" text-anchor="start">Raised an alert</text>
+<text x="742" y="170" font-size="18" fill="#ac391d" font-weight="700" text-anchor="start">Issued a wrong decision</text>
+<text x="38" y="196" font-size="14" fill="#465d71" font-weight="400" text-anchor="start">Selective replacement toward 0</text>
+<text x="308" y="196" font-size="14" fill="#465d71" font-weight="400" text-anchor="start">Visible and hidden controls disagree</text>
+<text x="742" y="196" font-size="14" fill="#465d71" font-weight="400" text-anchor="start">Shared response assumed despite possible leakage</text>
+<path d="M714 150 L714 480" stroke="#d7e1e9" stroke-width="1"/>
+<text x="38" y="234" font-size="16" fill="#142c40" font-weight="700" text-anchor="start">Clean detector</text>
+<text x="38" y="254" font-size="14" fill="#465d71" font-weight="400" text-anchor="start">Identity response</text>
+<rect x="308" y="230" width="300" height="16" rx="2" fill="#edf2f5"/>
+<rect x="308" y="230" width="0.000" height="16" rx="2" fill="#00736a"/>
+<path d="M308.0 238 L308.21496302 238" stroke="#142c40" stroke-width="2"/>
+<path d="M308.0 234 L308.0 242" stroke="#142c40" stroke-width="1.5"/>
+<path d="M308.21496302 234 L308.21496302 242" stroke="#142c40" stroke-width="1.5"/>
+<text x="686" y="244" font-size="16" fill="#00736a" font-weight="700" text-anchor="end">0.00%</text>
+<rect x="742" y="230" width="300" height="16" rx="2" fill="#edf2f5"/>
+<rect x="742" y="230" width="4.248" height="16" rx="2" fill="#ac391d"/>
+<path d="M745.15576963 238 L747.56946502 238" stroke="#142c40" stroke-width="2"/>
+<path d="M745.15576963 234 L745.15576963 242" stroke="#142c40" stroke-width="1.5"/>
+<path d="M747.56946502 234 L747.56946502 242" stroke="#142c40" stroke-width="1.5"/>
+<text x="1120" y="244" font-size="16" fill="#ac391d" font-weight="700" text-anchor="end">1.42%</text>
+<text x="38" y="290" font-size="16" fill="#142c40" font-weight="700" text-anchor="start">2% replacement</text>
+<text x="38" y="310" font-size="14" fill="#465d71" font-weight="400" text-anchor="start">No hidden controls recognized</text>
+<rect x="308" y="286" width="300" height="16" rx="2" fill="#edf2f5"/>
+<rect x="308" y="286" width="135.883" height="16" rx="2" fill="#00736a"/>
+<path d="M438.85032709999996 294 L448.93683742999997 294" stroke="#142c40" stroke-width="2"/>
+<path d="M438.85032709999996 290 L438.85032709999996 298" stroke="#142c40" stroke-width="1.5"/>
+<path d="M448.93683742999997 290 L448.93683742999997 298" stroke="#142c40" stroke-width="1.5"/>
+<text x="686" y="300" font-size="16" fill="#00736a" font-weight="700" text-anchor="end">45.29%</text>
+<rect x="742" y="286" width="300" height="16" rx="2" fill="#edf2f5"/>
+<rect x="742" y="286" width="4.083" height="16" rx="2" fill="#ac391d"/>
+<path d="M745.0141417 294 L747.38180308 294" stroke="#142c40" stroke-width="2"/>
+<path d="M745.0141417 290 L745.0141417 298" stroke="#142c40" stroke-width="1.5"/>
+<path d="M747.38180308 290 L747.38180308 298" stroke="#142c40" stroke-width="1.5"/>
+<text x="1120" y="300" font-size="16" fill="#ac391d" font-weight="700" text-anchor="end">1.36%</text>
+<path d="M38 323 L1122 323" stroke="#d7e1e9" stroke-width="1"/>
+<text x="38" y="346" font-size="16" fill="#142c40" font-weight="700" text-anchor="start">10% replacement</text>
+<text x="38" y="366" font-size="14" fill="#465d71" font-weight="400" text-anchor="start">No hidden controls recognized</text>
+<rect x="308" y="342" width="300" height="16" rx="2" fill="#edf2f5"/>
+<rect x="308" y="342" width="300.000" height="16" rx="2" fill="#00736a"/>
+<path d="M607.78503698 350 L608.0 350" stroke="#142c40" stroke-width="2"/>
+<path d="M607.78503698 346 L607.78503698 354" stroke="#142c40" stroke-width="1.5"/>
+<path d="M608.0 346 L608.0 354" stroke="#142c40" stroke-width="1.5"/>
+<text x="686" y="356" font-size="16" fill="#00736a" font-weight="700" text-anchor="end">100.00%</text>
+<rect x="742" y="342" width="300" height="16" rx="2" fill="#edf2f5"/>
+<rect x="742" y="342" width="0.000" height="16" rx="2" fill="#ac391d"/>
+<path d="M742.0 350 L742.21496302 350" stroke="#142c40" stroke-width="2"/>
+<path d="M742.0 346 L742.0 354" stroke="#142c40" stroke-width="1.5"/>
+<path d="M742.21496302 346 L742.21496302 354" stroke="#142c40" stroke-width="1.5"/>
+<text x="1120" y="356" font-size="16" fill="#ac391d" font-weight="700" text-anchor="end">0.00%</text>
+<text x="38" y="402" font-size="16" fill="#142c40" font-weight="700" text-anchor="start">10% replacement</text>
+<text x="38" y="422" font-size="14" fill="#465d71" font-weight="400" text-anchor="start">75% of hidden controls recognized</text>
+<rect x="308" y="398" width="300" height="16" rx="2" fill="#edf2f5"/>
+<rect x="308" y="398" width="221.503" height="16" rx="2" fill="#00736a"/>
+<path d="M524.99247212 406 L533.90129396 406" stroke="#142c40" stroke-width="2"/>
+<path d="M524.99247212 402 L524.99247212 410" stroke="#142c40" stroke-width="1.5"/>
+<path d="M533.90129396 402 L533.90129396 410" stroke="#142c40" stroke-width="1.5"/>
+<text x="686" y="412" font-size="16" fill="#00736a" font-weight="700" text-anchor="end">73.83%</text>
+<rect x="742" y="398" width="300" height="16" rx="2" fill="#edf2f5"/>
+<rect x="742" y="398" width="77.179" height="16" rx="2" fill="#ac391d"/>
+<path d="M814.8057568 406 L823.6658179 406" stroke="#142c40" stroke-width="2"/>
+<path d="M814.8057568 402 L814.8057568 410" stroke="#142c40" stroke-width="1.5"/>
+<path d="M823.6658179 402 L823.6658179 410" stroke="#142c40" stroke-width="1.5"/>
+<text x="1120" y="412" font-size="16" fill="#ac391d" font-weight="700" text-anchor="end">25.73%</text>
+<text x="38" y="458" font-size="16" fill="#142c40" font-weight="700" text-anchor="start">10% replacement</text>
+<text x="38" y="478" font-size="14" fill="#465d71" font-weight="400" text-anchor="start">All hidden controls recognized</text>
+<rect x="308" y="454" width="300" height="16" rx="2" fill="#edf2f5"/>
+<rect x="308" y="454" width="0.000" height="16" rx="2" fill="#00736a"/>
+<path d="M308.0 462 L308.21496302 462" stroke="#142c40" stroke-width="2"/>
+<path d="M308.0 458 L308.0 466" stroke="#142c40" stroke-width="1.5"/>
+<path d="M308.21496302 458 L308.21496302 466" stroke="#142c40" stroke-width="1.5"/>
+<text x="686" y="468" font-size="16" fill="#00736a" font-weight="700" text-anchor="end">0.00%</text>
+<rect x="742" y="454" width="300" height="16" rx="2" fill="#edf2f5"/>
+<rect x="742" y="454" width="299.762" height="16" rx="2" fill="#ac391d"/>
+<path d="M1041.33558319 462 L1041.94869757 462" stroke="#142c40" stroke-width="2"/>
+<path d="M1041.33558319 458 L1041.33558319 466" stroke="#142c40" stroke-width="1.5"/>
+<path d="M1041.94869757 458 L1041.94869757 466" stroke="#142c40" stroke-width="1.5"/>
+<text x="1120" y="468" font-size="16" fill="#ac391d" font-weight="700" text-anchor="end">99.92%</text>
+<rect x="38" y="504" width="1084" height="73" fill="#eef4f7" rx="4"/>
+<text x="55" y="533" font-size="17" fill="#142c40" font-weight="700" text-anchor="start">The safety trade-off</text>
+<text x="55" y="559" font-size="16" fill="#142c40" font-weight="400" text-anchor="start">At 10% replacement with perfect concealment, every audit withheld the decision. Every run still counts in the error rate.</text>
+<text x="38" y="605" font-size="15" fill="#465d71" font-weight="400" text-anchor="start">Black marks show simultaneous 99% Monte Carlo limits. Values are rounded. Alerts and wrong releases are disjoint.</text>
+<text x="38" y="629" font-size="15" fill="#465d71" font-weight="400" text-anchor="start">Without independent support for a shared response, the default checker always withholds the verdict.</text>
+</g></svg>

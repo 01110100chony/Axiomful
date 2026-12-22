@@ -1,0 +1,10 @@
+{
+  "kernel_checks": 154,
+  "exact_paths": 168,
+  "mc_intervals": 378,
+  "savings_intervals": 42,
+  "integer_fallbacks": 34969,
+  "fourth_moment": "4971069/5242880",
+  "reciprocal_mean": "264164575489609/268736000000000",
+  "anticipating_lower_floor_12": 996931930723
+}

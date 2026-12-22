@@ -1,0 +1,26 @@
+{
+  "protocol": "3095f84b699275ef6e6836095174538ed7f9c35eb7a476e89181c0d92743b654",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "cells": 45,
+  "pairs": 737280,
+  "paired_cycles": 377487360,
+  "replicates": 16384,
+  "mc_tail": "1/126000",
+  "grid": 10000000000,
+  "passed": {
+    "selective": true,
+    "matched": true,
+    "clean": true,
+    "recognized": true
+  },
+  "success": true,
+  "max_matched_alert_upper": 213964152,
+  "max_valid_wrong_upper": 244754616,
+  "clean_net": [
+    -20207552,
+    7621674
+  ],
+  "selective_wrong": 0,
+  "recognized_wrong": 16371
+}
