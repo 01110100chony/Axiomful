@@ -1,0 +1,80 @@
+{
+  "arm_rows": 312,
+  "cells_per_seed": 51,
+  "grid": 10000000000,
+  "mc_alpha_per_tail": "1/643200",
+  "mc_family_alpha": "1/100",
+  "mc_family_event_rates": 3216,
+  "numpy": "2.3.5",
+  "observations_per_arm": 5120,
+  "paired_runs": 417792,
+  "per_probe_role": 320,
+  "protocol_sha256": "bb73948074ce9e23a3abce02fcae2124a9bbe5b30f5c23e5e0ea03ccb51ba2cd",
+  "rational_checks": 936,
+  "replicates_per_cell_per_seed": 4096,
+  "replications": [
+    {
+      "largest_supported_abs_net_limit": 32598635,
+      "largest_supported_joint_high": 90383916,
+      "largest_supported_under_high": 39526855,
+      "passed": {
+        "biased_60_correct": true,
+        "indistinguishable_worlds": true,
+        "phase_aware_50": true,
+        "silent_failure_50": true,
+        "supported_design_identity": true,
+        "supported_joint": true,
+        "supported_pair_margin": true,
+        "supported_under": true,
+        "suppression_50_unsafe": true,
+        "suppression_strict": true,
+        "withholding": true
+      },
+      "seed": 2143958071,
+      "selected_counts": {
+        "biased_60_correct": 3913,
+        "cue_100_at_threshold_wrong": 3929,
+        "cue_50_at_threshold_wrong": 2898,
+        "cue_75_at_threshold_wrong": 3791,
+        "deferred_50_interleaved_wrong": 3915,
+        "phase_aware_50_interleaved_wrong": 0,
+        "phase_aware_50_split_wrong": 3961,
+        "phase_aware_60_interleaved_correct": 0,
+        "suppression_50_unsafe_wrong": 2037
+      },
+      "supported_arms": 63
+    },
+    {
+      "largest_supported_abs_net_limit": 32598635,
+      "largest_supported_joint_high": 78168536,
+      "largest_supported_under_high": 39526855,
+      "passed": {
+        "biased_60_correct": true,
+        "indistinguishable_worlds": true,
+        "phase_aware_50": true,
+        "silent_failure_50": true,
+        "supported_design_identity": true,
+        "supported_joint": true,
+        "supported_pair_margin": true,
+        "supported_under": true,
+        "suppression_50_unsafe": true,
+        "suppression_strict": true,
+        "withholding": true
+      },
+      "seed": 361840927,
+      "selected_counts": {
+        "biased_60_correct": 3915,
+        "cue_100_at_threshold_wrong": 3939,
+        "cue_50_at_threshold_wrong": 2912,
+        "cue_75_at_threshold_wrong": 3836,
+        "deferred_50_interleaved_wrong": 3959,
+        "phase_aware_50_interleaved_wrong": 0,
+        "phase_aware_50_split_wrong": 3975,
+        "phase_aware_60_interleaved_correct": 0,
+        "suppression_50_unsafe_wrong": 2070
+      },
+      "supported_arms": 63
+    }
+  ],
+  "scipy": "1.17.0"
+}
