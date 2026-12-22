@@ -1,0 +1,39 @@
+{
+  "trials": 4800,
+  "outcomes": 33600,
+  "failed": 0,
+  "wrong": 0,
+  "uncovered": 0,
+  "status": "complete",
+  "resolution_protected": {
+    "both_positive": true,
+    "both_practical": true,
+    "minimum_lower": 0.0230883747
+  },
+  "resolution_fixed": {
+    "both_positive": false,
+    "both_practical": false,
+    "minimum_lower": -0.0544638585
+  },
+  "resolution_within": {
+    "benefit": true,
+    "harm": false,
+    "equivalent": false
+  },
+  "contrast_protected": {
+    "both_positive": true,
+    "both_practical": false,
+    "minimum_lower": 0.0163067812
+  },
+  "contrast_fixed": {
+    "both_positive": false,
+    "both_practical": false,
+    "minimum_lower": -0.0628963157
+  },
+  "contrast_within": {
+    "benefit": false,
+    "harm": false,
+    "equivalent": true
+  },
+  "resolution_extra_cost_justified": false
+}

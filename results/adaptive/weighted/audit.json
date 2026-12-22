@@ -1,0 +1,42 @@
+{
+  "cells": {
+    "broad": {
+      "verified": 3200,
+      "failures": 0,
+      "proofs": 4788,
+      "records_sha256": "5d9d2ec4584dffaacfbcf5c45e281f6b64fb3522b6987397d1830872ed5be3e8",
+      "csv_sha256": "8bd5d42f5342a6f03cb35ace4d5ddcb38c9cc7f462e130338ada6c3c113c8aea"
+    },
+    "reverse": {
+      "verified": 3200,
+      "failures": 0,
+      "proofs": 4747,
+      "records_sha256": "908a211e8e49c20a2cb1b2579c9f721e49e8d63911b1a1dac2daf5f874736623",
+      "csv_sha256": "43ee1db6537d8d6d3a30be167d3b186aab1cc9e3ca94439038d48d61cf11d2bb"
+    },
+    "expensive": {
+      "verified": 3200,
+      "failures": 0,
+      "proofs": 4784,
+      "records_sha256": "d79a4ab460601b15e335d0291b533d80dc1539ff09125e3d207c4439aed86ae9",
+      "csv_sha256": "decf21df0fe1ac65b816de301bff309dd289e29e44e6a2a4a626058d6e5d9f14"
+    }
+  },
+  "inputs": {
+    "WEIGHTED.md": "599b924ee612e0fb8e764af02c598a88c33f369ce70b04e98af3f04d97640fa2",
+    "weighted.json": "97a59fbbfb40152c211d546ac6bb4ff54d7c42611645199aadabac7b5d5db582"
+  },
+  "verified": 9600,
+  "failures": 0,
+  "proofs": 14319,
+  "trials": 2400,
+  "checks": {
+    "broad vs symmetric": true,
+    "broad vs measure": true,
+    "broad vs calibrate": true,
+    "reverse vs symmetric": true,
+    "reverse vs measure": true,
+    "reverse vs calibrate": false
+  },
+  "qualified": false
+}

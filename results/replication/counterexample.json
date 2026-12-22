@@ -1,0 +1,8 @@
+{
+  "legacy_limits": [
+    "49/50",
+    "1"
+  ],
+  "adapter_rejection": "HiGHS status 2: The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is Infeasible)",
+  "checker_rejection": "infeasible measured marginal"
+}

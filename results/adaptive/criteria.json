@@ -1,0 +1,16 @@
+{
+  "checks": {
+    "broad": {
+      "beats_worse": false,
+      "preserves_better": false,
+      "beats_protected_balance": false
+    },
+    "reverse": {
+      "beats_worse": false,
+      "preserves_better": false,
+      "beats_protected_balance": false
+    }
+  },
+  "practical_replacement": false,
+  "added_value": false
+}

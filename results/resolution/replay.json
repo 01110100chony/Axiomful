@@ -1,0 +1,89 @@
+{
+  "identical_records": 4000,
+  "sha256": {
+    "cost4": "d53b1d5f6d07f3394d3e2e81b5d8f935a1d760b8295fa06544fc64e2899dd452",
+    "original": "256ce4e1ace2335c9f5e7973ae2e7ecb5867e4423eab586f1fba704235522035",
+    "reverse": "b7e7503588078ae5c4ce6bf25dff33718ddb43f5e44a756c6b539f24b4fac60f",
+    "symmetric4": "acd46130ef0e8b1e08c866d656446208d9ab185c4220c8f2fc5c0aabfd5ac8ab",
+    "limited": "60a5e3debbed7d3d0bdbbcf94efc242a0843d41e6e04bfa38e509fa311624b9d",
+    "limited_narrow": "a528705f9fed0fd359097d7e6584fd309ba5b0b62b789169f747483d49a5614e",
+    "limited_readout": "4b2c36cb21938dc75a1db98591d78818126e6282cf53bcea7ea29e3f5705cd0f",
+    "upper": "7af32c175b344493a09e92d8d842e1df7513eb6abbb6edc7dfe9905207c3a92f",
+    "boundary": "fb6f6c2b0f55f7cd18e817cf0eb4295712ad20abb00f97390ed77e5493e144d7",
+    "easy": "0599149356261ff72993ff3403169d051eee8a32bb0b1b0c0aaa1cf6e2eb1d35"
+  },
+  "repeat_environment": {
+    "python": "3.12.10",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "workers": 4,
+    "inputs": {
+      "PROTOCOL.md": "2baa368f633980f08a0869a9f0807dc42b655ef28c41e902546bce79cf6f0cd7",
+      "protocol.json": "9795f30b2777c1e94aa0c1b576d599db2a0d5367312d193a0f8a7f1e9a16770d"
+    },
+    "cells": {
+      "cost4": {
+        "elapsed_s": 67.03530719998525,
+        "spawn_key": [
+          0
+        ]
+      },
+      "original": {
+        "elapsed_s": 68.78787709999597,
+        "spawn_key": [
+          1
+        ]
+      },
+      "reverse": {
+        "elapsed_s": 66.76573990000179,
+        "spawn_key": [
+          2
+        ]
+      },
+      "symmetric4": {
+        "elapsed_s": 66.25634879997233,
+        "spawn_key": [
+          3
+        ]
+      },
+      "limited": {
+        "elapsed_s": 54.942990400013514,
+        "spawn_key": [
+          4
+        ]
+      },
+      "limited_narrow": {
+        "elapsed_s": 61.296645599999465,
+        "spawn_key": [
+          5
+        ]
+      },
+      "limited_readout": {
+        "elapsed_s": 52.24486199999228,
+        "spawn_key": [
+          6
+        ]
+      },
+      "upper": {
+        "elapsed_s": 58.38608510000631,
+        "spawn_key": [
+          7
+        ]
+      },
+      "boundary": {
+        "elapsed_s": 55.91193860000931,
+        "spawn_key": [
+          8
+        ]
+      },
+      "easy": {
+        "elapsed_s": 42.70089629996801,
+        "spawn_key": [
+          9
+        ]
+      }
+    },
+    "elapsed_s": 177.2538884000387
+  }
+}

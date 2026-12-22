@@ -1,0 +1,11 @@
+{
+  "identical_non_timing_rows": 9000,
+  "matching_uncompressed_sha256": {
+    "detector_0.55_0.05.jsonl.gz": "a540c6f21598d7f6cb0658d0b00abe0f83559e2b6038d4532a44a7b34e396987",
+    "detector_0.55_0.11.jsonl.gz": "0d55a7611820cc7f9dce3cc7e37641f921a8ee835ca420939faf1ee145b8e3c6",
+    "detector_1.05_0.05.jsonl.gz": "c84bfe1aa35872ba5173a7d3e4e2aa290e27a152cbbcf4e93d0103e69193a6a7",
+    "detector_1.05_0.25.jsonl.gz": "95bd26c71f4129f04c9ace58867c474140fdf9b9f166f44c89a1f7335c55f026",
+    "leitura_11_0.39.jsonl.gz": "e8cf643f0307d75dc9540a4b5d16fc6b53eb5f047572f1356b8a618a95d35180",
+    "leitura_11_0.47.jsonl.gz": "e97b11283f5b5e94f4f99393e05c67d01117063829839a0179eed4fbec61808c"
+  }
+}

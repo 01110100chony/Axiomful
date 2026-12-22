@@ -1,0 +1,17 @@
+{
+  "identical_records": 6000,
+  "sha256": {
+    "broad": "e19477b992ed5d6495a1f371755f1a604164d7e9bdf5153ec4d405f029e8828d",
+    "reverse": "8665e2d1f85435fa4f10155a9824ad1f3394ba7af75fdfdd057cfc33509e96f8",
+    "saturated": "b82235dcb2a08e8be57b1245efcd50cd1f4bd5a654e5b9012648580f48f015a9",
+    "upper": "ca8b76ebea4477313606f9fd2b6bb31a03a0cad6662785f6491102a3994f9f7d",
+    "expensive": "065ce74ebccedfe9a85a9d16b30752e3bd5a9adb4cb02792dde820ed97df1ecc",
+    "narrow": "829e6426c8dcf48c0ed1e53ddf9e73bfb91248fa234955264bdbd9179360fc82",
+    "readout": "355dc59d94ec19904094fdbe23f058f5be828218c07aba3662e6150f9282857c",
+    "equal_broad": "82f13a59148af4c2806f11d684f564402cbce13bb1a56c8e62c1bd99b2df9fbd",
+    "equal_narrow": "b6435c34af5e603b2090d358d5e7758bf1846a13f429e714d902c737d1151a96",
+    "equal_readout": "2816c5376bd284b390f0d06a6815feadfdec2bd56d9dd6485739fdc59a6dc292",
+    "boundary": "073497f82e35ca106ef4c2315d297dec88d86de3a4aced0eada6caad2d6b04cd",
+    "easy": "86e56bc8a1388bd18868342ba5fb5709971a3b6eb30db42a1bcf6e61b156062b"
+  }
+}

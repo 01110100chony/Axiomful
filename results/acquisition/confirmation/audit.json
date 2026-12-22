@@ -1,0 +1,17 @@
+{
+  "inputs": {
+    "confirmation.json": "fe2cfd2bf3e86dfdb2688eb1a319984d672aba7859f0dad594528a82ee04e771",
+    "CONFIRMATION.md": "8a34c51f0f98025a4a1d6c292f2c30f008f995d34acbec5cb5ebfc2889a8b4c4"
+  },
+  "cells": {
+    "confirmation": {
+      "verified": 8000,
+      "failures": 0,
+      "records_sha256": "9b8e61c6b89005f6d3aaf90d36bb2d07540db2d6594ed2558e210aad8950e2e0",
+      "csv_sha256": "853281327ec9e3c7b2046565d8482fb80fa50ebc6ba28bbfe1b8c0aeb7872d22"
+    }
+  },
+  "confirmed": true,
+  "verified": 8000,
+  "failures": 0
+}

@@ -1,0 +1,86 @@
+{
+  "python": "3.12.10",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "workers": 4,
+  "inputs": {
+    "PROTOCOL.md": "319d23e635fa24f2ed7be77710db2f510200fdcc0a128589e3b0993cab468e8b",
+    "protocol.json": "9a27c7e1eb38b5b1e74f05f1e5a37677971e61af607e5a65a6b65570de492767"
+  },
+  "cells": {
+    "broad": {
+      "elapsed_s": 61.22040910000214,
+      "spawn_key": [
+        0
+      ]
+    },
+    "reverse": {
+      "elapsed_s": 58.76281190000009,
+      "spawn_key": [
+        1
+      ]
+    },
+    "saturated": {
+      "elapsed_s": 59.048070299963,
+      "spawn_key": [
+        2
+      ]
+    },
+    "upper": {
+      "elapsed_s": 59.55624879995594,
+      "spawn_key": [
+        3
+      ]
+    },
+    "expensive": {
+      "elapsed_s": 54.17984110000543,
+      "spawn_key": [
+        4
+      ]
+    },
+    "narrow": {
+      "elapsed_s": 56.77201499999501,
+      "spawn_key": [
+        5
+      ]
+    },
+    "readout": {
+      "elapsed_s": 54.37448769999901,
+      "spawn_key": [
+        6
+      ]
+    },
+    "equal_broad": {
+      "elapsed_s": 58.599711999995634,
+      "spawn_key": [
+        7
+      ]
+    },
+    "equal_narrow": {
+      "elapsed_s": 59.991415600001346,
+      "spawn_key": [
+        8
+      ]
+    },
+    "equal_readout": {
+      "elapsed_s": 56.29271930002142,
+      "spawn_key": [
+        9
+      ]
+    },
+    "boundary": {
+      "elapsed_s": 56.175647800031584,
+      "spawn_key": [
+        10
+      ]
+    },
+    "easy": {
+      "elapsed_s": 54.03640560002532,
+      "spawn_key": [
+        11
+      ]
+    }
+  },
+  "elapsed_s": 175.89755400002468
+}

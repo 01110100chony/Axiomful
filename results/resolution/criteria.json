@@ -1,0 +1,9 @@
+{
+  "criteria": 6,
+  "passed": 6,
+  "qualified": true,
+  "wrong": 0,
+  "uncovered": 0,
+  "policy_failures": 0,
+  "policy_outcomes": 28000
+}

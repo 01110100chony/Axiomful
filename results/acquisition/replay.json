@@ -1,0 +1,13 @@
+{
+  "identical_records": 33600,
+  "sha256": {
+    "broad_below": "43fbe481f142db5426f5eeec25aef0b325d6c28ee97924ffb40b4019a04c5f3a",
+    "broad_above": "8d41325326ad127088c872c625f43c50cd9b69202834d060c314b946562c3a94",
+    "narrow_below": "f20f946754aca4e1c7741c412d7b7ff0b52f3064b5de3c27b951cfc41573e061",
+    "narrow_above": "65dd7c0a34fc4a479965d0ecb0ca93bb5fa6467eb20884c3ed9ac24a222fa207",
+    "readout_below": "20fe67204ca088e8dcfa43ad9bad9963c8d29d7f37e2054de1d0119ad5fcf730",
+    "readout_above": "f1818acd43ea748600a38fe434daf320e8e97526a66799e057dde658ecebc076",
+    "reversed_below": "80e04d3924ef185131db9cb03016a19627a0cc33e9bb2780a1d0b6e9389fb4f4",
+    "reversed_above": "7674613accdd729c718e8490362e265a7d85d20fde287a1e272ec6af40b9a92b"
+  }
+}

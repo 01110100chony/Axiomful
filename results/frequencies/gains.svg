@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Value of the observed frequencies in acquisition planning</title>
+<desc id="desc">Paired differences in correct decision rates with simultaneous 95 percent intervals. The donor comparison uses eligible pairs only.</desc>
+<rect width="1200" height="760" fill="#fcfbf8"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="30" y="45" font-size="29" font-weight="700" fill="#172f3f" text-anchor="start">Do observed frequencies improve the next choice?</text>
+<text x="30" y="77" font-size="17" font-weight="400" fill="#516777" text-anchor="start">Gain in correct decisions in percentage points   /   11 simultaneous 95% intervals   /   positive favors the candidate</text>
+<text x="30" y="119" font-size="15" font-weight="600" fill="#172f3f" text-anchor="start">Candidate</text>
+<text x="170" y="119" font-size="15" font-weight="600" fill="#172f3f" text-anchor="start">Comparison</text>
+<text x="1166" y="119" font-size="15" font-weight="600" fill="#172f3f" text-anchor="end">Gain  [lower, upper]</text>
+<rect x="20" y="138" width="1160" height="184" fill="#eff3f1"/>
+<rect x="20" y="332" width="1160" height="184" fill="#eff3f1"/>
+<rect x="20" y="526" width="1160" height="100" fill="#eff3f1"/>
+<rect x="20" y="636" width="1160" height="54" fill="#eff3f1"/>
+<path d="M423,133 L423,691" stroke="#d6dedf" stroke-width="1"/>
+<text x="423" y="119" font-size="14" font-weight="600" fill="#172f3f" text-anchor="middle">−6</text>
+<path d="M477,133 L477,691" stroke="#d6dedf" stroke-width="1"/>
+<text x="477" y="119" font-size="14" font-weight="600" fill="#172f3f" text-anchor="middle">−4</text>
+<path d="M531,133 L531,691" stroke="#d6dedf" stroke-width="1"/>
+<text x="531" y="119" font-size="14" font-weight="600" fill="#172f3f" text-anchor="middle">−2</text>
+<path d="M585,133 L585,691" stroke="#7d8f99" stroke-width="1.6"/>
+<text x="585" y="119" font-size="14" font-weight="600" fill="#172f3f" text-anchor="middle">0</text>
+<path d="M639,133 L639,691" stroke="#d6dedf" stroke-width="1"/>
+<text x="639" y="119" font-size="14" font-weight="600" fill="#172f3f" text-anchor="middle">2</text>
+<path d="M693,133 L693,691" stroke="#d6dedf" stroke-width="1"/>
+<text x="693" y="119" font-size="14" font-weight="600" fill="#172f3f" text-anchor="middle">4</text>
+<path d="M747,133 L747,691" stroke="#d6dedf" stroke-width="1"/>
+<text x="747" y="119" font-size="14" font-weight="600" fill="#172f3f" text-anchor="middle">6</text>
+<path d="M801,133 L801,691" stroke="#d6dedf" stroke-width="1"/>
+<text x="801" y="119" font-size="14" font-weight="600" fill="#172f3f" text-anchor="middle">8</text>
+<path d="M855,133 L855,691" stroke="#d6dedf" stroke-width="1"/>
+<text x="855" y="119" font-size="14" font-weight="600" fill="#172f3f" text-anchor="middle">10</text>
+<path d="M909,133 L909,691" stroke="#d6dedf" stroke-width="1"/>
+<text x="909" y="119" font-size="14" font-weight="600" fill="#172f3f" text-anchor="middle">12</text>
+<text x="30" y="168" font-size="17" font-weight="650" fill="#086954" text-anchor="start">Resolution</text>
+<text x="170" y="168" font-size="15" font-weight="400" fill="#172f3f" text-anchor="start">Always measure after stop check</text>
+<path d="M647.33861169,162 L732.70700028,162" stroke="#086954" stroke-width="3"/>
+<path d="M647.33861169,156 L647.33861169,168" stroke="#086954" stroke-width="2"/>
+<path d="M732.70700028,156 L732.70700028,168" stroke="#086954" stroke-width="2"/>
+<circle cx="690.1875" cy="162" r="5.6" fill="#086954"/>
+<text x="1166" y="168" font-size="16" font-weight="600" fill="#172f3f" text-anchor="end">+3.90  [+2.31, +5.47]</text>
+<text x="30" y="208" font-size="17" font-weight="650" fill="#345c9a" text-anchor="start">Contrast</text>
+<text x="170" y="208" font-size="15" font-weight="400" fill="#172f3f" text-anchor="start">Always measure after stop check</text>
+<path d="M629.02830924,202 L704.95065387,202" stroke="#345c9a" stroke-width="3"/>
+<path d="M629.02830924,196 L629.02830924,208" stroke="#345c9a" stroke-width="2"/>
+<path d="M704.95065387,196 L704.95065387,208" stroke="#345c9a" stroke-width="2"/>
+<circle cx="667.125" cy="202" r="5.6" fill="#345c9a"/>
+<text x="1166" y="208" font-size="16" font-weight="600" fill="#172f3f" text-anchor="end">+3.04  [+1.63, +4.44]</text>
+<text x="30" y="255" font-size="17" font-weight="650" fill="#086954" text-anchor="start">Resolution</text>
+<text x="170" y="255" font-size="15" font-weight="400" fill="#172f3f" text-anchor="start">Always calibrate after stop check</text>
+<path d="M798.38609247,249 L902.94844329,249" stroke="#086954" stroke-width="3"/>
+<path d="M798.38609247,243 L798.38609247,255" stroke="#086954" stroke-width="2"/>
+<path d="M902.94844329,243 L902.94844329,255" stroke="#086954" stroke-width="2"/>
+<circle cx="851.0625" cy="249" r="5.6" fill="#086954"/>
+<text x="1166" y="255" font-size="16" font-weight="600" fill="#172f3f" text-anchor="end">+9.85  [+7.90, +11.78]</text>
+<text x="30" y="295" font-size="17" font-weight="650" fill="#345c9a" text-anchor="start">Contrast</text>
+<text x="170" y="295" font-size="15" font-weight="400" fill="#172f3f" text-anchor="start">Always calibrate after stop check</text>
+<path d="M769.9191743700001,289 L885.37778613,289" stroke="#345c9a" stroke-width="3"/>
+<path d="M769.9191743700001,283 L769.9191743700001,295" stroke="#345c9a" stroke-width="2"/>
+<path d="M885.37778613,283 L885.37778613,295" stroke="#345c9a" stroke-width="2"/>
+<circle cx="828.0" cy="289" r="5.6" fill="#345c9a"/>
+<text x="1166" y="295" font-size="16" font-weight="600" fill="#172f3f" text-anchor="end">+9.00  [+6.85, +11.13]</text>
+<text x="30" y="362" font-size="17" font-weight="650" fill="#086954" text-anchor="start">Resolution</text>
+<text x="170" y="362" font-size="15" font-weight="400" fill="#172f3f" text-anchor="start">Fixed measurement, full alpha</text>
+<path d="M437.94758205000005,356 L528.73867575,356" stroke="#086954" stroke-width="3"/>
+<path d="M437.94758205000005,350 L437.94758205000005,362" stroke="#086954" stroke-width="2"/>
+<path d="M528.73867575,350 L528.73867575,362" stroke="#086954" stroke-width="2"/>
+<circle cx="483.1875" cy="356" r="5.6" fill="#086954"/>
+<text x="1166" y="362" font-size="16" font-weight="600" fill="#172f3f" text-anchor="end">−3.77  [−5.45, −2.08]</text>
+<text x="30" y="402" font-size="17" font-weight="650" fill="#345c9a" text-anchor="start">Contrast</text>
+<text x="170" y="402" font-size="15" font-weight="400" fill="#172f3f" text-anchor="start">Fixed measurement, full alpha</text>
+<path d="M415.17994761,396 L505.45363356,396" stroke="#345c9a" stroke-width="3"/>
+<path d="M415.17994761,390 L415.17994761,402" stroke="#345c9a" stroke-width="2"/>
+<path d="M505.45363356,390 L505.45363356,402" stroke="#345c9a" stroke-width="2"/>
+<circle cx="460.125" cy="396" r="5.6" fill="#345c9a"/>
+<text x="1166" y="402" font-size="16" font-weight="600" fill="#172f3f" text-anchor="end">−4.62  [−6.29, −2.95]</text>
+<text x="30" y="449" font-size="17" font-weight="650" fill="#086954" text-anchor="start">Resolution</text>
+<text x="170" y="449" font-size="15" font-weight="400" fill="#172f3f" text-anchor="start">Fixed calibration, full alpha</text>
+<path d="M588.77911332,443 L708.1636671,443" stroke="#086954" stroke-width="3"/>
+<path d="M588.77911332,437 L588.77911332,449" stroke="#086954" stroke-width="2"/>
+<path d="M708.1636671,437 L708.1636671,449" stroke="#086954" stroke-width="2"/>
+<circle cx="648.5625" cy="443" r="5.6" fill="#086954"/>
+<text x="1166" y="449" font-size="16" font-weight="600" fill="#172f3f" text-anchor="end">+2.35  [+0.14, +4.56]</text>
+<text x="30" y="489" font-size="17" font-weight="650" fill="#345c9a" text-anchor="start">Contrast</text>
+<text x="170" y="489" font-size="15" font-weight="400" fill="#172f3f" text-anchor="start">Fixed calibration, full alpha</text>
+<path d="M564.52500144,483 L686.35924389,483" stroke="#345c9a" stroke-width="3"/>
+<path d="M564.52500144,477 L564.52500144,489" stroke="#345c9a" stroke-width="2"/>
+<path d="M686.35924389,477 L686.35924389,489" stroke="#345c9a" stroke-width="2"/>
+<circle cx="625.5" cy="483" r="5.6" fill="#345c9a"/>
+<text x="1166" y="489" font-size="16" font-weight="600" fill="#172f3f" text-anchor="end">+1.50  [−0.76, +3.75]</text>
+<text x="30" y="561" font-size="17" font-weight="650" fill="#086954" text-anchor="start">Resolution</text>
+<text x="170" y="561" font-size="15" font-weight="400" fill="#172f3f" text-anchor="start">Matched independent choice</text>
+<path d="M616.50103959,555 L788.00634153,555" stroke="#086954" stroke-width="3"/>
+<path d="M616.50103959,549 L616.50103959,561" stroke="#086954" stroke-width="2"/>
+<path d="M788.00634153,549 L788.00634153,561" stroke="#086954" stroke-width="2"/>
+<circle cx="702.8643384822028" cy="555" r="5.6" fill="#086954"/>
+<text x="1166" y="561" font-size="16" font-weight="600" fill="#172f3f" text-anchor="end">+4.37  [+1.17, +7.52]</text>
+<text x="30" y="601" font-size="17" font-weight="650" fill="#345c9a" text-anchor="start">Contrast</text>
+<text x="170" y="601" font-size="15" font-weight="400" fill="#172f3f" text-anchor="start">Matched independent choice</text>
+<path d="M535.81490703,595 L634.18509297,595" stroke="#345c9a" stroke-width="3"/>
+<path d="M535.81490703,589 L535.81490703,601" stroke="#345c9a" stroke-width="2"/>
+<path d="M634.18509297,589 L634.18509297,601" stroke="#345c9a" stroke-width="2"/>
+<circle cx="585.0" cy="595" r="5.6" fill="#345c9a"/>
+<text x="1166" y="601" font-size="16" font-weight="600" fill="#172f3f" text-anchor="end">0.00  [−1.82, +1.82]</text>
+<text x="30" y="668" font-size="17" font-weight="650" fill="#086954" text-anchor="start">Resolution</text>
+<text x="170" y="668" font-size="15" font-weight="400" fill="#172f3f" text-anchor="start">Contrast rule</text>
+<path d="M578.23877691,662 L637.79780448,662" stroke="#086954" stroke-width="3"/>
+<path d="M578.23877691,656 L578.23877691,668" stroke="#086954" stroke-width="2"/>
+<path d="M637.79780448,656 L637.79780448,668" stroke="#086954" stroke-width="2"/>
+<circle cx="608.0625" cy="662" r="5.6" fill="#086954"/>
+<text x="1166" y="668" font-size="16" font-weight="600" fill="#172f3f" text-anchor="end">+0.85  [−0.25, +1.96]</text>
+<text x="30" y="720" font-size="16" font-weight="600" fill="#172f3f" text-anchor="start">Matched choices use 1,489 pairs with both baselines pending. All other rows use 4,800 independent subjects.</text>
+<text x="30" y="744" font-size="15" font-weight="400" fill="#516777" text-anchor="start">Fixed designs spend the full block without an initial decision. The other comparisons share a common stop and error allocation.</text>
+</g></svg>

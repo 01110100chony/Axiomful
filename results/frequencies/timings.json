@@ -1,0 +1,47 @@
+{
+  "sensitivity_all": {
+    "n": 144,
+    "median_ms": 37.77805,
+    "p90_ms": 44.37238
+  },
+  "sensitivity_pending": {
+    "n": 75,
+    "median_ms": 38.708,
+    "p90_ms": 45.08338
+  },
+  "sensitivity_stop": {
+    "n": 69,
+    "median_ms": 36.8664,
+    "p90_ms": 43.25986
+  },
+  "resolution_all": {
+    "n": 144,
+    "median_ms": 90.6517,
+    "p90_ms": 118.57087999999999
+  },
+  "resolution_pending": {
+    "n": 75,
+    "median_ms": 108.8406,
+    "p90_ms": 122.80228
+  },
+  "resolution_stop": {
+    "n": 69,
+    "median_ms": 35.5777,
+    "p90_ms": 43.32508
+  },
+  "contrast_all": {
+    "n": 144,
+    "median_ms": 35.626,
+    "p90_ms": 42.81021
+  },
+  "contrast_pending": {
+    "n": 75,
+    "median_ms": 37.1835,
+    "p90_ms": 43.4866
+  },
+  "contrast_stop": {
+    "n": 69,
+    "median_ms": 35.0234,
+    "p90_ms": 42.0061
+  }
+}

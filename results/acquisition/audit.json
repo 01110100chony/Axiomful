@@ -1,0 +1,58 @@
+{
+  "inputs": {
+    "PROTOCOL.md": "eaf2109ace5a327db3941a535c9adda7996309fdf8a6510a6da62424f9d09cb4",
+    "protocol.json": "4337c19e9cd80b129b340545e5d0393f7851333768e8eeaef5f852c116059911"
+  },
+  "cells": {
+    "broad_below": {
+      "verified": 4200,
+      "failures": 0,
+      "records_sha256": "43fbe481f142db5426f5eeec25aef0b325d6c28ee97924ffb40b4019a04c5f3a",
+      "csv_sha256": "d22b9615909a127805cdbbf0ad0cd44e41772a0ba538c6cb89e8bafb3f795093"
+    },
+    "broad_above": {
+      "verified": 4200,
+      "failures": 0,
+      "records_sha256": "8d41325326ad127088c872c625f43c50cd9b69202834d060c314b946562c3a94",
+      "csv_sha256": "cec196ba778644b879efa2e16e9d7dd8007b1774ee10b9a1987206cf5857a461"
+    },
+    "narrow_below": {
+      "verified": 4200,
+      "failures": 0,
+      "records_sha256": "f20f946754aca4e1c7741c412d7b7ff0b52f3064b5de3c27b951cfc41573e061",
+      "csv_sha256": "f77923b37c48134288b95fc97c343013b599b374eb152202e4b8b6b688c659f5"
+    },
+    "narrow_above": {
+      "verified": 4200,
+      "failures": 0,
+      "records_sha256": "65dd7c0a34fc4a479965d0ecb0ca93bb5fa6467eb20884c3ed9ac24a222fa207",
+      "csv_sha256": "c62e183942d8530d465c0b893015c14d7b9d1281b6b1599a28aad3d95fd5ad8f"
+    },
+    "readout_below": {
+      "verified": 4200,
+      "failures": 0,
+      "records_sha256": "20fe67204ca088e8dcfa43ad9bad9963c8d29d7f37e2054de1d0119ad5fcf730",
+      "csv_sha256": "4037feaeff0cbcea249ce3048a1e49f1136b8cc0579014a147c60b730f28a8ab"
+    },
+    "readout_above": {
+      "verified": 4200,
+      "failures": 0,
+      "records_sha256": "f1818acd43ea748600a38fe434daf320e8e97526a66799e057dde658ecebc076",
+      "csv_sha256": "d2f5bd507d096e485f7456f7224b1c7cb9dd4dce4cda75fb1e434335980b49c1"
+    },
+    "reversed_below": {
+      "verified": 4200,
+      "failures": 0,
+      "records_sha256": "80e04d3924ef185131db9cb03016a19627a0cc33e9bb2780a1d0b6e9389fb4f4",
+      "csv_sha256": "92ac55123718e7e8e2fcf1850a77ee6bb77aa4da9087b08075a3409eb6e76dbb"
+    },
+    "reversed_above": {
+      "verified": 4200,
+      "failures": 0,
+      "records_sha256": "7674613accdd729c718e8490362e265a7d85d20fde287a1e272ec6af40b9a92b",
+      "csv_sha256": "08eac4b82b8effeb1438210761269ca53db5d77089b720f109527840a37d926e"
+    }
+  },
+  "verified": 33600,
+  "failures": 0
+}

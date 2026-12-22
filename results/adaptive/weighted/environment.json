@@ -1,0 +1,23 @@
+{
+  "python": "3.12.10",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "workers": 3,
+  "inputs": {
+    "WEIGHTED.md": "599b924ee612e0fb8e764af02c598a88c33f369ce70b04e98af3f04d97640fa2",
+    "weighted.json": "97a59fbbfb40152c211d546ac6bb4ff54d7c42611645199aadabac7b5d5db582"
+  },
+  "spawn_keys": {
+    "broad": [
+      0
+    ],
+    "reverse": [
+      1
+    ],
+    "expensive": [
+      2
+    ]
+  },
+  "elapsed_s": 99.13910059997579
+}

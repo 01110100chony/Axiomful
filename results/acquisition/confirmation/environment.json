@@ -1,0 +1,12 @@
+{
+  "inputs": {
+    "confirmation.json": "fe2cfd2bf3e86dfdb2688eb1a319984d672aba7859f0dad594528a82ee04e771",
+    "CONFIRMATION.md": "8a34c51f0f98025a4a1d6c292f2c30f008f995d34acbec5cb5ebfc2889a8b4c4"
+  },
+  "elapsed_s": 62.11246019997634,
+  "python": "3.12.10",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "workers": 4
+}

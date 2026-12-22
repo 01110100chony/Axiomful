@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="538" viewBox="0 0 1180 538" role="img" aria-labelledby="title desc">
+<title id="title">Gain in the proportion of resolved questions</title>
+<desc id="desc">Simultaneous 95% intervals for all prespecified comparisons. Each row includes the point estimate, limits and the lower bound required to pass.</desc>
+<rect width="1180" height="538" fill="#fbfaf6"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<text x="32" y="44" font-size="29" font-weight="700" fill="#203340" text-anchor="start">How often did the new policy resolve more questions?</text>
+<text x="32" y="76" font-size="18" font-weight="400" fill="#47606c" text-anchor="start">Paired gain in percentage points   /   400 trials per setting   /   simultaneous 95% intervals</text>
+<text x="32" y="120" font-size="15" font-weight="600" fill="#203340" text-anchor="start">Setting</text>
+<text x="170" y="120" font-size="15" font-weight="600" fill="#203340" text-anchor="start">Comparator</text>
+<text x="1144" y="120" font-size="15" font-weight="600" fill="#203340" text-anchor="end">Gain  [lower, upper]</text>
+<rect x="20" y="139" width="1140" height="97" fill="#f3f5f2"/>
+<rect x="20" y="243" width="1140" height="97" fill="#edf1ef"/>
+<rect x="20" y="347" width="1140" height="97" fill="#f3f5f2"/>
+<path d="M364 134 L364 449" stroke="#d0d9d8" stroke-width="1"/>
+<text x="364" y="120" font-size="15" font-weight="600" fill="#203340" text-anchor="middle">−5</text>
+<path d="M484 134 L484 449" stroke="#80959d" stroke-width="1.5"/>
+<text x="484" y="120" font-size="15" font-weight="600" fill="#203340" text-anchor="middle">0</text>
+<path d="M604 134 L604 449" stroke="#d0d9d8" stroke-width="1"/>
+<text x="604" y="120" font-size="15" font-weight="600" fill="#203340" text-anchor="middle">+5</text>
+<path d="M724 134 L724 449" stroke="#d0d9d8" stroke-width="1"/>
+<text x="724" y="120" font-size="15" font-weight="600" fill="#203340" text-anchor="middle">+10</text>
+<path d="M844 134 L844 449" stroke="#d0d9d8" stroke-width="1"/>
+<text x="844" y="120" font-size="15" font-weight="600" fill="#203340" text-anchor="middle">+15</text>
+<text x="32" y="168" font-size="17" font-weight="600" fill="#203340" text-anchor="start">4× price</text>
+<text x="170" y="168" font-size="16" font-weight="400" fill="#203340" text-anchor="start">Sensitivity</text>
+<path d="M624.5777927199999 162 L886.27284136 162" stroke="#086958" stroke-width="3"/>
+<path d="M624.5777927199999 156 L624.5777927199999 168" stroke="#086958" stroke-width="2"/>
+<path d="M886.27284136 156 L886.27284136 168" stroke="#086958" stroke-width="2"/>
+<path d="M604.0 149 L604.0 175" stroke="#b34e20" stroke-width="4"/>
+<circle cx="760.0" cy="162" r="6" fill="#086958"/>
+<text x="1144" y="168" font-size="16" font-weight="600" fill="#203340" text-anchor="end">+11.50  [+5.86, +16.76]</text>
+<text x="32" y="220" font-size="17" font-weight="600" fill="#203340" text-anchor="start">4× price</text>
+<text x="170" y="220" font-size="16" font-weight="400" fill="#203340" text-anchor="start">Fixed measure</text>
+<path d="M447.24168543999997 214 L520.75831456 214" stroke="#086958" stroke-width="3"/>
+<path d="M447.24168543999997 208 L447.24168543999997 220" stroke="#086958" stroke-width="2"/>
+<path d="M520.75831456 208 L520.75831456 220" stroke="#086958" stroke-width="2"/>
+<path d="M364.0 201 L364.0 227" stroke="#b34e20" stroke-width="4"/>
+<circle cx="484.0" cy="214" r="6" fill="#086958"/>
+<text x="1144" y="220" font-size="16" font-weight="600" fill="#203340" text-anchor="end">0.00  [−1.53, +1.53]</text>
+<text x="32" y="272" font-size="17" font-weight="600" fill="#203340" text-anchor="start">Original</text>
+<text x="170" y="272" font-size="16" font-weight="400" fill="#203340" text-anchor="start">Sensitivity</text>
+<path d="M447.24168543999997 266 L520.75831456 266" stroke="#086958" stroke-width="3"/>
+<path d="M447.24168543999997 260 L447.24168543999997 272" stroke="#086958" stroke-width="2"/>
+<path d="M520.75831456 260 L520.75831456 272" stroke="#086958" stroke-width="2"/>
+<path d="M364.0 253 L364.0 279" stroke="#b34e20" stroke-width="4"/>
+<circle cx="484.0" cy="266" r="6" fill="#086958"/>
+<text x="1144" y="272" font-size="16" font-weight="600" fill="#203340" text-anchor="end">0.00  [−1.53, +1.53]</text>
+<text x="32" y="324" font-size="17" font-weight="600" fill="#203340" text-anchor="start">Original</text>
+<text x="170" y="324" font-size="16" font-weight="400" fill="#203340" text-anchor="start">Fixed calibrate</text>
+<path d="M412.0846372 318 L519.27455056 318" stroke="#086958" stroke-width="3"/>
+<path d="M412.0846372 312 L412.0846372 324" stroke="#086958" stroke-width="2"/>
+<path d="M519.27455056 312 L519.27455056 324" stroke="#086958" stroke-width="2"/>
+<path d="M364.0 305 L364.0 331" stroke="#b34e20" stroke-width="4"/>
+<circle cx="466.0" cy="318" r="6" fill="#086958"/>
+<text x="1144" y="324" font-size="16" font-weight="600" fill="#203340" text-anchor="end">−0.75  [−3.00, +1.47]</text>
+<text x="32" y="376" font-size="17" font-weight="600" fill="#203340" text-anchor="start">Reversed</text>
+<text x="170" y="376" font-size="16" font-weight="400" fill="#203340" text-anchor="start">Sensitivity</text>
+<path d="M447.24168543999997 370 L520.75831456 370" stroke="#086958" stroke-width="3"/>
+<path d="M447.24168543999997 364 L447.24168543999997 376" stroke="#086958" stroke-width="2"/>
+<path d="M520.75831456 364 L520.75831456 376" stroke="#086958" stroke-width="2"/>
+<path d="M364.0 357 L364.0 383" stroke="#b34e20" stroke-width="4"/>
+<circle cx="484.0" cy="370" r="6" fill="#086958"/>
+<text x="1144" y="376" font-size="16" font-weight="600" fill="#203340" text-anchor="end">0.00  [−1.53, +1.53]</text>
+<text x="32" y="428" font-size="17" font-weight="600" fill="#203340" text-anchor="start">Reversed</text>
+<text x="170" y="428" font-size="16" font-weight="400" fill="#203340" text-anchor="start">Fixed measure</text>
+<path d="M433.9681888 422 L520.74580168 422" stroke="#086958" stroke-width="3"/>
+<path d="M433.9681888 416 L433.9681888 428" stroke="#086958" stroke-width="2"/>
+<path d="M520.74580168 416 L520.74580168 428" stroke="#086958" stroke-width="2"/>
+<path d="M364.0 409 L364.0 435" stroke="#b34e20" stroke-width="4"/>
+<circle cx="478.0" cy="422" r="6" fill="#086958"/>
+<text x="1144" y="428" font-size="16" font-weight="600" fill="#203340" text-anchor="end">−0.25  [−2.08, +1.53]</text>
+<path d="M35 474 L35 494" stroke="#b34e20" stroke-width="4"/>
+<text x="51" y="490" font-size="16" font-weight="600" fill="#203340" text-anchor="start">The lower endpoint must exceed the orange mark in each row.</text>
+<text x="32" y="519" font-size="15" font-weight="400" fill="#47606c" text-anchor="start">Positive values favor the resolution policy. All three settings use weighted protection for adaptive choices.</text>
+</g></svg>

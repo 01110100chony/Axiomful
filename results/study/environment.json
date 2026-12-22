@@ -1,0 +1,13 @@
+{
+  "python": "3.12.10",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "workers": 3,
+  "logical_cpus": 8,
+  "elapsed_s": 71.88922099996125,
+  "inputs": {
+    "protocol.json": "6e32ca0d4edd185f6972645f56d59b9b783c11f4dfaab9d45c42b0f444cecd52",
+    "PROTOCOL.md": "210cefff90f8eeca3d18ec1912489dc339196680f665e728f9290901223a5c5b"
+  }
+}
