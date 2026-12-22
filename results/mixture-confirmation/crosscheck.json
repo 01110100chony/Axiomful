@@ -1,0 +1,11 @@
+{
+  "matched": {
+    "low": 3000,
+    "high": 3000
+  },
+  "max_forecast_difference": 7.670410892319427e-13,
+  "outward_differences": [
+    3.052835761963024e-13,
+    8.140432772307804e-13
+  ]
+}

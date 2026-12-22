@@ -1,0 +1,123 @@
+{
+  "python": "3.12.10",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "workers": 5,
+  "inputs": {
+    "protocol.json": "ba1efad6bf222b62252b44da1a83885c29a8640fadee806dc4ee000d1b231369",
+    "PROTOCOL.md": "d39c751fbca13bf31ec8cb5e0687d859bb7016732eee85b066fccebde93ce4a7",
+    "confirmation.json": "1223cc16d13f74b3cfa2890f05f2c933ee17fbe9d3906e332da50d2f40b5b685",
+    "CONFIRMATION.md": "17fdb0ef941db06a9ec3dc78ee22a5cf26d80865a9c78456db45b8653a928884"
+  },
+  "cells": {
+    "size_1_00": {
+      "elapsed_s": 37.84897460002685,
+      "spawn_key": [
+        0
+      ]
+    },
+    "size_1_01": {
+      "elapsed_s": 38.196519699995406,
+      "spawn_key": [
+        1
+      ]
+    },
+    "size_1_02": {
+      "elapsed_s": 37.40976640000008,
+      "spawn_key": [
+        2
+      ]
+    },
+    "size_1_03": {
+      "elapsed_s": 37.64936199999647,
+      "spawn_key": [
+        3
+      ]
+    },
+    "size_1_04": {
+      "elapsed_s": 37.80263069999637,
+      "spawn_key": [
+        4
+      ]
+    },
+    "size_1_05": {
+      "elapsed_s": 26.302691699995194,
+      "spawn_key": [
+        5
+      ]
+    },
+    "size_2_00": {
+      "elapsed_s": 32.28827459999593,
+      "spawn_key": [
+        6
+      ]
+    },
+    "size_2_01": {
+      "elapsed_s": 30.451550900004804,
+      "spawn_key": [
+        7
+      ]
+    },
+    "size_2_02": {
+      "elapsed_s": 31.031965200032573,
+      "spawn_key": [
+        8
+      ]
+    },
+    "size_2_03": {
+      "elapsed_s": 31.130670299986377,
+      "spawn_key": [
+        9
+      ]
+    },
+    "size_2_04": {
+      "elapsed_s": 29.930766500008758,
+      "spawn_key": [
+        10
+      ]
+    },
+    "size_2_05": {
+      "elapsed_s": 24.200555800052825,
+      "spawn_key": [
+        11
+      ]
+    },
+    "size_3_00": {
+      "elapsed_s": 31.05299019999802,
+      "spawn_key": [
+        12
+      ]
+    },
+    "size_3_01": {
+      "elapsed_s": 31.32542820001254,
+      "spawn_key": [
+        13
+      ]
+    },
+    "size_3_02": {
+      "elapsed_s": 30.686463000020012,
+      "spawn_key": [
+        14
+      ]
+    },
+    "size_3_03": {
+      "elapsed_s": 30.820135899994057,
+      "spawn_key": [
+        15
+      ]
+    },
+    "size_3_04": {
+      "elapsed_s": 30.148380700033158,
+      "spawn_key": [
+        16
+      ]
+    },
+    "size_3_05": {
+      "elapsed_s": 24.793633399996907,
+      "spawn_key": [
+        17
+      ]
+    }
+  },
+  "elapsed_s": 128.01604479999514
+}

@@ -1,0 +1,250 @@
+{
+  "switches": {
+    "base": {
+      "all": {
+        "n": 4820,
+        "changed": 1110,
+        "patterns": {
+          "both": 59,
+          "neither": 1032,
+          "win": 14,
+          "loss": 5
+        }
+      },
+      "I": {
+        "n": 686,
+        "changed": 38,
+        "patterns": {
+          "neither": 33,
+          "win": 1,
+          "loss": 2,
+          "both": 2
+        }
+      },
+      "J": {
+        "n": 1171,
+        "changed": 287,
+        "patterns": {
+          "neither": 277,
+          "both": 6,
+          "loss": 2,
+          "win": 2
+        }
+      },
+      "K": {
+        "n": 1648,
+        "changed": 330,
+        "patterns": {
+          "neither": 285,
+          "both": 38,
+          "win": 6,
+          "loss": 1
+        }
+      },
+      "L": {
+        "n": 1315,
+        "changed": 455,
+        "patterns": {
+          "both": 13,
+          "win": 5,
+          "neither": 437
+        }
+      },
+      "margin_35": {
+        "n": 1546,
+        "changed": 509,
+        "patterns": {
+          "neither": 508,
+          "win": 1
+        }
+      },
+      "margin_50": {
+        "n": 1332,
+        "changed": 351,
+        "patterns": {
+          "neither": 346,
+          "loss": 2,
+          "both": 2,
+          "win": 1
+        }
+      },
+      "margin_65": {
+        "n": 992,
+        "changed": 153,
+        "patterns": {
+          "both": 4,
+          "neither": 145,
+          "win": 3,
+          "loss": 1
+        }
+      },
+      "margin_80": {
+        "n": 622,
+        "changed": 55,
+        "patterns": {
+          "win": 5,
+          "both": 19,
+          "neither": 29,
+          "loss": 2
+        }
+      },
+      "margin_95": {
+        "n": 251,
+        "changed": 27,
+        "patterns": {
+          "both": 19,
+          "win": 4,
+          "neither": 4
+        }
+      },
+      "margin_110": {
+        "n": 77,
+        "changed": 15,
+        "patterns": {
+          "both": 15
+        }
+      }
+    },
+    "triage": {
+      "all": {
+        "n": 4820,
+        "changed": 1013,
+        "patterns": {
+          "neither": 963,
+          "loss": 10,
+          "both": 32,
+          "win": 8
+        }
+      },
+      "I": {
+        "n": 686,
+        "changed": 152,
+        "patterns": {
+          "neither": 146,
+          "win": 1,
+          "loss": 3,
+          "both": 2
+        }
+      },
+      "J": {
+        "n": 1171,
+        "changed": 252,
+        "patterns": {
+          "neither": 250,
+          "loss": 2
+        }
+      },
+      "K": {
+        "n": 1648,
+        "changed": 218,
+        "patterns": {
+          "neither": 181,
+          "loss": 4,
+          "both": 28,
+          "win": 5
+        }
+      },
+      "L": {
+        "n": 1315,
+        "changed": 391,
+        "patterns": {
+          "neither": 386,
+          "win": 2,
+          "both": 2,
+          "loss": 1
+        }
+      },
+      "margin_35": {
+        "n": 1546,
+        "changed": 647,
+        "patterns": {
+          "neither": 646,
+          "win": 1
+        }
+      },
+      "margin_50": {
+        "n": 1332,
+        "changed": 227,
+        "patterns": {
+          "neither": 221,
+          "loss": 4,
+          "both": 2
+        }
+      },
+      "margin_65": {
+        "n": 992,
+        "changed": 82,
+        "patterns": {
+          "loss": 3,
+          "neither": 74,
+          "both": 3,
+          "win": 2
+        }
+      },
+      "margin_80": {
+        "n": 622,
+        "changed": 36,
+        "patterns": {
+          "both": 8,
+          "neither": 21,
+          "win": 4,
+          "loss": 3
+        }
+      },
+      "margin_95": {
+        "n": 251,
+        "changed": 14,
+        "patterns": {
+          "both": 12,
+          "neither": 1,
+          "win": 1
+        }
+      },
+      "margin_110": {
+        "n": 77,
+        "changed": 7,
+        "patterns": {
+          "both": 7
+        }
+      }
+    }
+  },
+  "outside_tolerance": [
+    {
+      "shard": "part_01",
+      "replica": 1,
+      "family": "L",
+      "true_masses": [
+        "75933/200000",
+        "52767/200000",
+        "143/2000",
+        "57/200"
+      ],
+      "point": {
+        "row": 3,
+        "masses": [
+          "5368772515/8823788844",
+          "0",
+          "177441439/2205947211",
+          "211173121/678752988"
+        ],
+        "leakage": "1743903072947/25412511870720",
+        "shift": "-1940965940939/76237535612160",
+        "residual": "191/8960",
+        "leakage_bounds": [
+          "5122056467677921093/100000000000000000000",
+          "2017224321367223107/12500000000000000000"
+        ],
+        "shift_bounds": [
+          "-15432207371948776313/300000000000000000000",
+          "5299194032420475283/100000000000000000000"
+        ],
+        "sign": "unresolved"
+      },
+      "true_shift": "-34749/10000000",
+      "mass_term": "-108667826329987/7353157370000000",
+      "response_term": "-549380105051/76237535612160"
+    }
+  ],
+  "shift_interval_midpoint_mae": 0.004638027601740953
+}

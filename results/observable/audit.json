@@ -1,0 +1,316 @@
+{
+  "inputs": {
+    "protocol.json": "2288445a8804a05d8eacd24be24b8577f88b0a0d908bbfd6be420d88fcb22198",
+    "PROTOCOL.md": "94c7563a8ec5c098dad464cee37e15c6e2dd375ca15b9c4b3d8f812c6ba2f587",
+    "model.json": "00a0a809161fa33d66d919a6a86f1a0afeb2d510a02c154814d77c8bf9afe8b0"
+  },
+  "cells": {
+    "part_00": {
+      "verified": 964,
+      "failures": 0,
+      "pending": 166,
+      "projections": 332,
+      "attempts": 0,
+      "terminals": 332,
+      "records_sha256": "e0530372cda9fce8992c22d022de5c0597215c6a275cafcdda84ebcf824125d5",
+      "verified_sha256": "6184cdd0d4120b9e2244c02246f57ce169ea6e54f27c8950ca5574b22b132174"
+    },
+    "part_01": {
+      "verified": 916,
+      "failures": 0,
+      "pending": 154,
+      "projections": 308,
+      "attempts": 0,
+      "terminals": 308,
+      "records_sha256": "34c71e17308bea2c304149788bedf783459312934a701cd112c2202207c0eef2",
+      "verified_sha256": "a4d79935e344dee85c320cc0bdd95c1afb68867c673423891aaf239e21036513"
+    },
+    "part_02": {
+      "verified": 964,
+      "failures": 0,
+      "pending": 166,
+      "projections": 332,
+      "attempts": 0,
+      "terminals": 332,
+      "records_sha256": "c798c06d511746b471da77605859650f462a7b925f24c7c7a1386a58740949cf",
+      "verified_sha256": "15427b19d55ed2d190b82c9a5bf5d4122eb28b8405c8aae1c4f708ef2d1e5772"
+    },
+    "part_03": {
+      "verified": 896,
+      "failures": 0,
+      "pending": 149,
+      "projections": 298,
+      "attempts": 0,
+      "terminals": 298,
+      "records_sha256": "32998b5a3284279399d7daf7f83d5b4305ddee7d0af867f0d221199b8bb77e81",
+      "verified_sha256": "88b5874c96be92aac55dc69521f83b29f512052724f0a4d10191abe235f1b0a7"
+    },
+    "part_04": {
+      "verified": 944,
+      "failures": 0,
+      "pending": 161,
+      "projections": 322,
+      "attempts": 0,
+      "terminals": 322,
+      "records_sha256": "2e7fb8140f906a65b6e6fda92b50fa1f1fa0cd0c56b86134bebe5600c10b285f",
+      "verified_sha256": "39eb8d03e3af5f4a24044da1eb0bbf29c4e3dd12b2fac66afecb4595966642b0"
+    },
+    "part_05": {
+      "verified": 940,
+      "failures": 0,
+      "pending": 160,
+      "projections": 320,
+      "attempts": 0,
+      "terminals": 320,
+      "records_sha256": "37732b830bcb8dc12128052b137c6a0a1e697b9af0019461899e5b7305b6b99b",
+      "verified_sha256": "b00876765872d08d1858480d80cc3a7402852c768c09c0ef6bbc5e30c76e10f8"
+    },
+    "part_06": {
+      "verified": 968,
+      "failures": 0,
+      "pending": 167,
+      "projections": 334,
+      "attempts": 0,
+      "terminals": 334,
+      "records_sha256": "244cab2594d8f1c8d2d695225d0f1e84e858d62715168155262cd785cbd714a5",
+      "verified_sha256": "c89c69679f8114713dc6f717136f5ba910e6fcda7d27a4d45d9147fec97e4cc4"
+    },
+    "part_07": {
+      "verified": 976,
+      "failures": 0,
+      "pending": 169,
+      "projections": 338,
+      "attempts": 0,
+      "terminals": 338,
+      "records_sha256": "d108a27757a9c40b6444dd6c6b5cdde438eaa764e8b0398f9522262d014c0319",
+      "verified_sha256": "3e187f69e24677f92a4c1348c41bb9a7ec074e211069dda5f5a38980f31cd7e9"
+    },
+    "part_08": {
+      "verified": 976,
+      "failures": 0,
+      "pending": 169,
+      "projections": 338,
+      "attempts": 0,
+      "terminals": 338,
+      "records_sha256": "9cca1f20ff7f572acc4960397e2e30c50c9f3b2712e14d4f850a605c19f41c20",
+      "verified_sha256": "9bfa4fb84789c1af54073627207ca7f0ed2958599a96ee42e23cfe6f1c75b2d4"
+    },
+    "part_09": {
+      "verified": 928,
+      "failures": 0,
+      "pending": 157,
+      "projections": 314,
+      "attempts": 0,
+      "terminals": 314,
+      "records_sha256": "e0d672b5c87c9ce6391e8f17c489ac9a5d454c5733190a92a6a43fc821673755",
+      "verified_sha256": "1ffd6fe434773f0ef2d5f42f0d3f27482f4a35cbab200d8596adcb6d056794d7"
+    },
+    "part_10": {
+      "verified": 920,
+      "failures": 0,
+      "pending": 155,
+      "projections": 310,
+      "attempts": 0,
+      "terminals": 310,
+      "records_sha256": "83eb0c3f5e18361f53e0aaed48f3de48ece34112218047aabaa973ac242e6ac5",
+      "verified_sha256": "c95a02cc3429076afc2487e6c503f17e3998c2b5900d779e0f9acd89e43c835d"
+    },
+    "part_11": {
+      "verified": 940,
+      "failures": 0,
+      "pending": 160,
+      "projections": 320,
+      "attempts": 0,
+      "terminals": 320,
+      "records_sha256": "14df366832234567808b5b67c23531e87fd7e1c5698f1e1e0367ffa5de189a2b",
+      "verified_sha256": "f6cad44fbee06031b010fe7fb60805a274281a60b26e81a08f573142bbf72723"
+    },
+    "part_12": {
+      "verified": 904,
+      "failures": 0,
+      "pending": 151,
+      "projections": 302,
+      "attempts": 0,
+      "terminals": 302,
+      "records_sha256": "24eb36c68bac06d697068053e7e46e126d2e77352edfd6d97fb2bcecf7735f24",
+      "verified_sha256": "c69e0e16e23ce21ab4519e700edf911218f13e3a0bf6101c68785da2d7610e1a"
+    },
+    "part_13": {
+      "verified": 984,
+      "failures": 0,
+      "pending": 171,
+      "projections": 342,
+      "attempts": 0,
+      "terminals": 342,
+      "records_sha256": "ab4970c55c9b7e3397652a1b98bb6fee20d2b9c01d6f049d5fa7507db60f5472",
+      "verified_sha256": "dccb8d18e26f220d6b656252de7af7e98d6e824d1fc513b9b0714042819de3a2"
+    },
+    "part_14": {
+      "verified": 876,
+      "failures": 0,
+      "pending": 144,
+      "projections": 288,
+      "attempts": 0,
+      "terminals": 288,
+      "records_sha256": "561f897acbe89249cb463919a5b96a27a01d52facb6b7002e9c17827162f5b56",
+      "verified_sha256": "22a53302862ecdd9eacc70548365dfffb5a510871c32c78a4b0d6d2442e41cc9"
+    },
+    "part_15": {
+      "verified": 1000,
+      "failures": 0,
+      "pending": 175,
+      "projections": 350,
+      "attempts": 0,
+      "terminals": 350,
+      "records_sha256": "4e49bf0379b51dfce728ec60a05b6625da1757a648c957b1ff60d627b271a340",
+      "verified_sha256": "a3c9880a4a63bb6c99e2ec9fcce35850d6f17f5f76c75e3075a75589ad22b0f3"
+    },
+    "part_16": {
+      "verified": 880,
+      "failures": 0,
+      "pending": 145,
+      "projections": 290,
+      "attempts": 0,
+      "terminals": 290,
+      "records_sha256": "d25f25af5fe7731507c943c532b3242d0e5a4672fe1660b04b06244a99c28db8",
+      "verified_sha256": "934413d5fd95e2ec871945d91f51ee06668061c7aff1a48fc5e5b62f59ab3eef"
+    },
+    "part_17": {
+      "verified": 944,
+      "failures": 0,
+      "pending": 161,
+      "projections": 322,
+      "attempts": 0,
+      "terminals": 322,
+      "records_sha256": "8ebc0a3fdc4816feefb7b4aa74dd54f1a75fd316d6fab7ddd1fcf3e8bbea9aa0",
+      "verified_sha256": "708be604b84998952ac4cc18c936c86b42c75b2d34024fbefbb34759d9de5fa6"
+    },
+    "part_18": {
+      "verified": 952,
+      "failures": 0,
+      "pending": 163,
+      "projections": 326,
+      "attempts": 0,
+      "terminals": 326,
+      "records_sha256": "b10d14333eecc61cc07485d2a64ebc5f4f9a69a5a95728888a163949a016fb07",
+      "verified_sha256": "685e5ae1ee96a10d9f81d70fb944e426f127a46388ecbbf2982d3ccbd5f2ec2c"
+    },
+    "part_19": {
+      "verified": 988,
+      "failures": 0,
+      "pending": 172,
+      "projections": 344,
+      "attempts": 0,
+      "terminals": 344,
+      "records_sha256": "a0f6af2c93cc68320c25b65491698e96b0c575f0058ed745a4a0b04919f22aca",
+      "verified_sha256": "230e9706395e55b849bbe29677da6d88619743cb8b707a26938ae84e6eff2227"
+    },
+    "part_20": {
+      "verified": 964,
+      "failures": 0,
+      "pending": 166,
+      "projections": 332,
+      "attempts": 0,
+      "terminals": 332,
+      "records_sha256": "87b8e72fcc57d89059e9720b247660c17905dd5aa5bdc0802d6dce8587284064",
+      "verified_sha256": "6a71c943c9db3bf8c90238e408f46857cd693dbe7e86ddca66ea37c8cc00c379"
+    },
+    "part_21": {
+      "verified": 932,
+      "failures": 0,
+      "pending": 158,
+      "projections": 316,
+      "attempts": 0,
+      "terminals": 316,
+      "records_sha256": "4e6f39c86c8bb14bcc0efdf1fe079d080c408e08c84d7e421fec946c2e878fce",
+      "verified_sha256": "a400e7ab88d1e6f0eb3788fe979dc9a1ffaefae098883fe95eb09188fe8dd22b"
+    },
+    "part_22": {
+      "verified": 948,
+      "failures": 0,
+      "pending": 162,
+      "projections": 324,
+      "attempts": 0,
+      "terminals": 324,
+      "records_sha256": "4344b678a15663d445c0b35cf12403bb85317861c2ae07937cea0dab8609c716",
+      "verified_sha256": "f33a47376543ca7181b4c0bed80db9ae97ac9ccd123ad0abfa451a0ec2c20c23"
+    },
+    "part_23": {
+      "verified": 956,
+      "failures": 0,
+      "pending": 164,
+      "projections": 328,
+      "attempts": 0,
+      "terminals": 328,
+      "records_sha256": "aa9bd0e9c7dc031ee32726224831b734b48f3c81fd76107a715d034086c1d2c8",
+      "verified_sha256": "e882e82c004da4e879795808e5c789b4ab5e04f1494471b66b2ae5f80eb83256"
+    },
+    "part_24": {
+      "verified": 940,
+      "failures": 0,
+      "pending": 160,
+      "projections": 320,
+      "attempts": 0,
+      "terminals": 320,
+      "records_sha256": "9a68e800826f6c52946fd5e1a3c6956a88fc23c1078e242d53d4bcceb27ba2dc",
+      "verified_sha256": "078dd45109230c11c92d4e330bf9fdec51e68955fe08496d452b8dde2531c50f"
+    },
+    "part_25": {
+      "verified": 884,
+      "failures": 0,
+      "pending": 146,
+      "projections": 292,
+      "attempts": 0,
+      "terminals": 292,
+      "records_sha256": "8f64b2f55b2d2d6359020274669c3fdb12785f48d099e269fbe68d6d3ed0d43b",
+      "verified_sha256": "e12624b4df3aad330b5c54fc9f33740372a73b06eaa26118121e4cfe2a6aeeb4"
+    },
+    "part_26": {
+      "verified": 932,
+      "failures": 0,
+      "pending": 158,
+      "projections": 316,
+      "attempts": 0,
+      "terminals": 316,
+      "records_sha256": "10825da123f2bb95b3cb1d7021b6d75710f9c877aabbea223c44eaef0b64d5c8",
+      "verified_sha256": "07bd751e6efe1cc6c7c7f2a35d2c0e90da9a19ff960e7205a033b60b81cfe95a"
+    },
+    "part_27": {
+      "verified": 936,
+      "failures": 0,
+      "pending": 159,
+      "projections": 318,
+      "attempts": 0,
+      "terminals": 318,
+      "records_sha256": "c86ba8c09a119dee0f8ac0d3f82f3712203eb2bb514761e83c9a8164b40f026b",
+      "verified_sha256": "dfaf6fb4b6bf71f7cdc13ebe0ecde8e5462768a1b983b410f401c69d0e4933ec"
+    },
+    "part_28": {
+      "verified": 956,
+      "failures": 0,
+      "pending": 164,
+      "projections": 328,
+      "attempts": 0,
+      "terminals": 328,
+      "records_sha256": "233886c7bd73275309ed460f579f84c2627168cecc03d50ddf240d666e655de0",
+      "verified_sha256": "aa0933b604afa43f698d42385fa2f04f82216f1c7aea51848a45c6d4cd2e7e06"
+    },
+    "part_29": {
+      "verified": 972,
+      "failures": 0,
+      "pending": 168,
+      "projections": 336,
+      "attempts": 0,
+      "terminals": 336,
+      "records_sha256": "f36d47f2172a41874315396bd3c05e085d98396e2701fe32f2d6e853b88567a4",
+      "verified_sha256": "24012f6aabb881448c6542fed8593df6fadcef1caa91de29c373180e191c4eb1"
+    }
+  },
+  "trials": 9000,
+  "verified": 28280,
+  "failures": 0,
+  "pending": 4820,
+  "projections": 9640,
+  "attempts": 0,
+  "terminals": 9640
+}

@@ -1,0 +1,2112 @@
+{
+  "E_low": {
+    "all": {
+      "n": 1045,
+      "best_realized": 992,
+      "arms": {
+        "weighted": {
+          "actions": {
+            "measure": 158,
+            "stop": 887
+          },
+          "correct": 981,
+          "regret": 11,
+          "inconclusive": 64,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1045,
+          "mean_width": 0.0759044978688832
+        },
+        "triage": {
+          "actions": {
+            "calibrate": 52,
+            "stop": 887,
+            "measure": 106
+          },
+          "correct": 985,
+          "regret": 7,
+          "inconclusive": 60,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1045,
+          "mean_width": 0.07610637564232726
+        },
+        "row": {
+          "actions": {
+            "measure": 123,
+            "stop": 887,
+            "calibrate": 35
+          },
+          "correct": 981,
+          "regret": 11,
+          "inconclusive": 64,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1045,
+          "mean_width": 0.0759727216919733
+        },
+        "full": {
+          "actions": {
+            "calibrate": 67,
+            "stop": 887,
+            "measure": 91
+          },
+          "correct": 975,
+          "regret": 17,
+          "inconclusive": 70,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1045,
+          "mean_width": 0.0760747723870418
+        },
+        "measure": {
+          "actions": {
+            "measure": 158,
+            "stop": 887
+          },
+          "correct": 981,
+          "regret": 11,
+          "inconclusive": 64,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1045,
+          "mean_width": 0.0759044978688832
+        },
+        "calibrate": {
+          "actions": {
+            "calibrate": 158,
+            "stop": 887
+          },
+          "correct": 961,
+          "regret": 31,
+          "inconclusive": 84,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1045,
+          "mean_width": 0.07652109354607055
+        }
+      },
+      "total_spend": 1703936,
+      "mean_spend": 1630.5607655502392
+    },
+    "pending": {
+      "n": 158,
+      "best_realized": 105,
+      "arms": {
+        "weighted": {
+          "actions": {
+            "measure": 158
+          },
+          "correct": 94,
+          "regret": 11,
+          "inconclusive": 64,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 158,
+          "mean_width": 0.06607685856354886
+        },
+        "triage": {
+          "actions": {
+            "calibrate": 52,
+            "measure": 106
+          },
+          "correct": 98,
+          "regret": 7,
+          "inconclusive": 60,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 158,
+          "mean_width": 0.06741206282461883
+        },
+        "row": {
+          "actions": {
+            "measure": 123,
+            "calibrate": 35
+          },
+          "correct": 94,
+          "regret": 11,
+          "inconclusive": 64,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 158,
+          "mean_width": 0.06652808574791065
+        },
+        "full": {
+          "actions": {
+            "calibrate": 67,
+            "measure": 91
+          },
+          "correct": 88,
+          "regret": 17,
+          "inconclusive": 70,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 158,
+          "mean_width": 0.06720304129440793
+        },
+        "measure": {
+          "actions": {
+            "measure": 158
+          },
+          "correct": 94,
+          "regret": 11,
+          "inconclusive": 64,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 158,
+          "mean_width": 0.06607685856354886
+        },
+        "calibrate": {
+          "actions": {
+            "calibrate": 158
+          },
+          "correct": 74,
+          "regret": 31,
+          "inconclusive": 84,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 158,
+          "mean_width": 0.07015497554241448
+        }
+      },
+      "total_spend": 1703936,
+      "mean_spend": 10784.405063291139
+    }
+  },
+  "E_equal": {
+    "all": {
+      "n": 1074,
+      "best_realized": 910,
+      "arms": {
+        "weighted": {
+          "actions": {
+            "stop": 807,
+            "measure": 257,
+            "calibrate": 10
+          },
+          "correct": 890,
+          "regret": 20,
+          "inconclusive": 184,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1074,
+          "mean_width": 0.0949097835509339
+        },
+        "triage": {
+          "actions": {
+            "stop": 807,
+            "measure": 211,
+            "calibrate": 56
+          },
+          "correct": 896,
+          "regret": 14,
+          "inconclusive": 178,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1074,
+          "mean_width": 0.09505041838492165
+        },
+        "row": {
+          "actions": {
+            "stop": 807,
+            "measure": 261,
+            "calibrate": 6
+          },
+          "correct": 891,
+          "regret": 19,
+          "inconclusive": 183,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1074,
+          "mean_width": 0.09491544613989947
+        },
+        "full": {
+          "actions": {
+            "stop": 807,
+            "measure": 255,
+            "calibrate": 12
+          },
+          "correct": 890,
+          "regret": 20,
+          "inconclusive": 184,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1074,
+          "mean_width": 0.09490831690618606
+        },
+        "measure": {
+          "actions": {
+            "stop": 807,
+            "measure": 267
+          },
+          "correct": 892,
+          "regret": 18,
+          "inconclusive": 182,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1074,
+          "mean_width": 0.09491835514040943
+        },
+        "calibrate": {
+          "actions": {
+            "stop": 807,
+            "calibrate": 267
+          },
+          "correct": 878,
+          "regret": 32,
+          "inconclusive": 196,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1074,
+          "mean_width": 0.0956244420765411
+        }
+      },
+      "total_spend": 2949120,
+      "mean_spend": 2745.921787709497
+    },
+    "pending": {
+      "n": 267,
+      "best_realized": 103,
+      "arms": {
+        "weighted": {
+          "actions": {
+            "measure": 257,
+            "calibrate": 10
+          },
+          "correct": 83,
+          "regret": 20,
+          "inconclusive": 184,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 267,
+          "mean_width": 0.08356577586826403
+        },
+        "triage": {
+          "actions": {
+            "measure": 211,
+            "calibrate": 56
+          },
+          "correct": 89,
+          "regret": 14,
+          "inconclusive": 178,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 267,
+          "mean_width": 0.08413147553756314
+        },
+        "row": {
+          "actions": {
+            "measure": 261,
+            "calibrate": 6
+          },
+          "correct": 84,
+          "regret": 19,
+          "inconclusive": 183,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 267,
+          "mean_width": 0.08358855347331663
+        },
+        "full": {
+          "actions": {
+            "measure": 255,
+            "calibrate": 12
+          },
+          "correct": 83,
+          "regret": 20,
+          "inconclusive": 184,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 267,
+          "mean_width": 0.0835598763309638
+        },
+        "measure": {
+          "actions": {
+            "measure": 267
+          },
+          "correct": 85,
+          "regret": 18,
+          "inconclusive": 182,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 267,
+          "mean_width": 0.08360025484615444
+        },
+        "calibrate": {
+          "actions": {
+            "calibrate": 267
+          },
+          "correct": 71,
+          "regret": 32,
+          "inconclusive": 196,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 267,
+          "mean_width": 0.08644046971284135
+        }
+      },
+      "total_spend": 2949120,
+      "mean_spend": 11045.393258426966
+    }
+  },
+  "E_high": {
+    "all": {
+      "n": 1065,
+      "best_realized": 832,
+      "arms": {
+        "weighted": {
+          "actions": {
+            "measure": 181,
+            "calibrate": 178,
+            "stop": 706
+          },
+          "correct": 809,
+          "regret": 23,
+          "inconclusive": 256,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1065,
+          "mean_width": 0.11039874567341106
+        },
+        "triage": {
+          "actions": {
+            "measure": 208,
+            "stop": 706,
+            "calibrate": 151
+          },
+          "correct": 810,
+          "regret": 22,
+          "inconclusive": 255,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1065,
+          "mean_width": 0.11050916680478573
+        },
+        "row": {
+          "actions": {
+            "measure": 355,
+            "stop": 706,
+            "calibrate": 4
+          },
+          "correct": 797,
+          "regret": 35,
+          "inconclusive": 268,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1065,
+          "mean_width": 0.11072417246693306
+        },
+        "full": {
+          "actions": {
+            "measure": 353,
+            "stop": 706,
+            "calibrate": 6
+          },
+          "correct": 795,
+          "regret": 37,
+          "inconclusive": 270,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1065,
+          "mean_width": 0.11071176149871412
+        },
+        "measure": {
+          "actions": {
+            "measure": 359,
+            "stop": 706
+          },
+          "correct": 796,
+          "regret": 36,
+          "inconclusive": 269,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1065,
+          "mean_width": 0.11074286348965112
+        },
+        "calibrate": {
+          "actions": {
+            "calibrate": 359,
+            "stop": 706
+          },
+          "correct": 807,
+          "regret": 25,
+          "inconclusive": 258,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1065,
+          "mean_width": 0.1108098146107899
+        }
+      },
+      "total_spend": 3645440,
+      "mean_spend": 3422.9483568075116
+    },
+    "pending": {
+      "n": 359,
+      "best_realized": 126,
+      "arms": {
+        "weighted": {
+          "actions": {
+            "measure": 181,
+            "calibrate": 178
+          },
+          "correct": 103,
+          "regret": 23,
+          "inconclusive": 256,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 359,
+          "mean_width": 0.09966761478509883
+        },
+        "triage": {
+          "actions": {
+            "measure": 208,
+            "calibrate": 151
+          },
+          "correct": 104,
+          "regret": 22,
+          "inconclusive": 255,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 359,
+          "mean_width": 0.09999518722218524
+        },
+        "row": {
+          "actions": {
+            "measure": 355,
+            "calibrate": 4
+          },
+          "correct": 91,
+          "regret": 35,
+          "inconclusive": 268,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 359,
+          "mean_width": 0.10063301738983686
+        },
+        "full": {
+          "actions": {
+            "measure": 353,
+            "calibrate": 6
+          },
+          "correct": 89,
+          "regret": 37,
+          "inconclusive": 270,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 359,
+          "mean_width": 0.10059619933648535
+        },
+        "measure": {
+          "actions": {
+            "measure": 359
+          },
+          "correct": 90,
+          "regret": 36,
+          "inconclusive": 269,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 359,
+          "mean_width": 0.1006884656884294
+        },
+        "calibrate": {
+          "actions": {
+            "calibrate": 359
+          },
+          "correct": 101,
+          "regret": 25,
+          "inconclusive": 258,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 359,
+          "mean_width": 0.100887081131362
+        }
+      },
+      "total_spend": 3645440,
+      "mean_spend": 10154.428969359331
+    }
+  },
+  "F_low": {
+    "all": {
+      "n": 1007,
+      "best_realized": 803,
+      "arms": {
+        "weighted": {
+          "actions": {
+            "measure": 212,
+            "calibrate": 86,
+            "stop": 709
+          },
+          "correct": 789,
+          "regret": 14,
+          "inconclusive": 218,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1007,
+          "mean_width": 0.10213250755273134
+        },
+        "triage": {
+          "actions": {
+            "measure": 247,
+            "stop": 709,
+            "calibrate": 51
+          },
+          "correct": 793,
+          "regret": 10,
+          "inconclusive": 214,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1007,
+          "mean_width": 0.10222247109942509
+        },
+        "row": {
+          "actions": {
+            "measure": 110,
+            "calibrate": 188,
+            "stop": 709
+          },
+          "correct": 780,
+          "regret": 23,
+          "inconclusive": 227,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1007,
+          "mean_width": 0.10234531369296423
+        },
+        "full": {
+          "actions": {
+            "measure": 90,
+            "calibrate": 208,
+            "stop": 709
+          },
+          "correct": 780,
+          "regret": 23,
+          "inconclusive": 227,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1007,
+          "mean_width": 0.10237507153826318
+        },
+        "measure": {
+          "actions": {
+            "measure": 298,
+            "stop": 709
+          },
+          "correct": 789,
+          "regret": 14,
+          "inconclusive": 218,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1007,
+          "mean_width": 0.10213355480234725
+        },
+        "calibrate": {
+          "actions": {
+            "calibrate": 298,
+            "stop": 709
+          },
+          "correct": 774,
+          "regret": 29,
+          "inconclusive": 233,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1007,
+          "mean_width": 0.10279822847065406
+        }
+      },
+      "total_spend": 3112960,
+      "mean_spend": 3091.3207547169814
+    },
+    "pending": {
+      "n": 298,
+      "best_realized": 94,
+      "arms": {
+        "weighted": {
+          "actions": {
+            "measure": 212,
+            "calibrate": 86
+          },
+          "correct": 80,
+          "regret": 14,
+          "inconclusive": 218,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 298,
+          "mean_width": 0.09333446753134518
+        },
+        "triage": {
+          "actions": {
+            "measure": 247,
+            "calibrate": 51
+          },
+          "correct": 84,
+          "regret": 10,
+          "inconclusive": 214,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 298,
+          "mean_width": 0.09363847186530687
+        },
+        "row": {
+          "actions": {
+            "measure": 110,
+            "calibrate": 188
+          },
+          "correct": 71,
+          "regret": 23,
+          "inconclusive": 227,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 298,
+          "mean_width": 0.09405358089783682
+        },
+        "full": {
+          "actions": {
+            "measure": 90,
+            "calibrate": 208
+          },
+          "correct": 71,
+          "regret": 23,
+          "inconclusive": 227,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 298,
+          "mean_width": 0.09415413844889735
+        },
+        "measure": {
+          "actions": {
+            "measure": 298
+          },
+          "correct": 80,
+          "regret": 14,
+          "inconclusive": 218,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 298,
+          "mean_width": 0.09333800639162436
+        },
+        "calibrate": {
+          "actions": {
+            "calibrate": 298
+          },
+          "correct": 65,
+          "regret": 29,
+          "inconclusive": 233,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 298,
+          "mean_width": 0.09558406808284908
+        }
+      },
+      "total_spend": 3112960,
+      "mean_spend": 10446.174496644295
+    }
+  },
+  "F_equal": {
+    "all": {
+      "n": 1067,
+      "best_realized": 740,
+      "arms": {
+        "weighted": {
+          "actions": {
+            "calibrate": 155,
+            "stop": 597,
+            "measure": 315
+          },
+          "correct": 718,
+          "regret": 22,
+          "inconclusive": 349,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1067,
+          "mean_width": 0.127812920968288
+        },
+        "triage": {
+          "actions": {
+            "measure": 381,
+            "stop": 597,
+            "calibrate": 89
+          },
+          "correct": 720,
+          "regret": 20,
+          "inconclusive": 347,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1067,
+          "mean_width": 0.12817931388772896
+        },
+        "row": {
+          "actions": {
+            "calibrate": 140,
+            "stop": 597,
+            "measure": 330
+          },
+          "correct": 719,
+          "regret": 21,
+          "inconclusive": 348,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1067,
+          "mean_width": 0.12780641418697036
+        },
+        "full": {
+          "actions": {
+            "calibrate": 155,
+            "stop": 597,
+            "measure": 315
+          },
+          "correct": 718,
+          "regret": 22,
+          "inconclusive": 349,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1067,
+          "mean_width": 0.127812920968288
+        },
+        "measure": {
+          "actions": {
+            "measure": 470,
+            "stop": 597
+          },
+          "correct": 720,
+          "regret": 20,
+          "inconclusive": 347,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1067,
+          "mean_width": 0.12805483263187115
+        },
+        "calibrate": {
+          "actions": {
+            "calibrate": 470,
+            "stop": 597
+          },
+          "correct": 697,
+          "regret": 43,
+          "inconclusive": 370,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1067,
+          "mean_width": 0.12880954742260867
+        }
+      },
+      "total_spend": 4714496,
+      "mean_spend": 4418.459231490159
+    },
+    "pending": {
+      "n": 470,
+      "best_realized": 143,
+      "arms": {
+        "weighted": {
+          "actions": {
+            "calibrate": 155,
+            "measure": 315
+          },
+          "correct": 121,
+          "regret": 22,
+          "inconclusive": 349,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 470,
+          "mean_width": 0.1170899698675341
+        },
+        "triage": {
+          "actions": {
+            "measure": 381,
+            "calibrate": 89
+          },
+          "correct": 123,
+          "regret": 20,
+          "inconclusive": 347,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 470,
+          "mean_width": 0.11792175975060538
+        },
+        "row": {
+          "actions": {
+            "calibrate": 140,
+            "measure": 330
+          },
+          "correct": 122,
+          "regret": 21,
+          "inconclusive": 348,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 470,
+          "mean_width": 0.11707519808952152
+        },
+        "full": {
+          "actions": {
+            "calibrate": 155,
+            "measure": 315
+          },
+          "correct": 121,
+          "regret": 22,
+          "inconclusive": 349,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 470,
+          "mean_width": 0.1170899698675341
+        },
+        "measure": {
+          "actions": {
+            "measure": 470
+          },
+          "correct": 123,
+          "regret": 20,
+          "inconclusive": 347,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 470,
+          "mean_width": 0.11763916081443458
+        },
+        "calibrate": {
+          "actions": {
+            "calibrate": 470
+          },
+          "correct": 100,
+          "regret": 43,
+          "inconclusive": 370,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 470,
+          "mean_width": 0.1193525239670238
+        }
+      },
+      "total_spend": 4714496,
+      "mean_spend": 10030.842553191489
+    }
+  },
+  "F_high": {
+    "all": {
+      "n": 1049,
+      "best_realized": 638,
+      "arms": {
+        "weighted": {
+          "actions": {
+            "stop": 474,
+            "measure": 211,
+            "calibrate": 364
+          },
+          "correct": 607,
+          "regret": 31,
+          "inconclusive": 442,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1049,
+          "mean_width": 0.14062765613071349
+        },
+        "triage": {
+          "actions": {
+            "stop": 474,
+            "measure": 255,
+            "calibrate": 320
+          },
+          "correct": 607,
+          "regret": 31,
+          "inconclusive": 442,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1049,
+          "mean_width": 0.1407112913010288
+        },
+        "row": {
+          "actions": {
+            "stop": 474,
+            "measure": 423,
+            "calibrate": 152
+          },
+          "correct": 600,
+          "regret": 38,
+          "inconclusive": 449,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1049,
+          "mean_width": 0.14112541775380932
+        },
+        "full": {
+          "actions": {
+            "stop": 474,
+            "measure": 371,
+            "calibrate": 204
+          },
+          "correct": 607,
+          "regret": 31,
+          "inconclusive": 442,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1049,
+          "mean_width": 0.14100143278589472
+        },
+        "measure": {
+          "actions": {
+            "stop": 474,
+            "measure": 575
+          },
+          "correct": 585,
+          "regret": 53,
+          "inconclusive": 464,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1049,
+          "mean_width": 0.14211781856464267
+        },
+        "calibrate": {
+          "actions": {
+            "stop": 474,
+            "calibrate": 575
+          },
+          "correct": 604,
+          "regret": 34,
+          "inconclusive": 445,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1049,
+          "mean_width": 0.14106375187396766
+        }
+      },
+      "total_spend": 5967872,
+      "mean_spend": 5689.105815061964
+    },
+    "pending": {
+      "n": 575,
+      "best_realized": 164,
+      "arms": {
+        "weighted": {
+          "actions": {
+            "measure": 211,
+            "calibrate": 364
+          },
+          "correct": 133,
+          "regret": 31,
+          "inconclusive": 442,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 575,
+          "mean_width": 0.13067915098666122
+        },
+        "triage": {
+          "actions": {
+            "measure": 255,
+            "calibrate": 320
+          },
+          "correct": 133,
+          "regret": 31,
+          "inconclusive": 442,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 575,
+          "mean_width": 0.13083173062781034
+        },
+        "row": {
+          "actions": {
+            "measure": 423,
+            "calibrate": 152
+          },
+          "correct": 126,
+          "regret": 38,
+          "inconclusive": 449,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 575,
+          "mean_width": 0.13158724132166555
+        },
+        "full": {
+          "actions": {
+            "measure": 371,
+            "calibrate": 204
+          },
+          "correct": 133,
+          "regret": 31,
+          "inconclusive": 442,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 575,
+          "mean_width": 0.1313610496149831
+        },
+        "measure": {
+          "actions": {
+            "measure": 575
+          },
+          "correct": 111,
+          "regret": 53,
+          "inconclusive": 464,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 575,
+          "mean_width": 0.13339772558351637
+        },
+        "calibrate": {
+          "actions": {
+            "calibrate": 575
+          },
+          "correct": 130,
+          "regret": 34,
+          "inconclusive": 445,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 575,
+          "mean_width": 0.1314747413078327
+        }
+      },
+      "total_spend": 5967872,
+      "mean_spend": 10378.907826086957
+    }
+  },
+  "G_low": {
+    "all": {
+      "n": 1103,
+      "best_realized": 778,
+      "arms": {
+        "weighted": {
+          "actions": {
+            "measure": 315,
+            "stop": 654,
+            "calibrate": 134
+          },
+          "correct": 749,
+          "regret": 29,
+          "inconclusive": 354,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1103,
+          "mean_width": 0.11894264906711702
+        },
+        "triage": {
+          "actions": {
+            "calibrate": 62,
+            "measure": 387,
+            "stop": 654
+          },
+          "correct": 765,
+          "regret": 13,
+          "inconclusive": 338,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1103,
+          "mean_width": 0.11904636183603053
+        },
+        "row": {
+          "actions": {
+            "calibrate": 273,
+            "stop": 654,
+            "measure": 176
+          },
+          "correct": 738,
+          "regret": 40,
+          "inconclusive": 365,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1103,
+          "mean_width": 0.11928521466449699
+        },
+        "full": {
+          "actions": {
+            "calibrate": 332,
+            "stop": 654,
+            "measure": 117
+          },
+          "correct": 743,
+          "regret": 35,
+          "inconclusive": 360,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1103,
+          "mean_width": 0.11948007660957982
+        },
+        "measure": {
+          "actions": {
+            "measure": 449,
+            "stop": 654
+          },
+          "correct": 752,
+          "regret": 26,
+          "inconclusive": 351,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1103,
+          "mean_width": 0.11887787914842711
+        },
+        "calibrate": {
+          "actions": {
+            "calibrate": 449,
+            "stop": 654
+          },
+          "correct": 738,
+          "regret": 40,
+          "inconclusive": 365,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1103,
+          "mean_width": 0.12006672548171596
+        }
+      },
+      "total_spend": 4345856,
+      "mean_spend": 3940.032638259293
+    },
+    "pending": {
+      "n": 449,
+      "best_realized": 124,
+      "arms": {
+        "weighted": {
+          "actions": {
+            "measure": 315,
+            "calibrate": 134
+          },
+          "correct": 95,
+          "regret": 29,
+          "inconclusive": 354,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 449,
+          "mean_width": 0.11175478456393753
+        },
+        "triage": {
+          "actions": {
+            "calibrate": 62,
+            "measure": 387
+          },
+          "correct": 111,
+          "regret": 13,
+          "inconclusive": 338,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 449,
+          "mean_width": 0.11200956225683639
+        },
+        "row": {
+          "actions": {
+            "calibrate": 273,
+            "measure": 176
+          },
+          "correct": 84,
+          "regret": 40,
+          "inconclusive": 365,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 449,
+          "mean_width": 0.1125963209868999
+        },
+        "full": {
+          "actions": {
+            "calibrate": 332,
+            "measure": 117
+          },
+          "correct": 89,
+          "regret": 35,
+          "inconclusive": 360,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 449,
+          "mean_width": 0.11307501302571137
+        },
+        "measure": {
+          "actions": {
+            "measure": 449
+          },
+          "correct": 98,
+          "regret": 26,
+          "inconclusive": 351,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 449,
+          "mean_width": 0.11159567271468368
+        },
+        "calibrate": {
+          "actions": {
+            "calibrate": 449
+          },
+          "correct": 84,
+          "regret": 40,
+          "inconclusive": 365,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 449,
+          "mean_width": 0.11451615713699459
+        }
+      },
+      "total_spend": 4345856,
+      "mean_spend": 9678.966592427618
+    }
+  },
+  "G_equal": {
+    "all": {
+      "n": 1051,
+      "best_realized": 561,
+      "arms": {
+        "weighted": {
+          "actions": {
+            "stop": 387,
+            "measure": 336,
+            "calibrate": 328
+          },
+          "correct": 533,
+          "regret": 28,
+          "inconclusive": 518,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1051,
+          "mean_width": 0.15569678198857065
+        },
+        "triage": {
+          "actions": {
+            "stop": 387,
+            "measure": 543,
+            "calibrate": 121
+          },
+          "correct": 543,
+          "regret": 18,
+          "inconclusive": 508,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1051,
+          "mean_width": 0.15642223896044422
+        },
+        "row": {
+          "actions": {
+            "stop": 387,
+            "measure": 396,
+            "calibrate": 268
+          },
+          "correct": 531,
+          "regret": 30,
+          "inconclusive": 520,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1051,
+          "mean_width": 0.15579454264319054
+        },
+        "full": {
+          "actions": {
+            "stop": 387,
+            "measure": 351,
+            "calibrate": 313
+          },
+          "correct": 533,
+          "regret": 28,
+          "inconclusive": 518,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1051,
+          "mean_width": 0.15570715775499583
+        },
+        "measure": {
+          "actions": {
+            "stop": 387,
+            "measure": 664
+          },
+          "correct": 531,
+          "regret": 30,
+          "inconclusive": 520,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1051,
+          "mean_width": 0.15656242939861803
+        },
+        "calibrate": {
+          "actions": {
+            "stop": 387,
+            "calibrate": 664
+          },
+          "correct": 515,
+          "regret": 46,
+          "inconclusive": 536,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1051,
+          "mean_width": 0.15692178870810586
+        }
+      },
+      "total_spend": 6922240,
+      "mean_spend": 6586.336822074215
+    },
+    "pending": {
+      "n": 664,
+      "best_realized": 174,
+      "arms": {
+        "weighted": {
+          "actions": {
+            "measure": 336,
+            "calibrate": 328
+          },
+          "correct": 146,
+          "regret": 28,
+          "inconclusive": 518,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 664,
+          "mean_width": 0.1467499691493024
+        },
+        "triage": {
+          "actions": {
+            "measure": 543,
+            "calibrate": 121
+          },
+          "correct": 156,
+          "regret": 18,
+          "inconclusive": 508,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 664,
+          "mean_width": 0.14789824516954203
+        },
+        "row": {
+          "actions": {
+            "measure": 396,
+            "calibrate": 268
+          },
+          "correct": 144,
+          "regret": 30,
+          "inconclusive": 520,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 664,
+          "mean_width": 0.14690470777581668
+        },
+        "full": {
+          "actions": {
+            "measure": 351,
+            "calibrate": 313
+          },
+          "correct": 146,
+          "regret": 28,
+          "inconclusive": 518,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 664,
+          "mean_width": 0.14676639223742413
+        },
+        "measure": {
+          "actions": {
+            "measure": 664
+          },
+          "correct": 144,
+          "regret": 30,
+          "inconclusive": 520,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 664,
+          "mean_width": 0.14812014298659124
+        },
+        "calibrate": {
+          "actions": {
+            "calibrate": 664
+          },
+          "correct": 128,
+          "regret": 46,
+          "inconclusive": 536,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 664,
+          "mean_width": 0.14868894815868716
+        }
+      },
+      "total_spend": 6922240,
+      "mean_spend": 10425.060240963856
+    }
+  },
+  "G_high": {
+    "all": {
+      "n": 1064,
+      "best_realized": 399,
+      "arms": {
+        "weighted": {
+          "actions": {
+            "calibrate": 547,
+            "stop": 212,
+            "measure": 305
+          },
+          "correct": 358,
+          "regret": 41,
+          "inconclusive": 706,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1064,
+          "mean_width": 0.1726134461280258
+        },
+        "triage": {
+          "actions": {
+            "calibrate": 469,
+            "stop": 212,
+            "measure": 383
+          },
+          "correct": 356,
+          "regret": 43,
+          "inconclusive": 708,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1064,
+          "mean_width": 0.1728509810052014
+        },
+        "row": {
+          "actions": {
+            "measure": 559,
+            "stop": 212,
+            "calibrate": 293
+          },
+          "correct": 363,
+          "regret": 36,
+          "inconclusive": 701,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1064,
+          "mean_width": 0.17349056286031367
+        },
+        "full": {
+          "actions": {
+            "measure": 544,
+            "stop": 212,
+            "calibrate": 308
+          },
+          "correct": 360,
+          "regret": 39,
+          "inconclusive": 704,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1064,
+          "mean_width": 0.1735388880397957
+        },
+        "measure": {
+          "actions": {
+            "measure": 852,
+            "stop": 212
+          },
+          "correct": 350,
+          "regret": 49,
+          "inconclusive": 714,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1064,
+          "mean_width": 0.1756042739544893
+        },
+        "calibrate": {
+          "actions": {
+            "calibrate": 852,
+            "stop": 212
+          },
+          "correct": 357,
+          "regret": 42,
+          "inconclusive": 707,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1064,
+          "mean_width": 0.1732452553469524
+        }
+      },
+      "total_spend": 8491008,
+      "mean_spend": 7980.270676691729
+    },
+    "pending": {
+      "n": 852,
+      "best_realized": 187,
+      "arms": {
+        "weighted": {
+          "actions": {
+            "calibrate": 547,
+            "measure": 305
+          },
+          "correct": 146,
+          "regret": 41,
+          "inconclusive": 706,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 852,
+          "mean_width": 0.1674961934549518
+        },
+        "triage": {
+          "actions": {
+            "calibrate": 469,
+            "measure": 383
+          },
+          "correct": 144,
+          "regret": 43,
+          "inconclusive": 708,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 852,
+          "mean_width": 0.16779283325461714
+        },
+        "row": {
+          "actions": {
+            "measure": 559,
+            "calibrate": 293
+          },
+          "correct": 151,
+          "regret": 36,
+          "inconclusive": 701,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 852,
+          "mean_width": 0.16859155989057892
+        },
+        "full": {
+          "actions": {
+            "measure": 544,
+            "calibrate": 308
+          },
+          "correct": 148,
+          "regret": 39,
+          "inconclusive": 704,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 852,
+          "mean_width": 0.16865190964523719
+        },
+        "measure": {
+          "actions": {
+            "measure": 852
+          },
+          "correct": 138,
+          "regret": 49,
+          "inconclusive": 714,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 852,
+          "mean_width": 0.1712312178767325
+        },
+        "calibrate": {
+          "actions": {
+            "calibrate": 852
+          },
+          "correct": 145,
+          "regret": 42,
+          "inconclusive": 707,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 852,
+          "mean_width": 0.16828521341849395
+        }
+      },
+      "total_spend": 8491008,
+      "mean_spend": 9965.971830985916
+    }
+  },
+  "H_low": {
+    "all": {
+      "n": 1052,
+      "best_realized": 691,
+      "arms": {
+        "weighted": {
+          "actions": {
+            "stop": 578,
+            "calibrate": 246,
+            "measure": 228
+          },
+          "correct": 667,
+          "regret": 24,
+          "inconclusive": 385,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1052,
+          "mean_width": 0.12816143747812964
+        },
+        "triage": {
+          "actions": {
+            "stop": 578,
+            "calibrate": 71,
+            "measure": 403
+          },
+          "correct": 674,
+          "regret": 17,
+          "inconclusive": 378,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1052,
+          "mean_width": 0.12824688675123863
+        },
+        "row": {
+          "actions": {
+            "stop": 578,
+            "calibrate": 348,
+            "measure": 126
+          },
+          "correct": 664,
+          "regret": 27,
+          "inconclusive": 388,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1052,
+          "mean_width": 0.12837962211371284
+        },
+        "full": {
+          "actions": {
+            "stop": 578,
+            "calibrate": 362,
+            "measure": 112
+          },
+          "correct": 664,
+          "regret": 27,
+          "inconclusive": 388,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1052,
+          "mean_width": 0.12844414006237823
+        },
+        "measure": {
+          "actions": {
+            "stop": 578,
+            "measure": 474
+          },
+          "correct": 670,
+          "regret": 21,
+          "inconclusive": 382,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1052,
+          "mean_width": 0.12828497055832405
+        },
+        "calibrate": {
+          "actions": {
+            "stop": 578,
+            "calibrate": 474
+          },
+          "correct": 652,
+          "regret": 39,
+          "inconclusive": 400,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1052,
+          "mean_width": 0.1289730317612046
+        }
+      },
+      "total_spend": 4706304,
+      "mean_spend": 4473.6730038022815
+    },
+    "pending": {
+      "n": 474,
+      "best_realized": 113,
+      "arms": {
+        "weighted": {
+          "actions": {
+            "calibrate": 246,
+            "measure": 228
+          },
+          "correct": 89,
+          "regret": 24,
+          "inconclusive": 385,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 474,
+          "mean_width": 0.12061936701971017
+        },
+        "triage": {
+          "actions": {
+            "calibrate": 71,
+            "measure": 403
+          },
+          "correct": 96,
+          "regret": 17,
+          "inconclusive": 378,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 474,
+          "mean_width": 0.12080901392964827
+        },
+        "row": {
+          "actions": {
+            "calibrate": 348,
+            "measure": 126
+          },
+          "correct": 86,
+          "regret": 27,
+          "inconclusive": 388,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 474,
+          "mean_width": 0.12110360802526615
+        },
+        "full": {
+          "actions": {
+            "calibrate": 362,
+            "measure": 112
+          },
+          "correct": 86,
+          "regret": 27,
+          "inconclusive": 388,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 474,
+          "mean_width": 0.12124679975943484
+        },
+        "measure": {
+          "actions": {
+            "measure": 474
+          },
+          "correct": 92,
+          "regret": 21,
+          "inconclusive": 382,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 474,
+          "mean_width": 0.12089353748461418
+        },
+        "calibrate": {
+          "actions": {
+            "calibrate": 474
+          },
+          "correct": 74,
+          "regret": 39,
+          "inconclusive": 400,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 474,
+          "mean_width": 0.12242062690535327
+        }
+      },
+      "total_spend": 4706304,
+      "mean_spend": 9928.911392405063
+    }
+  },
+  "H_equal": {
+    "all": {
+      "n": 1007,
+      "best_realized": 498,
+      "arms": {
+        "weighted": {
+          "actions": {
+            "calibrate": 367,
+            "measure": 323,
+            "stop": 317
+          },
+          "correct": 468,
+          "regret": 30,
+          "inconclusive": 539,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1007,
+          "mean_width": 0.1608388415608866
+        },
+        "triage": {
+          "actions": {
+            "measure": 546,
+            "calibrate": 144,
+            "stop": 317
+          },
+          "correct": 472,
+          "regret": 26,
+          "inconclusive": 535,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1007,
+          "mean_width": 0.16162267875738023
+        },
+        "row": {
+          "actions": {
+            "calibrate": 333,
+            "measure": 357,
+            "stop": 317
+          },
+          "correct": 469,
+          "regret": 29,
+          "inconclusive": 538,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1007,
+          "mean_width": 0.16085200394576182
+        },
+        "full": {
+          "actions": {
+            "calibrate": 366,
+            "measure": 324,
+            "stop": 317
+          },
+          "correct": 468,
+          "regret": 30,
+          "inconclusive": 539,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1007,
+          "mean_width": 0.1608402543916095
+        },
+        "measure": {
+          "actions": {
+            "measure": 690,
+            "stop": 317
+          },
+          "correct": 468,
+          "regret": 30,
+          "inconclusive": 539,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1007,
+          "mean_width": 0.16192272492196583
+        },
+        "calibrate": {
+          "actions": {
+            "calibrate": 690,
+            "stop": 317
+          },
+          "correct": 449,
+          "regret": 49,
+          "inconclusive": 558,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1007,
+          "mean_width": 0.16218867911759613
+        }
+      },
+      "total_spend": 7188480,
+      "mean_spend": 7138.510427010923
+    },
+    "pending": {
+      "n": 690,
+      "best_realized": 181,
+      "arms": {
+        "weighted": {
+          "actions": {
+            "calibrate": 367,
+            "measure": 323
+          },
+          "correct": 151,
+          "regret": 30,
+          "inconclusive": 539,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 690,
+          "mean_width": 0.1527429371587891
+        },
+        "triage": {
+          "actions": {
+            "measure": 546,
+            "calibrate": 144
+          },
+          "correct": 155,
+          "regret": 26,
+          "inconclusive": 535,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 690,
+          "mean_width": 0.15388688506729503
+        },
+        "row": {
+          "actions": {
+            "calibrate": 333,
+            "measure": 357
+          },
+          "correct": 152,
+          "regret": 29,
+          "inconclusive": 538,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 690,
+          "mean_width": 0.15276214661033888
+        },
+        "full": {
+          "actions": {
+            "calibrate": 366,
+            "measure": 324
+          },
+          "correct": 151,
+          "regret": 30,
+          "inconclusive": 539,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 690,
+          "mean_width": 0.15274499907261224
+        },
+        "measure": {
+          "actions": {
+            "measure": 690
+          },
+          "correct": 151,
+          "regret": 30,
+          "inconclusive": 539,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 690,
+          "mean_width": 0.15432477852778442
+        },
+        "calibrate": {
+          "actions": {
+            "calibrate": 690
+          },
+          "correct": 132,
+          "regret": 49,
+          "inconclusive": 558,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 690,
+          "mean_width": 0.15471291747705931
+        }
+      },
+      "total_spend": 7188480,
+      "mean_spend": 10418.08695652174
+    }
+  },
+  "H_high": {
+    "all": {
+      "n": 1016,
+      "best_realized": 405,
+      "arms": {
+        "weighted": {
+          "actions": {
+            "stop": 221,
+            "calibrate": 512,
+            "measure": 283
+          },
+          "correct": 360,
+          "regret": 45,
+          "inconclusive": 656,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1016,
+          "mean_width": 0.17450893528754452
+        },
+        "triage": {
+          "actions": {
+            "stop": 221,
+            "calibrate": 441,
+            "measure": 354
+          },
+          "correct": 361,
+          "regret": 44,
+          "inconclusive": 655,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1016,
+          "mean_width": 0.17470811244164733
+        },
+        "row": {
+          "actions": {
+            "stop": 221,
+            "calibrate": 290,
+            "measure": 505
+          },
+          "correct": 366,
+          "regret": 39,
+          "inconclusive": 650,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1016,
+          "mean_width": 0.17523595167027176
+        },
+        "full": {
+          "actions": {
+            "stop": 221,
+            "calibrate": 371,
+            "measure": 424
+          },
+          "correct": 363,
+          "regret": 42,
+          "inconclusive": 653,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1016,
+          "mean_width": 0.17469691119480496
+        },
+        "measure": {
+          "actions": {
+            "stop": 221,
+            "measure": 795
+          },
+          "correct": 358,
+          "regret": 47,
+          "inconclusive": 658,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1016,
+          "mean_width": 0.17757144679914783
+        },
+        "calibrate": {
+          "actions": {
+            "stop": 221,
+            "calibrate": 795
+          },
+          "correct": 361,
+          "regret": 44,
+          "inconclusive": 655,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 1016,
+          "mean_width": 0.17513665246712581
+        }
+      },
+      "total_spend": 8232960,
+      "mean_spend": 8103.307086614173
+    },
+    "pending": {
+      "n": 795,
+      "best_realized": 184,
+      "arms": {
+        "weighted": {
+          "actions": {
+            "calibrate": 512,
+            "measure": 283
+          },
+          "correct": 139,
+          "regret": 45,
+          "inconclusive": 656,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 795,
+          "mean_width": 0.16841252984022637
+        },
+        "triage": {
+          "actions": {
+            "calibrate": 441,
+            "measure": 354
+          },
+          "correct": 140,
+          "regret": 44,
+          "inconclusive": 655,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 795,
+          "mean_width": 0.16866707573779674
+        },
+        "row": {
+          "actions": {
+            "calibrate": 290,
+            "measure": 505
+          },
+          "correct": 145,
+          "regret": 39,
+          "inconclusive": 650,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 795,
+          "mean_width": 0.16934164763249157
+        },
+        "full": {
+          "actions": {
+            "calibrate": 371,
+            "measure": 424
+          },
+          "correct": 142,
+          "regret": 42,
+          "inconclusive": 653,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 795,
+          "mean_width": 0.16865276068522836
+        },
+        "measure": {
+          "actions": {
+            "measure": 795
+          },
+          "correct": 137,
+          "regret": 47,
+          "inconclusive": 658,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 795,
+          "mean_width": 0.172326381029898
+        },
+        "calibrate": {
+          "actions": {
+            "calibrate": 795
+          },
+          "correct": 140,
+          "regret": 44,
+          "inconclusive": 655,
+          "wrong": 0,
+          "failed": 0,
+          "covered": 795,
+          "mean_width": 0.1692147444999177
+        }
+      },
+      "total_spend": 8232960,
+      "mean_spend": 10355.924528301886
+    }
+  }
+}

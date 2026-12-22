@@ -1,0 +1,21 @@
+{
+  "matched": 9000,
+  "intervals": 12,
+  "totals": {
+    "boxes": 8789,
+    "both_covered": 9000,
+    "shift_accurate": 8999,
+    "augmented": 5619,
+    "base": 5610,
+    "triage": 5621,
+    "weighted": 5577,
+    "measure": 5419,
+    "calibrate": 5583
+  },
+  "max_outward_difference": 2.0577395343224225e-10,
+  "max_forecast_difference": 5.005995618034831e-13,
+  "ridge_errors": {
+    "base": 4.873896425339197e-13,
+    "augmented": 4.997183222776869e-13
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "python": "3.12.10",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "workers": 5,
+  "inputs": {
+    "protocol.json": "ccafa981feb1909a5e62a7458efbe73783213ce950762da9e61bb464234367d2",
+    "PROTOCOL.md": "0f0dd9847cdae0f39ab6c032eefcfd4408cae698601b38cedfc4168eefd9170c",
+    "confirmation.json": "f956b7c94e7909c5f3070c7082536c82aeb9861af73433a21274468c939981f2",
+    "CONFIRMATION.md": "344932ba32ab7aa71b172312a871d2f43643f308ee51df84e21641d172b86eda"
+  },
+  "cells": {
+    "mix_0_00": {
+      "elapsed_s": 21.168772400007583,
+      "spawn_key": [
+        0
+      ]
+    },
+    "mix_0_01": {
+      "elapsed_s": 22.8116757000098,
+      "spawn_key": [
+        1
+      ]
+    },
+    "mix_0_02": {
+      "elapsed_s": 21.946683899965137,
+      "spawn_key": [
+        2
+      ]
+    },
+    "mix_0_03": {
+      "elapsed_s": 21.894439900002908,
+      "spawn_key": [
+        3
+      ]
+    },
+    "mix_0_04": {
+      "elapsed_s": 22.701449700049125,
+      "spawn_key": [
+        4
+      ]
+    },
+    "mix_0_05": {
+      "elapsed_s": 17.387384200002998,
+      "spawn_key": [
+        5
+      ]
+    },
+    "mix_0_06": {
+      "elapsed_s": 16.329465400020126,
+      "spawn_key": [
+        6
+      ]
+    },
+    "mix_0_07": {
+      "elapsed_s": 16.716752799984533,
+      "spawn_key": [
+        7
+      ]
+    },
+    "mix_0_08": {
+      "elapsed_s": 17.016207200009376,
+      "spawn_key": [
+        8
+      ]
+    },
+    "mix_0_09": {
+      "elapsed_s": 17.555694099981338,
+      "spawn_key": [
+        9
+      ]
+    },
+    "mix_2_00": {
+      "elapsed_s": 25.495671599986963,
+      "spawn_key": [
+        10
+      ]
+    },
+    "mix_2_01": {
+      "elapsed_s": 24.978938599990215,
+      "spawn_key": [
+        11
+      ]
+    },
+    "mix_2_02": {
+      "elapsed_s": 25.0822861000197,
+      "spawn_key": [
+        12
+      ]
+    },
+    "mix_2_03": {
+      "elapsed_s": 26.76398990000598,
+      "spawn_key": [
+        13
+      ]
+    },
+    "mix_2_04": {
+      "elapsed_s": 24.71162000001641,
+      "spawn_key": [
+        14
+      ]
+    },
+    "mix_2_05": {
+      "elapsed_s": 25.18448970001191,
+      "spawn_key": [
+        15
+      ]
+    },
+    "mix_2_06": {
+      "elapsed_s": 25.443954900023527,
+      "spawn_key": [
+        16
+      ]
+    },
+    "mix_2_07": {
+      "elapsed_s": 23.96191919996636,
+      "spawn_key": [
+        17
+      ]
+    },
+    "mix_2_08": {
+      "elapsed_s": 23.437658100039698,
+      "spawn_key": [
+        18
+      ]
+    },
+    "mix_2_09": {
+      "elapsed_s": 23.68492609995883,
+      "spawn_key": [
+        19
+      ]
+    }
+  },
+  "elapsed_s": 92.77964089997113
+}

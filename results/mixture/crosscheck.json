@@ -1,0 +1,45 @@
+{
+  "matched": 12600,
+  "intervals": 30,
+  "max_outward_difference": 8.107689519754047e-11,
+  "max_forecast_difference": 5.004330283497893e-13,
+  "paths": {
+    "weighted": {
+      "correct": 7929,
+      "covered": 12600,
+      "observed_boxes": 12262,
+      "spend": 61980672
+    },
+    "triage": {
+      "correct": 7982,
+      "covered": 12600,
+      "observed_boxes": 12267,
+      "spend": 61980672
+    },
+    "row": {
+      "correct": 7899,
+      "covered": 12600,
+      "observed_boxes": 12280,
+      "spend": 61980672
+    },
+    "full": {
+      "correct": 7896,
+      "covered": 12600,
+      "observed_boxes": 12278,
+      "spend": 61980672
+    },
+    "measure": {
+      "correct": 7892,
+      "covered": 12600,
+      "observed_boxes": 12292,
+      "spend": 61980672
+    },
+    "calibrate": {
+      "correct": 7793,
+      "covered": 12600,
+      "observed_boxes": 12241,
+      "spend": 61980672
+    }
+  },
+  "missed_targets": []
+}

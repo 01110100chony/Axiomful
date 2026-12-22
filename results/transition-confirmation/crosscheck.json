@@ -1,0 +1,41 @@
+{
+  "matched": 5400,
+  "intervals": 3,
+  "max_outward_difference": 6.10965167346933e-11,
+  "max_forecast_difference": 6.227705830685274e-13,
+  "missed_paths": [
+    {
+      "shard": "size_1_03",
+      "replica": 124,
+      "theta": "59/200",
+      "action": "calibrate",
+      "decision": "inconclusive",
+      "limits": [
+        "1093301152483829915062549527/4611686018427387904000000000",
+        "3382724667605443593723020497/11529215046068469760000000000"
+      ],
+      "initial_exclusions": [
+        {
+          "stream": "q",
+          "row": 0,
+          "true": "5897/20000",
+          "bounds": [
+            "509482191/2000000000",
+            "2852628747/10000000000"
+          ]
+        }
+      ],
+      "final_exclusions": [
+        {
+          "stream": "q",
+          "row": 0,
+          "true": "5897/20000",
+          "bounds": [
+            "509482191/2000000000",
+            "2852628747/10000000000"
+          ]
+        }
+      ]
+    }
+  ]
+}

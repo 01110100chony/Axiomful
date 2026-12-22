@@ -1,0 +1,540 @@
+{
+  "totals": {
+    "low": {
+      "total": 3000,
+      "n": 948,
+      "wins": 150,
+      "losses": 31,
+      "conditional": "119/948",
+      "unconditional": "119/3000"
+    },
+    "high": {
+      "total": 3000,
+      "n": 1804,
+      "wins": 156,
+      "losses": 139,
+      "conditional": "17/1804",
+      "unconditional": "17/3000"
+    }
+  },
+  "by_family": {
+    "cells": {
+      "low": {
+        "E": {
+          "total": 731,
+          "n": 92,
+          "wins": 33,
+          "losses": 4,
+          "conditional": "29/92",
+          "unconditional": "29/731"
+        },
+        "F": {
+          "total": 749,
+          "n": 210,
+          "wins": 30,
+          "losses": 7,
+          "conditional": "23/210",
+          "unconditional": "23/749"
+        },
+        "G": {
+          "total": 775,
+          "n": 308,
+          "wins": 54,
+          "losses": 9,
+          "conditional": "45/308",
+          "unconditional": "9/155"
+        },
+        "H": {
+          "total": 745,
+          "n": 338,
+          "wins": 33,
+          "losses": 11,
+          "conditional": "11/169",
+          "unconditional": "22/745"
+        }
+      },
+      "high": {
+        "E": {
+          "total": 784,
+          "n": 262,
+          "wins": 35,
+          "losses": 22,
+          "conditional": "13/262",
+          "unconditional": "13/784"
+        },
+        "F": {
+          "total": 723,
+          "n": 395,
+          "wins": 33,
+          "losses": 26,
+          "conditional": "7/395",
+          "unconditional": "7/723"
+        },
+        "G": {
+          "total": 726,
+          "n": 543,
+          "wins": 41,
+          "losses": 43,
+          "conditional": "-2/543",
+          "unconditional": "-1/363"
+        },
+        "H": {
+          "total": 767,
+          "n": 604,
+          "wins": 47,
+          "losses": 48,
+          "conditional": "-1/604",
+          "unconditional": "-1/767"
+        }
+      }
+    },
+    "within": "106273367496835503959/868670945426016244512",
+    "composition": "-5417263080612187799/868670945426016244512"
+  },
+  "by_margin": {
+    "cells": {
+      "low": {
+        "035": {
+          "total": 470,
+          "n": 426,
+          "wins": 41,
+          "losses": 8,
+          "conditional": "11/142",
+          "unconditional": "33/470"
+        },
+        "050": {
+          "total": 489,
+          "n": 319,
+          "wins": 69,
+          "losses": 20,
+          "conditional": "49/319",
+          "unconditional": "49/489"
+        },
+        "065": {
+          "total": 506,
+          "n": 151,
+          "wins": 35,
+          "losses": 3,
+          "conditional": "32/151",
+          "unconditional": "16/253"
+        },
+        "080": {
+          "total": 517,
+          "n": 47,
+          "wins": 5,
+          "losses": 0,
+          "conditional": "5/47",
+          "unconditional": "5/517"
+        },
+        "095": {
+          "total": 483,
+          "n": 5,
+          "wins": 0,
+          "losses": 0,
+          "conditional": "0",
+          "unconditional": "0"
+        },
+        "110": {
+          "total": 535,
+          "n": 0,
+          "wins": 0,
+          "losses": 0,
+          "conditional": null,
+          "unconditional": "0"
+        }
+      },
+      "high": {
+        "035": {
+          "total": 468,
+          "n": 467,
+          "wins": 8,
+          "losses": 6,
+          "conditional": "2/467",
+          "unconditional": "1/234"
+        },
+        "050": {
+          "total": 479,
+          "n": 457,
+          "wins": 35,
+          "losses": 26,
+          "conditional": "9/457",
+          "unconditional": "9/479"
+        },
+        "065": {
+          "total": 523,
+          "n": 399,
+          "wins": 41,
+          "losses": 48,
+          "conditional": "-1/57",
+          "unconditional": "-7/523"
+        },
+        "080": {
+          "total": 506,
+          "n": 276,
+          "wins": 58,
+          "losses": 29,
+          "conditional": "29/276",
+          "unconditional": "29/506"
+        },
+        "095": {
+          "total": 500,
+          "n": 152,
+          "wins": 11,
+          "losses": 26,
+          "conditional": "-15/152",
+          "unconditional": "-3/100"
+        },
+        "110": {
+          "total": 524,
+          "n": 53,
+          "wins": 3,
+          "losses": 4,
+          "conditional": "-1/53",
+          "unconditional": "-1/524"
+        }
+      }
+    },
+    "within": null,
+    "composition": null
+  },
+  "by_signed_margin": {
+    "cells": {
+      "low": {
+        "+035": {
+          "total": 245,
+          "n": 232,
+          "wins": 19,
+          "losses": 4,
+          "conditional": "15/232",
+          "unconditional": "3/49"
+        },
+        "+050": {
+          "total": 257,
+          "n": 195,
+          "wins": 20,
+          "losses": 13,
+          "conditional": "7/195",
+          "unconditional": "7/257"
+        },
+        "+065": {
+          "total": 250,
+          "n": 132,
+          "wins": 31,
+          "losses": 3,
+          "conditional": "7/33",
+          "unconditional": "14/125"
+        },
+        "+080": {
+          "total": 271,
+          "n": 47,
+          "wins": 5,
+          "losses": 0,
+          "conditional": "5/47",
+          "unconditional": "5/271"
+        },
+        "+095": {
+          "total": 248,
+          "n": 5,
+          "wins": 0,
+          "losses": 0,
+          "conditional": "0",
+          "unconditional": "0"
+        },
+        "+110": {
+          "total": 262,
+          "n": 0,
+          "wins": 0,
+          "losses": 0,
+          "conditional": null,
+          "unconditional": "0"
+        },
+        "-035": {
+          "total": 225,
+          "n": 194,
+          "wins": 22,
+          "losses": 4,
+          "conditional": "9/97",
+          "unconditional": "2/25"
+        },
+        "-050": {
+          "total": 232,
+          "n": 124,
+          "wins": 49,
+          "losses": 7,
+          "conditional": "21/62",
+          "unconditional": "21/116"
+        },
+        "-065": {
+          "total": 256,
+          "n": 19,
+          "wins": 4,
+          "losses": 0,
+          "conditional": "4/19",
+          "unconditional": "1/64"
+        },
+        "-080": {
+          "total": 246,
+          "n": 0,
+          "wins": 0,
+          "losses": 0,
+          "conditional": null,
+          "unconditional": "0"
+        },
+        "-095": {
+          "total": 235,
+          "n": 0,
+          "wins": 0,
+          "losses": 0,
+          "conditional": null,
+          "unconditional": "0"
+        },
+        "-110": {
+          "total": 273,
+          "n": 0,
+          "wins": 0,
+          "losses": 0,
+          "conditional": null,
+          "unconditional": "0"
+        }
+      },
+      "high": {
+        "+035": {
+          "total": 229,
+          "n": 228,
+          "wins": 3,
+          "losses": 3,
+          "conditional": "0",
+          "unconditional": "0"
+        },
+        "+050": {
+          "total": 247,
+          "n": 240,
+          "wins": 21,
+          "losses": 13,
+          "conditional": "1/30",
+          "unconditional": "8/247"
+        },
+        "+065": {
+          "total": 273,
+          "n": 209,
+          "wins": 25,
+          "losses": 29,
+          "conditional": "-4/209",
+          "unconditional": "-4/273"
+        },
+        "+080": {
+          "total": 266,
+          "n": 142,
+          "wins": 23,
+          "losses": 16,
+          "conditional": "7/142",
+          "unconditional": "1/38"
+        },
+        "+095": {
+          "total": 244,
+          "n": 83,
+          "wins": 6,
+          "losses": 13,
+          "conditional": "-7/83",
+          "unconditional": "-7/244"
+        },
+        "+110": {
+          "total": 266,
+          "n": 24,
+          "wins": 1,
+          "losses": 1,
+          "conditional": "0",
+          "unconditional": "0"
+        },
+        "-035": {
+          "total": 239,
+          "n": 239,
+          "wins": 5,
+          "losses": 3,
+          "conditional": "2/239",
+          "unconditional": "2/239"
+        },
+        "-050": {
+          "total": 232,
+          "n": 217,
+          "wins": 14,
+          "losses": 13,
+          "conditional": "1/217",
+          "unconditional": "1/232"
+        },
+        "-065": {
+          "total": 250,
+          "n": 190,
+          "wins": 16,
+          "losses": 19,
+          "conditional": "-3/190",
+          "unconditional": "-3/250"
+        },
+        "-080": {
+          "total": 240,
+          "n": 134,
+          "wins": 35,
+          "losses": 13,
+          "conditional": "11/67",
+          "unconditional": "11/120"
+        },
+        "-095": {
+          "total": 256,
+          "n": 69,
+          "wins": 5,
+          "losses": 13,
+          "conditional": "-8/69",
+          "unconditional": "-1/32"
+        },
+        "-110": {
+          "total": 258,
+          "n": 29,
+          "wins": 2,
+          "losses": 3,
+          "conditional": "-1/29",
+          "unconditional": "-1/258"
+        }
+      }
+    },
+    "within": null,
+    "composition": null
+  },
+  "by_family_and_side": {
+    "cells": {
+      "low": {
+        "E+": {
+          "total": 381,
+          "n": 57,
+          "wins": 18,
+          "losses": 3,
+          "conditional": "5/19",
+          "unconditional": "5/127"
+        },
+        "E-": {
+          "total": 350,
+          "n": 35,
+          "wins": 15,
+          "losses": 1,
+          "conditional": "2/5",
+          "unconditional": "1/25"
+        },
+        "F+": {
+          "total": 386,
+          "n": 137,
+          "wins": 18,
+          "losses": 6,
+          "conditional": "12/137",
+          "unconditional": "6/193"
+        },
+        "F-": {
+          "total": 363,
+          "n": 73,
+          "wins": 12,
+          "losses": 1,
+          "conditional": "11/73",
+          "unconditional": "1/33"
+        },
+        "G+": {
+          "total": 376,
+          "n": 196,
+          "wins": 23,
+          "losses": 7,
+          "conditional": "4/49",
+          "unconditional": "2/47"
+        },
+        "G-": {
+          "total": 399,
+          "n": 112,
+          "wins": 31,
+          "losses": 2,
+          "conditional": "29/112",
+          "unconditional": "29/399"
+        },
+        "H+": {
+          "total": 390,
+          "n": 221,
+          "wins": 16,
+          "losses": 4,
+          "conditional": "12/221",
+          "unconditional": "2/65"
+        },
+        "H-": {
+          "total": 355,
+          "n": 117,
+          "wins": 17,
+          "losses": 7,
+          "conditional": "10/117",
+          "unconditional": "2/71"
+        }
+      },
+      "high": {
+        "E+": {
+          "total": 401,
+          "n": 129,
+          "wins": 18,
+          "losses": 13,
+          "conditional": "5/129",
+          "unconditional": "5/401"
+        },
+        "E-": {
+          "total": 383,
+          "n": 133,
+          "wins": 17,
+          "losses": 9,
+          "conditional": "8/133",
+          "unconditional": "8/383"
+        },
+        "F+": {
+          "total": 354,
+          "n": 206,
+          "wins": 22,
+          "losses": 13,
+          "conditional": "9/206",
+          "unconditional": "3/118"
+        },
+        "F-": {
+          "total": 369,
+          "n": 189,
+          "wins": 11,
+          "losses": 13,
+          "conditional": "-2/189",
+          "unconditional": "-2/369"
+        },
+        "G+": {
+          "total": 372,
+          "n": 279,
+          "wins": 16,
+          "losses": 24,
+          "conditional": "-8/279",
+          "unconditional": "-2/93"
+        },
+        "G-": {
+          "total": 354,
+          "n": 264,
+          "wins": 25,
+          "losses": 19,
+          "conditional": "1/44",
+          "unconditional": "1/59"
+        },
+        "H+": {
+          "total": 398,
+          "n": 312,
+          "wins": 23,
+          "losses": 25,
+          "conditional": "-1/156",
+          "unconditional": "-1/199"
+        },
+        "H-": {
+          "total": 369,
+          "n": 292,
+          "wins": 24,
+          "losses": 23,
+          "conditional": "1/292",
+          "unconditional": "1/369"
+        }
+      }
+    },
+    "within": "8421139563497902266407/65227599372270455200080",
+    "composition": "-847959399306968392007/65227599372270455200080"
+  }
+}
