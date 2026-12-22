@@ -80,6 +80,16 @@ def test_incompatible_and_full_cap_paths(tmp_path):
     assert report["decision"] == "inconclusive" and report["interval"] is None
 
 
+def test_missing_mask_directory_leaves_private_path_unused(tmp_path):
+    plan, view = tmp_path / "plan.csv", tmp_path / "new" / "view.csv"
+    with pytest.raises(ValueError, match="directories"):
+        schedule(plan, view)
+    assert not plan.exists() and not view.exists()
+    view.parent.mkdir()
+    schedule(plan, view)
+    assert plan.stat().st_size and view.stat().st_size
+
+
 def test_production_schedule_and_mask(tmp_path):
     plan, view = (tmp_path / name for name in ("plan.csv", "view.csv"))
     schedule(plan, view)

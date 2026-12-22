@@ -31,6 +31,9 @@ def schedule(plan, view):
     if plan.resolve() == view.resolve() or plan.exists() or view.exists():
         raise ValueError("use two distinct unused paths")
 
+    if not (plan.parent.is_dir() and view.parent.is_dir()):
+        raise ValueError("create both destination directories before scheduling")
+
     # On Windows, the private destination must already have a restricted directory ACL.
     with (
         open(

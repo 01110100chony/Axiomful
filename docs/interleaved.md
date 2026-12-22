@@ -19,6 +19,8 @@ The fixed interleaved design spends 5,120 events on source measurements and dela
 2. Commit the current route irrevocably before revealing the final intervention. For TC and TD, draw a fresh independent fair tag after commitment. The ordinary branch emits a fresh fair decoy independent of the tag. The control branch copies the tag with its role-specific fidelity. For P, force the control branch after revealing the intervention and use a fresh independent fair tag drawn after commitment. Preserve the committed route on TC and TD. Record every readout and every required tag. Use all scheduled events with a single final analysis.
 3. Establish a stationary independent response model across events given their precursors and protocol actions. Keep intervention choices, scheduled positions and tag signals hidden until the appropriate stage. The detector's routing and response law must be independent of its history. Under these premises the pre-intervention recognition probabilities satisfy $r_C=h_{TC}$ and $r_D=h_{TD}$. The positive-control match probability $s_P$ must satisfy $s_P \le s_C$ and $s_P \le s_D$ separately, where each $s_i$ is fidelity on the routed control branch. The source readouts must obey the [0.28 mixture model](calibrated-challenge.md#what-the-test-measures). These requirements supply the conditional binomial count marginals.
 
+The P count uses the marginal over independent, fair C/D precursor draws. If P fidelity differs by precursor, its marginal probability is their average. Conditioning on the realized precursor composition can give a Poisson-binomial law. The binomial guarantee in that case averages over precursor draws, and it still requires the fidelity ordering separately for each probe.
+
 An independent apparatus or trusted controller must support these premises. For example, it can isolate the plan, gate release on an irrevocable route latch and record stage order independently of the detector. CSV sequence markers establish the *recorded* order and SHA-256 binds the proof to exact input bytes. Causality, timestamp authenticity and detection of silent rerouting, early cues or fabrication require independent evidence. Use default verification when support is missing.
 
 ## Inference and report
@@ -61,7 +63,7 @@ python -I -S standalone/interleaved.py examples/interleaved/down/proof.json --pl
 python -I -S standalone/interleaved.py examples/interleaved/down/proof.json --plan examples/interleaved/down/plan.csv --observed examples/interleaved/down/observed.csv --assume-commitment
 ```
 
-To prepare a run and issue its proof, install the package and use fresh output paths. Replace the sample input paths with the completed run files. On POSIX the schedule creates the plan with owner-only permissions. On Windows, use a directory with an ACL restricted to the controller. Keep the plan separate from data made available to the detector.
+To prepare a run and issue its proof, install the package and create both destination directories first and use fresh output paths. Discard incomplete outputs after any I/O failure. Replace the sample input paths with the completed run files. On POSIX the schedule creates the plan with owner-only permissions. On Windows, use a directory with an ACL restricted to the controller. Keep the plan separate from data made available to the detector.
 
 ```sh
 python -m pip install -e .
