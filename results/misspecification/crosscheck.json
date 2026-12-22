@@ -1,0 +1,7 @@
+{
+  "subjects": 3000,
+  "first_parity": 3558,
+  "repeat_pairs": 598016,
+  "repeat_certificates": 40,
+  "max_inference_error": 1.509903313490213e-13
+}

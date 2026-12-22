@@ -1,0 +1,15 @@
+{
+  "matched": 7200,
+  "paired_repeats": 3482,
+  "intervals": 17,
+  "max_outward_difference": 9.929593605684239e-11,
+  "max_forecast_difference": 5.002664948960955e-13,
+  "correct": {
+    "gated": 4774,
+    "unrestricted": 4774,
+    "triage": 4770,
+    "augmented": 4769,
+    "measure": 4651,
+    "calibrate": 4746
+  }
+}

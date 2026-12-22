@@ -1,0 +1,117 @@
+{
+  "python": "3.12.10",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "workers": 5,
+  "inputs": {
+    "protocol.json": "88a1e96bf50e3c0d66a4d4dc1d6d52ce986c4419680c32d1e148d40a4065dc8a",
+    "PROTOCOL.md": "6d7f7e5f000483e3a4673e27869f2923e276da71d31b8c9c75a5800012c614f1",
+    "model.json": "8895c17891485084f286308a1d4ebbed11fb92c6b2b9c9922a11d6c0d1a76dfe",
+    "design.py": "e9386c840f95e084f2841af0f93cf1fa66cac462a20252d347f9a4eb19fc50cf",
+    "fit.py": "892d64d21ad094a72ac2366c951b5d0d159938133dc374cd45272b8dbc0f1026",
+    "simulate.py": "3e69c1ac3a6f1da3e7df7ec5c93fec086f0ea21a43e3a355dde7bca183f237b3",
+    "../winner/model.json": "8a0a3c87700be5c7e8dd47909ea9071ac9285e4c3f15ed863f8ee23a50683573",
+    "../winner/design.py": "5ecc02c8e69ea7a03ddb54e41a58d2f9bf1e7cfe8452aaca9ef5f3bd2b43fa0b",
+    "../winner/protocol.json": "a1c2d829b486b00641b6337cf438905b0011ab73bcf48cd3d3d41460038b6302"
+  },
+  "cells": {
+    "part_00": {
+      "elapsed_s": 98.45819120004307,
+      "spawn_key": [
+        0
+      ]
+    },
+    "part_01": {
+      "elapsed_s": 106.96283610002138,
+      "spawn_key": [
+        1
+      ]
+    },
+    "part_02": {
+      "elapsed_s": 101.60459989996161,
+      "spawn_key": [
+        2
+      ]
+    },
+    "part_03": {
+      "elapsed_s": 110.0095042999601,
+      "spawn_key": [
+        3
+      ]
+    },
+    "part_04": {
+      "elapsed_s": 102.16186450002715,
+      "spawn_key": [
+        4
+      ]
+    },
+    "part_05": {
+      "elapsed_s": 103.12653260002844,
+      "spawn_key": [
+        5
+      ]
+    },
+    "part_06": {
+      "elapsed_s": 97.13042069994844,
+      "spawn_key": [
+        6
+      ]
+    },
+    "part_07": {
+      "elapsed_s": 95.31793990009464,
+      "spawn_key": [
+        7
+      ]
+    },
+    "part_08": {
+      "elapsed_s": 105.55474509997293,
+      "spawn_key": [
+        8
+      ]
+    },
+    "part_09": {
+      "elapsed_s": 103.47312450001482,
+      "spawn_key": [
+        9
+      ]
+    },
+    "part_10": {
+      "elapsed_s": 115.87769610004034,
+      "spawn_key": [
+        10
+      ]
+    },
+    "part_11": {
+      "elapsed_s": 118.14434999995865,
+      "spawn_key": [
+        11
+      ]
+    },
+    "part_12": {
+      "elapsed_s": 122.16739720001351,
+      "spawn_key": [
+        12
+      ]
+    },
+    "part_13": {
+      "elapsed_s": 108.64647540007718,
+      "spawn_key": [
+        13
+      ]
+    },
+    "part_14": {
+      "elapsed_s": 120.46958410006482,
+      "spawn_key": [
+        14
+      ]
+    },
+    "part_15": {
+      "elapsed_s": 76.56977930001449,
+      "spawn_key": [
+        15
+      ]
+    }
+  },
+  "elapsed_s": 393.3769270000048
+}

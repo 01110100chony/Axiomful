@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="700" viewBox="0 0 1160 700" role="img" aria-labelledby="title desc">
+<title id="title">When only one acquisition action succeeds</title>
+<desc id="desc">Discordance by mean resolution forecast and the repeat outcomes after a single winner.</desc>
+<rect width="1160" height="700" fill="#f7fafb"/><g font-family="Arial, sans-serif">
+<text x="44" y="41" fill="#00776b" font-size="14" font-weight="700" text-anchor="start">AXIOM    /    0.13      •      PAIRED SIMULATIONS</text>
+<text x="44" y="86" fill="#172f42" font-size="34" font-weight="700" text-anchor="start">When does the choice change the answer?</text>
+<text x="44" y="121" fill="#446074" font-size="18" font-weight="400" text-anchor="start">Both actions start from the same pending case. Success requires a correct, decisive answer.</text>
+<text x="44" y="180" fill="#172f42" font-size="22" font-weight="700" text-anchor="start">Only one action succeeds</text>
+<text x="44" y="211" fill="#446074" font-size="15" font-weight="400" text-anchor="start">Mean resolution score</text>
+<text x="624" y="211" fill="#446074" font-size="15" font-weight="400" text-anchor="end">Observed</text>
+<rect x="221.0" y="243" width="1" height="320" fill="#d7e3e9"/>
+<text x="221.0" y="235" fill="#446074" font-size="13" font-weight="400" text-anchor="middle">0%</text>
+<rect x="323.0" y="243" width="1" height="320" fill="#d7e3e9"/>
+<text x="323.0" y="235" fill="#446074" font-size="13" font-weight="400" text-anchor="middle">20%</text>
+<rect x="425.0" y="243" width="1" height="320" fill="#d7e3e9"/>
+<text x="425.0" y="235" fill="#446074" font-size="13" font-weight="400" text-anchor="middle">40%</text>
+<rect x="527.0" y="243" width="1" height="320" fill="#d7e3e9"/>
+<text x="527.0" y="235" fill="#446074" font-size="13" font-weight="400" text-anchor="middle">60%</text>
+<text x="44" y="271" fill="#172f42" font-size="16" font-weight="400" text-anchor="start">0 to 4%</text>
+<rect x="221" y="258" width="3.4595816845675524" height="14" fill="#00776b"/>
+<circle cx="224.32653893192008" cy="265" r="5" stroke="#172f42" stroke-width="2.4" fill="#fff"/>
+<text x="624" y="271" fill="#172f42" font-size="17" font-weight="700" text-anchor="end">0.7%</text>
+<text x="44" y="317" fill="#172f42" font-size="16" font-weight="400" text-anchor="start">4 to 20%</text>
+<rect x="221" y="304" width="86.328125" height="14" fill="#00776b"/>
+<circle cx="309.0909090909091" cy="311" r="5" stroke="#172f42" stroke-width="2.4" fill="#fff"/>
+<text x="624" y="317" fill="#172f42" font-size="17" font-weight="700" text-anchor="end">16.9%</text>
+<text x="44" y="363" fill="#172f42" font-size="16" font-weight="400" text-anchor="start">20 to 40%</text>
+<rect x="221" y="350" width="227.87234042553192" height="14" fill="#00776b"/>
+<circle cx="418.469512195122" cy="357" r="5" stroke="#172f42" stroke-width="2.4" fill="#fff"/>
+<text x="624" y="363" fill="#172f42" font-size="17" font-weight="700" text-anchor="end">44.7%</text>
+<text x="44" y="409" fill="#172f42" font-size="16" font-weight="400" text-anchor="start">40 to 60%</text>
+<rect x="221" y="396" width="239.28909952606637" height="14" fill="#00776b"/>
+<circle cx="488.87878787878793" cy="403" r="5" stroke="#172f42" stroke-width="2.4" fill="#fff"/>
+<text x="624" y="409" fill="#172f42" font-size="17" font-weight="700" text-anchor="end">46.9%</text>
+<text x="44" y="455" fill="#172f42" font-size="16" font-weight="400" text-anchor="start">60 to 80%</text>
+<rect x="221" y="442" width="213.9406779661017" height="14" fill="#00776b"/>
+<circle cx="431.08522727272725" cy="449" r="5" stroke="#172f42" stroke-width="2.4" fill="#fff"/>
+<text x="624" y="455" fill="#172f42" font-size="17" font-weight="700" text-anchor="end">41.9%</text>
+<text x="44" y="501" fill="#172f42" font-size="16" font-weight="400" text-anchor="start">80 to 90%</text>
+<rect x="221" y="488" width="124.12698412698413" height="14" fill="#00776b"/>
+<circle cx="374.0" cy="495" r="5" stroke="#172f42" stroke-width="2.4" fill="#fff"/>
+<text x="624" y="501" fill="#172f42" font-size="17" font-weight="700" text-anchor="end">24.3%</text>
+<text x="44" y="547" fill="#172f42" font-size="16" font-weight="400" text-anchor="start">90 to 100%</text>
+<rect x="221" y="534" width="41.200873362445414" height="14" fill="#00776b"/>
+<circle cx="274.3510638297872" cy="541" r="5" stroke="#172f42" stroke-width="2.4" fill="#fff"/>
+<text x="624" y="547" fill="#172f42" font-size="17" font-weight="700" text-anchor="end">8.1%</text>
+<rect x="44" y="598" width="25" height="12" fill="#00776b"/>
+<text x="82" y="610" fill="#446074" font-size="15" font-weight="400" text-anchor="start">Test frequency</text>
+<circle cx="257" cy="604" r="5" stroke="#172f42" stroke-width="2.4" fill="#fff"/>
+<text x="272" y="610" fill="#446074" font-size="15" font-weight="400" text-anchor="start">Forecast from historical cases</text>
+<rect x="661" y="162" width="1" height="451" fill="#cbdbe1"/>
+<text x="700" y="180" fill="#172f42" font-size="22" font-weight="700" text-anchor="start">Repeat from the same baseline</text>
+<text x="700" y="213" fill="#446074" font-size="16" font-weight="400" text-anchor="start">Among 463 cases with one initial winner</text>
+<text x="700" y="271" fill="#172f42" font-size="17" font-weight="700" text-anchor="start">Same winner</text>
+<text x="1112" y="271" fill="#446074" font-size="17" font-weight="400" text-anchor="end">215   ·   46.4%</text>
+<rect x="700" y="285" width="412" height="15" fill="#e0eaee"/>
+<rect x="700" y="285" width="191.31749460043196" height="15" fill="#00776b"/>
+<text x="700" y="359" fill="#172f42" font-size="17" font-weight="700" text-anchor="start">Tie on repeat</text>
+<text x="1112" y="359" fill="#446074" font-size="17" font-weight="400" text-anchor="end">227   ·   49.0%</text>
+<rect x="700" y="373" width="412" height="15" fill="#e0eaee"/>
+<rect x="700" y="373" width="201.99568034557237" height="15" fill="#7891a1"/>
+<text x="700" y="447" fill="#172f42" font-size="17" font-weight="700" text-anchor="start">Opposite winner</text>
+<text x="1112" y="447" fill="#446074" font-size="17" font-weight="400" text-anchor="end">21   ·   4.5%</text>
+<rect x="700" y="461" width="412" height="15" fill="#e0eaee"/>
+<rect x="700" y="461" width="18.686825053995683" height="15" fill="#b04422"/>
+<text x="700" y="541" fill="#446074" font-size="16" font-weight="400" text-anchor="start">Different future draws can change the winner.</text>
+<text x="700" y="569" fill="#446074" font-size="16" font-weight="400" text-anchor="start">The repeat uses two fresh blocks and keeps</text>
+<text x="700" y="594" fill="#446074" font-size="16" font-weight="400" text-anchor="start">the original counts and population fixed.</text>
+<rect x="44" y="637" width="1068" height="1" fill="#cbdbe1"/>
+<text x="44" y="670" fill="#446074" font-size="16" font-weight="400" text-anchor="start">3,482 pending cases   /   One block per policy   /   Bins include their lower edge   /   Descriptive frequencies</text>
+</g></svg>

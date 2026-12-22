@@ -1,0 +1,3193 @@
+{
+  "inputs": {
+    "protocol.json": "a1c2d829b486b00641b6337cf438905b0011ab73bcf48cd3d3d41460038b6302",
+    "PROTOCOL.md": "2422f718ebdcc8cde6171d23d9fe31caa33799b54961bbaa3c033709979af472",
+    "model.json": "8a0a3c87700be5c7e8dd47909ea9071ac9285e4c3f15ed863f8ee23a50683573",
+    "../discordance/model.json": "9454bff05b709a7164cc73e72f5e1166d58d8d43f1941ca0088f3dba8c5fb801"
+  },
+  "failures": 0,
+  "all": {
+    "n": 9000,
+    "best_realized": 6767,
+    "arms": {
+      "conditional": {
+        "actions": {
+          "calibrate": 2689,
+          "measure": 2037,
+          "stop": 4274
+        },
+        "correct": 6434,
+        "regret": 333,
+        "inconclusive": 2566,
+        "wrong": 0,
+        "failed": 0,
+        "covered": 9000,
+        "mean_width": 0.1289759867224417
+      },
+      "direct": {
+        "actions": {
+          "calibrate": 2514,
+          "measure": 2212,
+          "stop": 4274
+        },
+        "correct": 6447,
+        "regret": 320,
+        "inconclusive": 2553,
+        "wrong": 0,
+        "failed": 0,
+        "covered": 9000,
+        "mean_width": 0.1288801901171646
+      },
+      "guarded": {
+        "actions": {
+          "calibrate": 2427,
+          "measure": 2299,
+          "stop": 4274
+        },
+        "correct": 6459,
+        "regret": 308,
+        "inconclusive": 2541,
+        "wrong": 0,
+        "failed": 0,
+        "covered": 9000,
+        "mean_width": 0.12880694802287063
+      },
+      "triage": {
+        "actions": {
+          "calibrate": 2386,
+          "measure": 2340,
+          "stop": 4274
+        },
+        "correct": 6459,
+        "regret": 308,
+        "inconclusive": 2541,
+        "wrong": 0,
+        "failed": 0,
+        "covered": 9000,
+        "mean_width": 0.12878876828704502
+      },
+      "table": {
+        "actions": {
+          "calibrate": 2466,
+          "measure": 2260,
+          "stop": 4274
+        },
+        "correct": 6419,
+        "regret": 348,
+        "inconclusive": 2581,
+        "wrong": 0,
+        "failed": 0,
+        "covered": 9000,
+        "mean_width": 0.12890401065655432
+      },
+      "measure": {
+        "actions": {
+          "measure": 4726,
+          "stop": 4274
+        },
+        "correct": 6300,
+        "regret": 467,
+        "inconclusive": 2700,
+        "wrong": 0,
+        "failed": 0,
+        "covered": 9000,
+        "mean_width": 0.12986576480053588
+      },
+      "calibrate": {
+        "actions": {
+          "calibrate": 4726,
+          "stop": 4274
+        },
+        "correct": 6225,
+        "regret": 542,
+        "inconclusive": 2775,
+        "wrong": 0,
+        "failed": 0,
+        "covered": 9000,
+        "mean_width": 0.12954711708762143
+      }
+    },
+    "total_spend": 77430784,
+    "mean_spend": 8603.420444444444
+  },
+  "pending": {
+    "n": 4726,
+    "best_realized": 2493,
+    "arms": {
+      "conditional": {
+        "actions": {
+          "calibrate": 2689,
+          "measure": 2037
+        },
+        "correct": 2160,
+        "regret": 333,
+        "inconclusive": 2566,
+        "wrong": 0,
+        "failed": 0,
+        "covered": 4726,
+        "mean_width": 0.12674016441903346
+      },
+      "direct": {
+        "actions": {
+          "calibrate": 2514,
+          "measure": 2212
+        },
+        "correct": 2173,
+        "regret": 320,
+        "inconclusive": 2553,
+        "wrong": 0,
+        "failed": 0,
+        "covered": 4726,
+        "mean_width": 0.1265577333044558
+      },
+      "guarded": {
+        "actions": {
+          "calibrate": 2427,
+          "measure": 2299
+        },
+        "correct": 2185,
+        "regret": 308,
+        "inconclusive": 2541,
+        "wrong": 0,
+        "failed": 0,
+        "covered": 4726,
+        "mean_width": 0.12641825407283377
+      },
+      "triage": {
+        "actions": {
+          "calibrate": 2386,
+          "measure": 2340
+        },
+        "correct": 2185,
+        "regret": 308,
+        "inconclusive": 2541,
+        "wrong": 0,
+        "failed": 0,
+        "covered": 4726,
+        "mean_width": 0.12638363333173552
+      },
+      "table": {
+        "actions": {
+          "calibrate": 2466,
+          "measure": 2260
+        },
+        "correct": 2145,
+        "regret": 348,
+        "inconclusive": 2581,
+        "wrong": 0,
+        "failed": 0,
+        "covered": 4726,
+        "mean_width": 0.1266030961598319
+      },
+      "measure": {
+        "actions": {
+          "measure": 4726
+        },
+        "correct": 2026,
+        "regret": 467,
+        "inconclusive": 2700,
+        "wrong": 0,
+        "failed": 0,
+        "covered": 4726,
+        "mean_width": 0.12843462119068969
+      },
+      "calibrate": {
+        "actions": {
+          "calibrate": 4726
+        },
+        "correct": 1951,
+        "regret": 542,
+        "inconclusive": 2775,
+        "wrong": 0,
+        "failed": 0,
+        "covered": 4726,
+        "mean_width": 0.12782780159351875
+      }
+    },
+    "total_spend": 77430784,
+    "mean_spend": 16384.0
+  },
+  "middle": {
+    "n": 1752,
+    "classes": {
+      "measure_only": 371,
+      "calibrate_only": 354,
+      "neither": 333,
+      "both": 694
+    },
+    "decisions": {
+      "above/inconclusive": 177,
+      "inconclusive/at_or_below": 164,
+      "inconclusive/inconclusive": 333,
+      "inconclusive/above": 190,
+      "at_or_below/at_or_below": 307,
+      "above/above": 387,
+      "at_or_below/inconclusive": 194
+    },
+    "different_decisions": 725,
+    "transition": [
+      [
+        178,
+        157,
+        19
+      ],
+      [
+        177,
+        694,
+        156
+      ],
+      [
+        25,
+        154,
+        192
+      ]
+    ],
+    "first": 725,
+    "second": 747,
+    "same_winner": 370,
+    "opposite": 44,
+    "repeat_tie": 311,
+    "repeat_changes": {
+      "measure": 422,
+      "calibrate": 414
+    },
+    "mean_discordance": 0.4200913242009132,
+    "squared_gap": 0.1860730593607306,
+    "noise": 0.23401826484018265,
+    "mean_gain": 0.009703196347031963,
+    "hits": {
+      "conditional": 472,
+      "direct": 485,
+      "guarded": 497,
+      "triage": 497,
+      "table": 457,
+      "measure": 371,
+      "calibrate": 354
+    },
+    "repeat_hits": {
+      "conditional": 493,
+      "direct": 513,
+      "guarded": 519,
+      "triage": 521,
+      "table": 481,
+      "measure": 367,
+      "calibrate": 380
+    },
+    "repeated_exclusive": 414,
+    "first_on_repeated": {
+      "conditional": 285,
+      "direct": 297,
+      "guarded": 297,
+      "triage": 299,
+      "table": 269,
+      "measure": 217,
+      "calibrate": 197
+    },
+    "second_on_repeated": {
+      "conditional": 287,
+      "direct": 293,
+      "guarded": 297,
+      "triage": 297,
+      "table": 263,
+      "measure": 211,
+      "calibrate": 203
+    },
+    "predictions": {
+      "brier": {
+        "conditional": 0.2233524816541123,
+        "constant": 0.27067992018052633,
+        "raw": 0.2063346165628308,
+        "table": 0.23568471221957382
+      },
+      "reliability": [
+        {
+          "n": 4,
+          "mean_prediction": 0.19178345429725,
+          "measure_wins": 1
+        },
+        {
+          "n": 330,
+          "mean_prediction": 0.3177793820422818,
+          "measure_wins": 113
+        },
+        {
+          "n": 300,
+          "mean_prediction": 0.4845569385354267,
+          "measure_wins": 180
+        },
+        {
+          "n": 91,
+          "mean_prediction": 0.6519945622175715,
+          "measure_wins": 77
+        },
+        {
+          "n": 0,
+          "mean_prediction": null,
+          "measure_wins": 0
+        }
+      ]
+    },
+    "correct_all": {
+      "conditional": 1166,
+      "direct": 1179,
+      "guarded": 1191,
+      "triage": 1191,
+      "table": 1151,
+      "measure": 1065,
+      "calibrate": 1048
+    },
+    "actions": {
+      "conditional": {
+        "calibrate": 1361,
+        "measure": 391
+      },
+      "direct": {
+        "calibrate": 1186,
+        "measure": 566
+      },
+      "guarded": {
+        "calibrate": 1099,
+        "measure": 653
+      },
+      "triage": {
+        "calibrate": 1058,
+        "measure": 694
+      },
+      "table": {
+        "calibrate": 1138,
+        "measure": 614
+      },
+      "measure": {
+        "measure": 1752
+      },
+      "calibrate": {
+        "calibrate": 1752
+      }
+    }
+  },
+  "accuracy": {
+    "conditional": {
+      "events": 472,
+      "n": 725,
+      "estimate": 0.6510344827586206,
+      "low": "2959511529/5000000000",
+      "high": "7070982977/10000000000"
+    },
+    "direct": {
+      "events": 485,
+      "n": 725,
+      "estimate": 0.6689655172413793,
+      "low": "6103711421/10000000000",
+      "high": "1448253147/2000000000"
+    },
+    "guarded": {
+      "events": 497,
+      "n": 725,
+      "estimate": 0.6855172413793104,
+      "low": "1568751259/2500000000",
+      "high": "1479527093/2000000000"
+    },
+    "triage": {
+      "events": 497,
+      "n": 725,
+      "estimate": 0.6855172413793104,
+      "low": "1568751259/2500000000",
+      "high": "1479527093/2000000000"
+    },
+    "table": {
+      "events": 457,
+      "n": 725,
+      "estimate": 0.6303448275862069,
+      "low": "228280591/400000000",
+      "high": "1374681299/2000000000"
+    },
+    "measure": {
+      "events": 371,
+      "n": 725,
+      "estimate": 0.5117241379310344,
+      "low": "4512458723/10000000000",
+      "high": "5719643901/10000000000"
+    },
+    "calibrate": {
+      "events": 354,
+      "n": 725,
+      "estimate": 0.4882758620689655,
+      "low": "4280356099/10000000000",
+      "high": "5487541277/10000000000"
+    }
+  },
+  "conditional": {
+    "direct": {
+      "n": 725,
+      "wins": 30,
+      "losses": 43,
+      "estimate": -0.01793103448275862,
+      "low": "-938507143278931871/12500000000000000000",
+      "high": "74262536717679797/2500000000000000000",
+      "discordance": [
+        "340262091/5000000000",
+        "353773093/2500000000"
+      ],
+      "conditional_win": [
+        "2347149453/10000000000",
+        "1209915729/2000000000"
+      ]
+    },
+    "triage": {
+      "n": 725,
+      "wins": 53,
+      "losses": 78,
+      "estimate": -0.034482758620689655,
+      "low": "-1321239779620648363/12500000000000000000",
+      "high": "565380420063693179/25000000000000000000",
+      "discordance": [
+        "1372669379/10000000000",
+        "1153113853/5000000000"
+      ],
+      "conditional_win": [
+        "1354198329/5000000000",
+        "5490307543/10000000000"
+      ]
+    },
+    "table": {
+      "n": 725,
+      "wins": 81,
+      "losses": 66,
+      "estimate": 0.020689655172413793,
+      "low": "-26930631019520997/625000000000000000",
+      "high": "92432200553574603/1000000000000000000",
+      "discordance": [
+        "196317777/1250000000",
+        "254518647/1000000000"
+      ],
+      "conditional_win": [
+        "519189949/1250000000",
+        "1363164749/2000000000"
+      ]
+    },
+    "measure": {
+      "n": 725,
+      "wins": 312,
+      "losses": 211,
+      "estimate": 0.1393103448275862,
+      "low": "337689932635999597/10000000000000000000",
+      "high": "1276056525763415223/5000000000000000000",
+      "discordance": [
+        "6648977653/10000000000",
+        "7733590563/10000000000"
+      ],
+      "conditional_win": [
+        "1050788249/2000000000",
+        "665001821/1000000000"
+      ]
+    },
+    "calibrate": {
+      "n": 725,
+      "wins": 160,
+      "losses": 42,
+      "estimate": 0.16275862068965516,
+      "low": "4256215888419707977/50000000000000000000",
+      "high": "2512852483410307431/10000000000000000000",
+      "discordance": [
+        "2266409437/10000000000",
+        "3351022347/10000000000"
+      ],
+      "conditional_win": [
+        "6877955421/10000000000",
+        "1749876373/2000000000"
+      ]
+    }
+  },
+  "operational": {
+    "direct": {
+      "n": 4726,
+      "wins": 30,
+      "losses": 43,
+      "estimate": -0.0027507405840033854,
+      "low": "-73376140347118279/6250000000000000000",
+      "high": "5806134088326253/1250000000000000000",
+      "discordance": [
+        "4117089/400000000",
+        "27659357/1250000000"
+      ],
+      "conditional_win": [
+        "2347149453/10000000000",
+        "1209915729/2000000000"
+      ]
+    },
+    "guarded": {
+      "n": 4726,
+      "wins": 49,
+      "losses": 74,
+      "estimate": -0.005289885738468049,
+      "low": "-20504217963728343/1250000000000000000",
+      "high": "638421503895411/195312500000000000",
+      "discordance": [
+        "95874469/5000000000",
+        "42955071/1250000000"
+      ],
+      "conditional_win": [
+        "522658967/2000000000",
+        "171112541/312500000"
+      ]
+    },
+    "triage": {
+      "n": 4726,
+      "wins": 53,
+      "losses": 78,
+      "estimate": -0.005289885738468049,
+      "low": "-83151839007345493/5000000000000000000",
+      "high": "35582051337070469/10000000000000000000",
+      "discordance": [
+        "41265879/2000000000",
+        "72570883/2000000000"
+      ],
+      "conditional_win": [
+        "1354198329/5000000000",
+        "5490307543/10000000000"
+      ]
+    },
+    "table": {
+      "n": 4726,
+      "wins": 81,
+      "losses": 66,
+      "estimate": 0.0031739314430808295,
+      "low": "-42436497436503459/6250000000000000000",
+      "high": "145651946996669741/10000000000000000000",
+      "discordance": [
+        "117855741/5000000000",
+        "401063009/10000000000"
+      ],
+      "conditional_win": [
+        "519189949/1250000000",
+        "1363164749/2000000000"
+      ]
+    },
+    "measure": {
+      "n": 4726,
+      "wins": 390,
+      "losses": 256,
+      "estimate": 0.028353787558188744,
+      "low": "60406503472047123/6250000000000000000",
+      "high": "633638108069513029/12500000000000000000",
+      "discordance": [
+        "1210273391/10000000000",
+        "767411111/5000000000"
+      ],
+      "conditional_win": [
+        "674911453/1250000000",
+        "3325682739/5000000000"
+      ]
+    },
+    "calibrate": {
+      "n": 4726,
+      "wins": 286,
+      "losses": 77,
+      "estimate": 0.04422344477359289,
+      "low": "54955283479721517/2000000000000000000",
+      "high": "396551664356862527/6250000000000000000",
+      "discordance": [
+        "129719883/2000000000",
+        "112594883/1250000000"
+      ],
+      "conditional_win": [
+        "1423645799/2000000000",
+        "8521933269/10000000000"
+      ]
+    }
+  },
+  "price": {
+    "1": {
+      "n": 481,
+      "wins": 18,
+      "losses": 17,
+      "estimate": 0.002079002079002079,
+      "low": "-2992689349527525549/50000000000000000000",
+      "high": "1631881679070519151/25000000000000000000",
+      "discordance": [
+        "200462417/5000000000",
+        "1187230781/10000000000"
+      ],
+      "conditional_win": [
+        "2479269071/10000000000",
+        "3874527771/5000000000"
+      ]
+    },
+    "2": {
+      "n": 244,
+      "wins": 35,
+      "losses": 61,
+      "estimate": -0.10655737704918032,
+      "low": "-1769602169966344497/6250000000000000000",
+      "high": "843837649513268859/25000000000000000000",
+      "discordance": [
+        "1474443159/5000000000",
+        "2492190153/5000000000"
+      ],
+      "conditional_win": [
+        "539940951/2500000000",
+        "5338592803/10000000000"
+      ]
+    }
+  },
+  "confidence": {
+    "high": {
+      "n": 692,
+      "classes": {
+        "both": 340,
+        "calibrate_only": 163,
+        "measure_only": 100,
+        "neither": 89
+      },
+      "decisions": {
+        "at_or_below/at_or_below": 142,
+        "above/above": 198,
+        "inconclusive/at_or_below": 76,
+        "inconclusive/above": 87,
+        "at_or_below/inconclusive": 57,
+        "inconclusive/inconclusive": 89,
+        "above/inconclusive": 43
+      },
+      "different_decisions": 263,
+      "transition": [
+        [
+          88,
+          69,
+          6
+        ],
+        [
+          83,
+          301,
+          45
+        ],
+        [
+          8,
+          41,
+          51
+        ]
+      ],
+      "first": 263,
+      "second": 281,
+      "same_winner": 139,
+      "opposite": 14,
+      "repeat_tie": 110,
+      "repeat_changes": {
+        "measure": 171,
+        "calibrate": 131
+      },
+      "mean_discordance": 0.3930635838150289,
+      "squared_gap": 0.18063583815028902,
+      "noise": 0.21242774566473988,
+      "mean_gain": -0.09104046242774566,
+      "hits": {
+        "conditional": 197,
+        "direct": 197,
+        "guarded": 197,
+        "triage": 197,
+        "table": 195,
+        "measure": 100,
+        "calibrate": 163
+      },
+      "repeat_hits": {
+        "conditional": 209,
+        "direct": 209,
+        "guarded": 209,
+        "triage": 211,
+        "table": 209,
+        "measure": 102,
+        "calibrate": 179
+      },
+      "repeated_exclusive": 153,
+      "first_on_repeated": {
+        "conditional": 122,
+        "direct": 122,
+        "guarded": 122,
+        "triage": 124,
+        "table": 121,
+        "measure": 59,
+        "calibrate": 94
+      },
+      "second_on_repeated": {
+        "conditional": 124,
+        "direct": 124,
+        "guarded": 124,
+        "triage": 124,
+        "table": 123,
+        "measure": 57,
+        "calibrate": 96
+      },
+      "predictions": {
+        "brier": {
+          "conditional": 0.19005534550072106,
+          "constant": 0.2358181896698863,
+          "raw": 0.17784970194371916,
+          "table": 0.20336579878456473
+        },
+        "reliability": [
+          {
+            "n": 4,
+            "mean_prediction": 0.19178345429725,
+            "measure_wins": 1
+          },
+          {
+            "n": 219,
+            "mean_prediction": 0.2892561106693881,
+            "measure_wins": 62
+          },
+          {
+            "n": 0,
+            "mean_prediction": null,
+            "measure_wins": 0
+          },
+          {
+            "n": 40,
+            "mean_prediction": 0.6914670645491,
+            "measure_wins": 37
+          },
+          {
+            "n": 0,
+            "mean_prediction": null,
+            "measure_wins": 0
+          }
+        ]
+      },
+      "correct_all": {
+        "conditional": 537,
+        "direct": 537,
+        "guarded": 537,
+        "triage": 537,
+        "table": 535,
+        "measure": 440,
+        "calibrate": 503
+      },
+      "actions": {
+        "conditional": {
+          "calibrate": 631,
+          "measure": 61
+        },
+        "direct": {
+          "calibrate": 631,
+          "measure": 61
+        },
+        "guarded": {
+          "calibrate": 631,
+          "measure": 61
+        },
+        "triage": {
+          "calibrate": 590,
+          "measure": 102
+        },
+        "table": {
+          "calibrate": 596,
+          "measure": 96
+        },
+        "measure": {
+          "measure": 692
+        },
+        "calibrate": {
+          "calibrate": 692
+        }
+      }
+    },
+    "low": {
+      "n": 1060,
+      "classes": {
+        "measure_only": 271,
+        "calibrate_only": 191,
+        "neither": 244,
+        "both": 354
+      },
+      "decisions": {
+        "above/inconclusive": 134,
+        "inconclusive/at_or_below": 88,
+        "inconclusive/inconclusive": 244,
+        "inconclusive/above": 103,
+        "above/above": 189,
+        "at_or_below/inconclusive": 137,
+        "at_or_below/at_or_below": 165
+      },
+      "different_decisions": 462,
+      "transition": [
+        [
+          90,
+          88,
+          13
+        ],
+        [
+          94,
+          393,
+          111
+        ],
+        [
+          17,
+          113,
+          141
+        ]
+      ],
+      "first": 462,
+      "second": 466,
+      "same_winner": 231,
+      "opposite": 30,
+      "repeat_tie": 201,
+      "repeat_changes": {
+        "measure": 251,
+        "calibrate": 283
+      },
+      "mean_discordance": 0.4377358490566038,
+      "squared_gap": 0.18962264150943398,
+      "noise": 0.2481132075471698,
+      "mean_gain": 0.07547169811320754,
+      "hits": {
+        "conditional": 275,
+        "direct": 288,
+        "guarded": 300,
+        "triage": 300,
+        "table": 262,
+        "measure": 271,
+        "calibrate": 191
+      },
+      "repeat_hits": {
+        "conditional": 284,
+        "direct": 304,
+        "guarded": 310,
+        "triage": 310,
+        "table": 272,
+        "measure": 265,
+        "calibrate": 201
+      },
+      "repeated_exclusive": 261,
+      "first_on_repeated": {
+        "conditional": 163,
+        "direct": 175,
+        "guarded": 175,
+        "triage": 175,
+        "table": 148,
+        "measure": 158,
+        "calibrate": 103
+      },
+      "second_on_repeated": {
+        "conditional": 163,
+        "direct": 169,
+        "guarded": 173,
+        "triage": 173,
+        "table": 140,
+        "measure": 154,
+        "calibrate": 107
+      },
+      "predictions": {
+        "brier": {
+          "conditional": 0.24230734487563158,
+          "constant": 0.2905254507526006,
+          "raw": 0.2225500549715459,
+          "table": 0.2540827083957803
+        },
+        "reliability": [
+          {
+            "n": 0,
+            "mean_prediction": null,
+            "measure_wins": 0
+          },
+          {
+            "n": 111,
+            "mean_prediction": 0.3740550255617748,
+            "measure_wins": 51
+          },
+          {
+            "n": 300,
+            "mean_prediction": 0.4845569385354267,
+            "measure_wins": 180
+          },
+          {
+            "n": 51,
+            "mean_prediction": 0.6210357368595097,
+            "measure_wins": 40
+          },
+          {
+            "n": 0,
+            "mean_prediction": null,
+            "measure_wins": 0
+          }
+        ]
+      },
+      "correct_all": {
+        "conditional": 629,
+        "direct": 642,
+        "guarded": 654,
+        "triage": 654,
+        "table": 616,
+        "measure": 625,
+        "calibrate": 545
+      },
+      "actions": {
+        "conditional": {
+          "calibrate": 730,
+          "measure": 330
+        },
+        "direct": {
+          "calibrate": 555,
+          "measure": 505
+        },
+        "guarded": {
+          "calibrate": 468,
+          "measure": 592
+        },
+        "triage": {
+          "calibrate": 468,
+          "measure": 592
+        },
+        "table": {
+          "calibrate": 542,
+          "measure": 518
+        },
+        "measure": {
+          "measure": 1060
+        },
+        "calibrate": {
+          "calibrate": 1060
+        }
+      }
+    }
+  },
+  "switches": {
+    "direct": {
+      "measure_to_measure": {
+        "n": 2029,
+        "wins": 0,
+        "losses": 0
+      },
+      "measure_to_calibrate": {
+        "n": 183,
+        "wins": 28,
+        "losses": 42
+      },
+      "calibrate_to_measure": {
+        "n": 8,
+        "wins": 2,
+        "losses": 1
+      },
+      "calibrate_to_calibrate": {
+        "n": 2506,
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "guarded": {
+      "measure_to_measure": {
+        "n": 2006,
+        "wins": 0,
+        "losses": 0
+      },
+      "measure_to_calibrate": {
+        "n": 293,
+        "wins": 40,
+        "losses": 67
+      },
+      "calibrate_to_measure": {
+        "n": 31,
+        "wins": 9,
+        "losses": 7
+      },
+      "calibrate_to_calibrate": {
+        "n": 2396,
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "triage": {
+      "measure_to_measure": {
+        "n": 2006,
+        "wins": 0,
+        "losses": 0
+      },
+      "measure_to_calibrate": {
+        "n": 334,
+        "wins": 44,
+        "losses": 71
+      },
+      "calibrate_to_measure": {
+        "n": 31,
+        "wins": 9,
+        "losses": 7
+      },
+      "calibrate_to_calibrate": {
+        "n": 2355,
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "table": {
+      "measure_to_measure": {
+        "n": 1950,
+        "wins": 0,
+        "losses": 0
+      },
+      "measure_to_calibrate": {
+        "n": 310,
+        "wins": 46,
+        "losses": 58
+      },
+      "calibrate_to_measure": {
+        "n": 87,
+        "wins": 35,
+        "losses": 8
+      },
+      "calibrate_to_calibrate": {
+        "n": 2379,
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "measure": {
+      "measure_to_measure": {
+        "n": 2037,
+        "wins": 0,
+        "losses": 0
+      },
+      "measure_to_calibrate": {
+        "n": 2689,
+        "wins": 390,
+        "losses": 256
+      },
+      "calibrate_to_measure": {
+        "n": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "calibrate_to_calibrate": {
+        "n": 0,
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "calibrate": {
+      "measure_to_measure": {
+        "n": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "measure_to_calibrate": {
+        "n": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "calibrate_to_measure": {
+        "n": 2037,
+        "wins": 286,
+        "losses": 77
+      },
+      "calibrate_to_calibrate": {
+        "n": 2689,
+        "wins": 0,
+        "losses": 0
+      }
+    }
+  },
+  "strata": {
+    "price_1": {
+      "pending": {
+        "n": 3147,
+        "best_realized": 1713,
+        "arms": {
+          "conditional": {
+            "actions": {
+              "calibrate": 2223,
+              "measure": 924
+            },
+            "correct": 1492,
+            "regret": 221,
+            "inconclusive": 1655,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 3147,
+            "mean_width": 0.12529097675834508
+          },
+          "direct": {
+            "actions": {
+              "calibrate": 2197,
+              "measure": 950
+            },
+            "correct": 1490,
+            "regret": 223,
+            "inconclusive": 1657,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 3147,
+            "mean_width": 0.12531628189877528
+          },
+          "guarded": {
+            "actions": {
+              "calibrate": 2210,
+              "measure": 937
+            },
+            "correct": 1491,
+            "regret": 222,
+            "inconclusive": 1656,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 3147,
+            "mean_width": 0.12528051646178073
+          },
+          "triage": {
+            "actions": {
+              "calibrate": 2210,
+              "measure": 937
+            },
+            "correct": 1491,
+            "regret": 222,
+            "inconclusive": 1656,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 3147,
+            "mean_width": 0.12528051646178073
+          },
+          "table": {
+            "actions": {
+              "calibrate": 2140,
+              "measure": 1007
+            },
+            "correct": 1483,
+            "regret": 230,
+            "inconclusive": 1664,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 3147,
+            "mean_width": 0.12537753065074256
+          },
+          "measure": {
+            "actions": {
+              "measure": 3147
+            },
+            "correct": 1333,
+            "regret": 380,
+            "inconclusive": 1814,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 3147,
+            "mean_width": 0.12871931835111525
+          },
+          "calibrate": {
+            "actions": {
+              "calibrate": 3147
+            },
+            "correct": 1438,
+            "regret": 275,
+            "inconclusive": 1709,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 3147,
+            "mean_width": 0.12451712831455096
+          }
+        },
+        "total_spend": 51560448,
+        "mean_spend": 16384.0
+      },
+      "middle": {
+        "n": 1176,
+        "classes": {
+          "measure_only": 188,
+          "calibrate_only": 293,
+          "neither": 224,
+          "both": 471
+        },
+        "decisions": {
+          "above/inconclusive": 94,
+          "inconclusive/at_or_below": 137,
+          "inconclusive/inconclusive": 224,
+          "inconclusive/above": 156,
+          "at_or_below/at_or_below": 206,
+          "above/above": 265,
+          "at_or_below/inconclusive": 94
+        },
+        "different_decisions": 481,
+        "transition": [
+          [
+            154,
+            126,
+            13
+          ],
+          [
+            141,
+            471,
+            83
+          ],
+          [
+            18,
+            90,
+            80
+          ]
+        ],
+        "first": 481,
+        "second": 489,
+        "same_winner": 234,
+        "opposite": 31,
+        "repeat_tie": 216,
+        "repeat_changes": {
+          "measure": 306,
+          "calibrate": 274
+        },
+        "mean_discordance": 0.41241496598639454,
+        "squared_gap": 0.17261904761904762,
+        "noise": 0.23979591836734693,
+        "mean_gain": -0.08928571428571429,
+        "hits": {
+          "conditional": 316,
+          "direct": 314,
+          "guarded": 315,
+          "triage": 315,
+          "table": 307,
+          "measure": 188,
+          "calibrate": 293
+        },
+        "repeat_hits": {
+          "conditional": 336,
+          "direct": 337,
+          "guarded": 330,
+          "triage": 330,
+          "table": 327,
+          "measure": 176,
+          "calibrate": 313
+        },
+        "repeated_exclusive": 265,
+        "first_on_repeated": {
+          "conditional": 182,
+          "direct": 181,
+          "guarded": 181,
+          "triage": 181,
+          "table": 178,
+          "measure": 98,
+          "calibrate": 167
+        },
+        "second_on_repeated": {
+          "conditional": 185,
+          "direct": 182,
+          "guarded": 180,
+          "triage": 180,
+          "table": 179,
+          "measure": 93,
+          "calibrate": 172
+        },
+        "predictions": {
+          "brier": {
+            "conditional": 0.22132546881336065,
+            "constant": 0.23863485235037424,
+            "raw": 0.21892567689355827,
+            "table": 0.228459203066553
+          },
+          "reliability": [
+            {
+              "n": 4,
+              "mean_prediction": 0.19178345429725,
+              "measure_wins": 1
+            },
+            {
+              "n": 303,
+              "mean_prediction": 0.3155802983878977,
+              "measure_wins": 93
+            },
+            {
+              "n": 163,
+              "mean_prediction": 0.4705938402535399,
+              "measure_wins": 85
+            },
+            {
+              "n": 11,
+              "mean_prediction": 0.6312751842927272,
+              "measure_wins": 9
+            },
+            {
+              "n": 0,
+              "mean_prediction": null,
+              "measure_wins": 0
+            }
+          ]
+        },
+        "correct_all": {
+          "conditional": 787,
+          "direct": 785,
+          "guarded": 786,
+          "triage": 786,
+          "table": 778,
+          "measure": 659,
+          "calibrate": 764
+        },
+        "actions": {
+          "conditional": {
+            "calibrate": 1060,
+            "measure": 116
+          },
+          "direct": {
+            "calibrate": 1034,
+            "measure": 142
+          },
+          "guarded": {
+            "calibrate": 1047,
+            "measure": 129
+          },
+          "triage": {
+            "calibrate": 1047,
+            "measure": 129
+          },
+          "table": {
+            "calibrate": 977,
+            "measure": 199
+          },
+          "measure": {
+            "measure": 1176
+          },
+          "calibrate": {
+            "calibrate": 1176
+          }
+        }
+      }
+    },
+    "price_2": {
+      "pending": {
+        "n": 1579,
+        "best_realized": 780,
+        "arms": {
+          "conditional": {
+            "actions": {
+              "measure": 1113,
+              "calibrate": 466
+            },
+            "correct": 668,
+            "regret": 112,
+            "inconclusive": 911,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 1579,
+            "mean_width": 0.12962844406956306
+          },
+          "direct": {
+            "actions": {
+              "measure": 1262,
+              "calibrate": 317
+            },
+            "correct": 683,
+            "regret": 97,
+            "inconclusive": 896,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 1579,
+            "mean_width": 0.1290319876259736
+          },
+          "guarded": {
+            "actions": {
+              "measure": 1362,
+              "calibrate": 217
+            },
+            "correct": 694,
+            "regret": 86,
+            "inconclusive": 885,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 1579,
+            "mean_width": 0.1286858033204487
+          },
+          "triage": {
+            "actions": {
+              "measure": 1403,
+              "calibrate": 176
+            },
+            "correct": 694,
+            "regret": 86,
+            "inconclusive": 885,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 1579,
+            "mean_width": 0.12858218228027746
+          },
+          "table": {
+            "actions": {
+              "measure": 1253,
+              "calibrate": 326
+            },
+            "correct": 662,
+            "regret": 118,
+            "inconclusive": 917,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 1579,
+            "mean_width": 0.12904568935622465
+          },
+          "measure": {
+            "actions": {
+              "measure": 1579
+            },
+            "correct": 693,
+            "regret": 87,
+            "inconclusive": 886,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 1579,
+            "mean_width": 0.12786721019394545
+          },
+          "calibrate": {
+            "actions": {
+              "calibrate": 1579
+            },
+            "correct": 513,
+            "regret": 267,
+            "inconclusive": 1066,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 1579,
+            "mean_width": 0.1344260845630638
+          }
+        },
+        "total_spend": 25870336,
+        "mean_spend": 16384.0
+      },
+      "middle": {
+        "n": 576,
+        "classes": {
+          "measure_only": 183,
+          "both": 223,
+          "neither": 109,
+          "calibrate_only": 61
+        },
+        "decisions": {
+          "above/inconclusive": 83,
+          "above/above": 122,
+          "at_or_below/inconclusive": 100,
+          "inconclusive/inconclusive": 109,
+          "at_or_below/at_or_below": 101,
+          "inconclusive/above": 34,
+          "inconclusive/at_or_below": 27
+        },
+        "different_decisions": 244,
+        "transition": [
+          [
+            24,
+            31,
+            6
+          ],
+          [
+            36,
+            223,
+            73
+          ],
+          [
+            7,
+            64,
+            112
+          ]
+        ],
+        "first": 244,
+        "second": 258,
+        "same_winner": 136,
+        "opposite": 13,
+        "repeat_tie": 95,
+        "repeat_changes": {
+          "measure": 116,
+          "calibrate": 140
+        },
+        "mean_discordance": 0.4357638888888889,
+        "squared_gap": 0.21354166666666666,
+        "noise": 0.2222222222222222,
+        "mean_gain": 0.21180555555555555,
+        "hits": {
+          "conditional": 156,
+          "direct": 171,
+          "guarded": 182,
+          "triage": 182,
+          "table": 150,
+          "measure": 183,
+          "calibrate": 61
+        },
+        "repeat_hits": {
+          "conditional": 157,
+          "direct": 176,
+          "guarded": 189,
+          "triage": 191,
+          "table": 154,
+          "measure": 191,
+          "calibrate": 67
+        },
+        "repeated_exclusive": 149,
+        "first_on_repeated": {
+          "conditional": 103,
+          "direct": 116,
+          "guarded": 116,
+          "triage": 118,
+          "table": 91,
+          "measure": 119,
+          "calibrate": 30
+        },
+        "second_on_repeated": {
+          "conditional": 102,
+          "direct": 111,
+          "guarded": 117,
+          "triage": 117,
+          "table": 84,
+          "measure": 118,
+          "calibrate": 31
+        },
+        "predictions": {
+          "brier": {
+            "conditional": 0.22734835532788916,
+            "constant": 0.3338507301243916,
+            "raw": 0.1815137148452902,
+            "table": 0.24992844132860256
+          },
+          "reliability": [
+            {
+              "n": 0,
+              "mean_prediction": null,
+              "measure_wins": 0
+            },
+            {
+              "n": 27,
+              "mean_prediction": 0.34245798749703704,
+              "measure_wins": 20
+            },
+            {
+              "n": 137,
+              "mean_prediction": 0.5011699678781095,
+              "measure_wins": 95
+            },
+            {
+              "n": 80,
+              "mean_prediction": 0.6548434766822375,
+              "measure_wins": 68
+            },
+            {
+              "n": 0,
+              "mean_prediction": null,
+              "measure_wins": 0
+            }
+          ]
+        },
+        "correct_all": {
+          "conditional": 379,
+          "direct": 394,
+          "guarded": 405,
+          "triage": 405,
+          "table": 373,
+          "measure": 406,
+          "calibrate": 284
+        },
+        "actions": {
+          "conditional": {
+            "calibrate": 301,
+            "measure": 275
+          },
+          "direct": {
+            "measure": 424,
+            "calibrate": 152
+          },
+          "guarded": {
+            "measure": 524,
+            "calibrate": 52
+          },
+          "triage": {
+            "measure": 565,
+            "calibrate": 11
+          },
+          "table": {
+            "calibrate": 161,
+            "measure": 415
+          },
+          "measure": {
+            "measure": 576
+          },
+          "calibrate": {
+            "calibrate": 576
+          }
+        }
+      }
+    },
+    "family_Q": {
+      "pending": {
+        "n": 589,
+        "best_realized": 456,
+        "arms": {
+          "conditional": {
+            "actions": {
+              "measure": 273,
+              "calibrate": 316
+            },
+            "correct": 407,
+            "regret": 49,
+            "inconclusive": 182,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 589,
+            "mean_width": 0.09601790191768635
+          },
+          "direct": {
+            "actions": {
+              "measure": 288,
+              "calibrate": 301
+            },
+            "correct": 407,
+            "regret": 49,
+            "inconclusive": 182,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 589,
+            "mean_width": 0.09581089024365336
+          },
+          "guarded": {
+            "actions": {
+              "measure": 302,
+              "calibrate": 287
+            },
+            "correct": 409,
+            "regret": 47,
+            "inconclusive": 180,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 589,
+            "mean_width": 0.09562704709434369
+          },
+          "triage": {
+            "actions": {
+              "measure": 304,
+              "calibrate": 285
+            },
+            "correct": 410,
+            "regret": 46,
+            "inconclusive": 179,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 589,
+            "mean_width": 0.09560987486146101
+          },
+          "table": {
+            "actions": {
+              "measure": 271,
+              "calibrate": 318
+            },
+            "correct": 395,
+            "regret": 61,
+            "inconclusive": 194,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 589,
+            "mean_width": 0.09587319989410588
+          },
+          "measure": {
+            "actions": {
+              "measure": 589
+            },
+            "correct": 405,
+            "regret": 51,
+            "inconclusive": 184,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 589,
+            "mean_width": 0.09593656687416237
+          },
+          "calibrate": {
+            "actions": {
+              "calibrate": 589
+            },
+            "correct": 336,
+            "regret": 120,
+            "inconclusive": 253,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 589,
+            "mean_width": 0.09794054637388644
+          }
+        },
+        "total_spend": 9650176,
+        "mean_spend": 16384.0
+      },
+      "middle": {
+        "n": 280,
+        "classes": {
+          "calibrate_only": 37,
+          "both": 130,
+          "measure_only": 81,
+          "neither": 32
+        },
+        "decisions": {
+          "inconclusive/at_or_below": 13,
+          "at_or_below/at_or_below": 56,
+          "above/above": 74,
+          "above/inconclusive": 44,
+          "at_or_below/inconclusive": 37,
+          "inconclusive/inconclusive": 32,
+          "inconclusive/above": 24
+        },
+        "different_decisions": 118,
+        "transition": [
+          [
+            15,
+            22,
+            0
+          ],
+          [
+            23,
+            116,
+            23
+          ],
+          [
+            2,
+            32,
+            47
+          ]
+        ],
+        "first": 118,
+        "second": 110,
+        "same_winner": 62,
+        "opposite": 2,
+        "repeat_tie": 54,
+        "repeat_changes": {
+          "measure": 63,
+          "calibrate": 69
+        },
+        "mean_discordance": 0.40714285714285714,
+        "squared_gap": 0.21428571428571427,
+        "noise": 0.19285714285714287,
+        "mean_gain": 0.15714285714285714,
+        "hits": {
+          "conditional": 82,
+          "direct": 82,
+          "guarded": 84,
+          "triage": 85,
+          "table": 70,
+          "measure": 81,
+          "calibrate": 37
+        },
+        "repeat_hits": {
+          "conditional": 68,
+          "direct": 73,
+          "guarded": 73,
+          "triage": 73,
+          "table": 62,
+          "measure": 70,
+          "calibrate": 40
+        },
+        "repeated_exclusive": 64,
+        "first_on_repeated": {
+          "conditional": 45,
+          "direct": 47,
+          "guarded": 49,
+          "triage": 49,
+          "table": 37,
+          "measure": 49,
+          "calibrate": 15
+        },
+        "second_on_repeated": {
+          "conditional": 43,
+          "direct": 45,
+          "guarded": 47,
+          "triage": 47,
+          "table": 35,
+          "measure": 47,
+          "calibrate": 17
+        },
+        "predictions": {
+          "brier": {
+            "conditional": 0.21088004241979105,
+            "constant": 0.3170001191665674,
+            "raw": 0.19565069612912012,
+            "table": 0.25595325243232625
+          },
+          "reliability": [
+            {
+              "n": 0,
+              "mean_prediction": null,
+              "measure_wins": 0
+            },
+            {
+              "n": 21,
+              "mean_prediction": 0.3474332907077619,
+              "measure_wins": 9
+            },
+            {
+              "n": 55,
+              "mean_prediction": 0.49798550515501816,
+              "measure_wins": 35
+            },
+            {
+              "n": 42,
+              "mean_prediction": 0.6608694359109524,
+              "measure_wins": 37
+            },
+            {
+              "n": 0,
+              "mean_prediction": null,
+              "measure_wins": 0
+            }
+          ]
+        },
+        "correct_all": {
+          "conditional": 212,
+          "direct": 212,
+          "guarded": 214,
+          "triage": 215,
+          "table": 200,
+          "measure": 211,
+          "calibrate": 167
+        },
+        "actions": {
+          "conditional": {
+            "measure": 123,
+            "calibrate": 157
+          },
+          "direct": {
+            "measure": 138,
+            "calibrate": 142
+          },
+          "guarded": {
+            "measure": 152,
+            "calibrate": 128
+          },
+          "triage": {
+            "measure": 154,
+            "calibrate": 126
+          },
+          "table": {
+            "measure": 121,
+            "calibrate": 159
+          },
+          "measure": {
+            "measure": 280
+          },
+          "calibrate": {
+            "calibrate": 280
+          }
+        }
+      }
+    },
+    "family_R": {
+      "pending": {
+        "n": 1092,
+        "best_realized": 663,
+        "arms": {
+          "conditional": {
+            "actions": {
+              "calibrate": 631,
+              "measure": 461
+            },
+            "correct": 585,
+            "regret": 78,
+            "inconclusive": 507,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 1092,
+            "mean_width": 0.11541060019804296
+          },
+          "direct": {
+            "actions": {
+              "calibrate": 566,
+              "measure": 526
+            },
+            "correct": 584,
+            "regret": 79,
+            "inconclusive": 508,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 1092,
+            "mean_width": 0.11513198577512376
+          },
+          "guarded": {
+            "actions": {
+              "calibrate": 557,
+              "measure": 535
+            },
+            "correct": 586,
+            "regret": 77,
+            "inconclusive": 506,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 1092,
+            "mean_width": 0.11501011294139216
+          },
+          "triage": {
+            "actions": {
+              "calibrate": 549,
+              "measure": 543
+            },
+            "correct": 586,
+            "regret": 77,
+            "inconclusive": 506,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 1092,
+            "mean_width": 0.11498301542807243
+          },
+          "table": {
+            "actions": {
+              "calibrate": 584,
+              "measure": 508
+            },
+            "correct": 573,
+            "regret": 90,
+            "inconclusive": 519,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 1092,
+            "mean_width": 0.11522014757236691
+          },
+          "measure": {
+            "actions": {
+              "measure": 1092
+            },
+            "correct": 545,
+            "regret": 118,
+            "inconclusive": 547,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 1092,
+            "mean_width": 0.11621227977948319
+          },
+          "calibrate": {
+            "actions": {
+              "calibrate": 1092
+            },
+            "correct": 530,
+            "regret": 133,
+            "inconclusive": 562,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 1092,
+            "mean_width": 0.116818234831781
+          }
+        },
+        "total_spend": 17891328,
+        "mean_spend": 16384.0
+      },
+      "middle": {
+        "n": 450,
+        "classes": {
+          "calibrate_only": 90,
+          "both": 196,
+          "neither": 72,
+          "measure_only": 92
+        },
+        "decisions": {
+          "inconclusive/above": 47,
+          "at_or_below/at_or_below": 88,
+          "inconclusive/inconclusive": 72,
+          "above/inconclusive": 39,
+          "inconclusive/at_or_below": 43,
+          "above/above": 108,
+          "at_or_below/inconclusive": 53
+        },
+        "different_decisions": 182,
+        "transition": [
+          [
+            39,
+            43,
+            8
+          ],
+          [
+            35,
+            191,
+            42
+          ],
+          [
+            8,
+            31,
+            53
+          ]
+        ],
+        "first": 182,
+        "second": 185,
+        "same_winner": 92,
+        "opposite": 16,
+        "repeat_tie": 74,
+        "repeat_changes": {
+          "measure": 108,
+          "calibrate": 101
+        },
+        "mean_discordance": 0.4077777777777778,
+        "squared_gap": 0.1688888888888889,
+        "noise": 0.2388888888888889,
+        "mean_gain": 0.0044444444444444444,
+        "hits": {
+          "conditional": 119,
+          "direct": 118,
+          "guarded": 120,
+          "triage": 120,
+          "table": 107,
+          "measure": 92,
+          "calibrate": 90
+        },
+        "repeat_hits": {
+          "conditional": 123,
+          "direct": 128,
+          "guarded": 126,
+          "triage": 126,
+          "table": 116,
+          "measure": 103,
+          "calibrate": 82
+        },
+        "repeated_exclusive": 108,
+        "first_on_repeated": {
+          "conditional": 75,
+          "direct": 76,
+          "guarded": 73,
+          "triage": 73,
+          "table": 67,
+          "measure": 61,
+          "calibrate": 47
+        },
+        "second_on_repeated": {
+          "conditional": 77,
+          "direct": 76,
+          "guarded": 73,
+          "triage": 73,
+          "table": 63,
+          "measure": 61,
+          "calibrate": 47
+        },
+        "predictions": {
+          "brier": {
+            "conditional": 0.23036333172262669,
+            "constant": 0.2690283432089814,
+            "raw": 0.22156059886924664,
+            "table": 0.2504784411897074
+          },
+          "reliability": [
+            {
+              "n": 0,
+              "mean_prediction": null,
+              "measure_wins": 0
+            },
+            {
+              "n": 71,
+              "mean_prediction": 0.34098817851433805,
+              "measure_wins": 29
+            },
+            {
+              "n": 89,
+              "mean_prediction": 0.4912841151481573,
+              "measure_wins": 44
+            },
+            {
+              "n": 22,
+              "mean_prediction": 0.6607382195363182,
+              "measure_wins": 19
+            },
+            {
+              "n": 0,
+              "mean_prediction": null,
+              "measure_wins": 0
+            }
+          ]
+        },
+        "correct_all": {
+          "conditional": 315,
+          "direct": 314,
+          "guarded": 316,
+          "triage": 316,
+          "table": 303,
+          "measure": 288,
+          "calibrate": 286
+        },
+        "actions": {
+          "conditional": {
+            "calibrate": 326,
+            "measure": 124
+          },
+          "direct": {
+            "calibrate": 261,
+            "measure": 189
+          },
+          "guarded": {
+            "calibrate": 252,
+            "measure": 198
+          },
+          "triage": {
+            "calibrate": 244,
+            "measure": 206
+          },
+          "table": {
+            "calibrate": 279,
+            "measure": 171
+          },
+          "measure": {
+            "measure": 450
+          },
+          "calibrate": {
+            "calibrate": 450
+          }
+        }
+      }
+    },
+    "family_S": {
+      "pending": {
+        "n": 1811,
+        "best_realized": 714,
+        "arms": {
+          "conditional": {
+            "actions": {
+              "calibrate": 1014,
+              "measure": 797
+            },
+            "correct": 596,
+            "regret": 118,
+            "inconclusive": 1215,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 1811,
+            "mean_width": 0.14640249107666992
+          },
+          "direct": {
+            "actions": {
+              "calibrate": 943,
+              "measure": 868
+            },
+            "correct": 606,
+            "regret": 108,
+            "inconclusive": 1205,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 1811,
+            "mean_width": 0.14626193016221917
+          },
+          "guarded": {
+            "actions": {
+              "calibrate": 917,
+              "measure": 894
+            },
+            "correct": 610,
+            "regret": 104,
+            "inconclusive": 1201,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 1811,
+            "mean_width": 0.14618450979080697
+          },
+          "triage": {
+            "actions": {
+              "calibrate": 895,
+              "measure": 916
+            },
+            "correct": 609,
+            "regret": 105,
+            "inconclusive": 1202,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 1811,
+            "mean_width": 0.14612222252176407
+          },
+          "table": {
+            "actions": {
+              "calibrate": 904,
+              "measure": 907
+            },
+            "correct": 601,
+            "regret": 113,
+            "inconclusive": 1210,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 1811,
+            "mean_width": 0.14633722882973432
+          },
+          "measure": {
+            "actions": {
+              "measure": 1811
+            },
+            "correct": 543,
+            "regret": 171,
+            "inconclusive": 1268,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 1811,
+            "mean_width": 0.1490904159838523
+          },
+          "calibrate": {
+            "actions": {
+              "calibrate": 1811
+            },
+            "correct": 555,
+            "regret": 159,
+            "inconclusive": 1256,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 1811,
+            "mean_width": 0.14735409922535023
+          }
+        },
+        "total_spend": 29671424,
+        "mean_spend": 16384.0
+      },
+      "middle": {
+        "n": 560,
+        "classes": {
+          "measure_only": 109,
+          "neither": 143,
+          "both": 180,
+          "calibrate_only": 128
+        },
+        "decisions": {
+          "above/inconclusive": 53,
+          "inconclusive/inconclusive": 143,
+          "at_or_below/at_or_below": 88,
+          "above/above": 92,
+          "inconclusive/at_or_below": 67,
+          "at_or_below/inconclusive": 56,
+          "inconclusive/above": 61
+        },
+        "different_decisions": 237,
+        "transition": [
+          [
+            67,
+            59,
+            2
+          ],
+          [
+            73,
+            197,
+            53
+          ],
+          [
+            12,
+            45,
+            52
+          ]
+        ],
+        "first": 237,
+        "second": 259,
+        "same_winner": 119,
+        "opposite": 14,
+        "repeat_tie": 104,
+        "repeat_changes": {
+          "measure": 149,
+          "calibrate": 141
+        },
+        "mean_discordance": 0.44285714285714284,
+        "squared_gap": 0.1875,
+        "noise": 0.25535714285714284,
+        "mean_gain": -0.033928571428571426,
+        "hits": {
+          "conditional": 147,
+          "direct": 157,
+          "guarded": 161,
+          "triage": 160,
+          "table": 152,
+          "measure": 109,
+          "calibrate": 128
+        },
+        "repeat_hits": {
+          "conditional": 171,
+          "direct": 183,
+          "guarded": 185,
+          "triage": 186,
+          "table": 173,
+          "measure": 107,
+          "calibrate": 152
+        },
+        "repeated_exclusive": 133,
+        "first_on_repeated": {
+          "conditional": 86,
+          "direct": 94,
+          "guarded": 94,
+          "triage": 96,
+          "table": 86,
+          "measure": 64,
+          "calibrate": 69
+        },
+        "second_on_repeated": {
+          "conditional": 92,
+          "direct": 96,
+          "guarded": 96,
+          "triage": 96,
+          "table": 88,
+          "measure": 54,
+          "calibrate": 79
+        },
+        "predictions": {
+          "brier": {
+            "conditional": 0.22801026956763762,
+            "constant": 0.256944636512381,
+            "raw": 0.20600306468985288,
+            "table": 0.222762818042025
+          },
+          "reliability": [
+            {
+              "n": 4,
+              "mean_prediction": 0.19178345429725,
+              "measure_wins": 1
+            },
+            {
+              "n": 138,
+              "mean_prediction": 0.3045840178711884,
+              "measure_wins": 47
+            },
+            {
+              "n": 80,
+              "mean_prediction": 0.475854037456075,
+              "measure_wins": 50
+            },
+            {
+              "n": 15,
+              "mean_prediction": 0.6199482401413999,
+              "measure_wins": 11
+            },
+            {
+              "n": 0,
+              "mean_prediction": null,
+              "measure_wins": 0
+            }
+          ]
+        },
+        "correct_all": {
+          "conditional": 327,
+          "direct": 337,
+          "guarded": 341,
+          "triage": 340,
+          "table": 332,
+          "measure": 289,
+          "calibrate": 308
+        },
+        "actions": {
+          "conditional": {
+            "calibrate": 497,
+            "measure": 63
+          },
+          "direct": {
+            "calibrate": 426,
+            "measure": 134
+          },
+          "guarded": {
+            "calibrate": 400,
+            "measure": 160
+          },
+          "triage": {
+            "calibrate": 378,
+            "measure": 182
+          },
+          "table": {
+            "calibrate": 387,
+            "measure": 173
+          },
+          "measure": {
+            "measure": 560
+          },
+          "calibrate": {
+            "calibrate": 560
+          }
+        }
+      }
+    },
+    "family_T": {
+      "pending": {
+        "n": 1234,
+        "best_realized": 660,
+        "arms": {
+          "conditional": {
+            "actions": {
+              "calibrate": 728,
+              "measure": 506
+            },
+            "correct": 572,
+            "regret": 88,
+            "inconclusive": 662,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 1234,
+            "mean_width": 0.12257389469912694
+          },
+          "direct": {
+            "actions": {
+              "calibrate": 704,
+              "measure": 530
+            },
+            "correct": 576,
+            "regret": 84,
+            "inconclusive": 658,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 1234,
+            "mean_width": 0.12242686325213308
+          },
+          "guarded": {
+            "actions": {
+              "calibrate": 666,
+              "measure": 568
+            },
+            "correct": 580,
+            "regret": 80,
+            "inconclusive": 654,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 1234,
+            "mean_width": 0.12220190230671987
+          },
+          "triage": {
+            "actions": {
+              "calibrate": 657,
+              "measure": 577
+            },
+            "correct": 580,
+            "regret": 80,
+            "inconclusive": 654,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 1234,
+            "mean_width": 0.12219289870179226
+          },
+          "table": {
+            "actions": {
+              "calibrate": 660,
+              "measure": 574
+            },
+            "correct": 576,
+            "regret": 84,
+            "inconclusive": 658,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 1234,
+            "mean_width": 0.12238232994656698
+          },
+          "measure": {
+            "actions": {
+              "measure": 1234
+            },
+            "correct": 533,
+            "regret": 127,
+            "inconclusive": 701,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 1234,
+            "mean_width": 0.12444799756269512
+          },
+          "calibrate": {
+            "actions": {
+              "calibrate": 1234
+            },
+            "correct": 530,
+            "regret": 130,
+            "inconclusive": 704,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 1234,
+            "mean_width": 0.12317943467045085
+          }
+        },
+        "total_spend": 20217856,
+        "mean_spend": 16384.0
+      },
+      "middle": {
+        "n": 462,
+        "classes": {
+          "both": 188,
+          "neither": 86,
+          "calibrate_only": 99,
+          "measure_only": 89
+        },
+        "decisions": {
+          "at_or_below/at_or_below": 75,
+          "inconclusive/inconclusive": 86,
+          "inconclusive/above": 58,
+          "above/above": 113,
+          "above/inconclusive": 41,
+          "at_or_below/inconclusive": 48,
+          "inconclusive/at_or_below": 41
+        },
+        "different_decisions": 188,
+        "transition": [
+          [
+            57,
+            33,
+            9
+          ],
+          [
+            46,
+            190,
+            38
+          ],
+          [
+            3,
+            46,
+            40
+          ]
+        ],
+        "first": 188,
+        "second": 193,
+        "same_winner": 97,
+        "opposite": 12,
+        "repeat_tie": 79,
+        "repeat_changes": {
+          "measure": 102,
+          "calibrate": 103
+        },
+        "mean_discordance": 0.41233766233766234,
+        "squared_gap": 0.18398268398268397,
+        "noise": 0.22835497835497837,
+        "mean_gain": -0.021645021645021644,
+        "hits": {
+          "conditional": 124,
+          "direct": 128,
+          "guarded": 132,
+          "triage": 132,
+          "table": 128,
+          "measure": 89,
+          "calibrate": 99
+        },
+        "repeat_hits": {
+          "conditional": 131,
+          "direct": 129,
+          "guarded": 135,
+          "triage": 136,
+          "table": 130,
+          "measure": 87,
+          "calibrate": 106
+        },
+        "repeated_exclusive": 109,
+        "first_on_repeated": {
+          "conditional": 79,
+          "direct": 80,
+          "guarded": 81,
+          "triage": 81,
+          "table": 79,
+          "measure": 43,
+          "calibrate": 66
+        },
+        "second_on_repeated": {
+          "conditional": 75,
+          "direct": 76,
+          "guarded": 81,
+          "triage": 81,
+          "table": 77,
+          "measure": 49,
+          "calibrate": 60
+        },
+        "predictions": {
+          "brier": {
+            "conditional": 0.21852204219493568,
+            "constant": 0.2605206954880729,
+            "raw": 0.19871840180381986,
+            "table": 0.22493121489196724
+          },
+          "reliability": [
+            {
+              "n": 0,
+              "mean_prediction": null,
+              "measure_wins": 0
+            },
+            {
+              "n": 100,
+              "mean_prediction": 0.31328341828348,
+              "measure_wins": 28
+            },
+            {
+              "n": 76,
+              "mean_prediction": 0.47612196753197367,
+              "measure_wins": 51
+            },
+            {
+              "n": 12,
+              "mean_prediction": 0.64496036846825,
+              "measure_wins": 10
+            },
+            {
+              "n": 0,
+              "mean_prediction": null,
+              "measure_wins": 0
+            }
+          ]
+        },
+        "correct_all": {
+          "conditional": 312,
+          "direct": 316,
+          "guarded": 320,
+          "triage": 320,
+          "table": 316,
+          "measure": 277,
+          "calibrate": 287
+        },
+        "actions": {
+          "conditional": {
+            "calibrate": 381,
+            "measure": 81
+          },
+          "direct": {
+            "calibrate": 357,
+            "measure": 105
+          },
+          "guarded": {
+            "calibrate": 319,
+            "measure": 143
+          },
+          "triage": {
+            "calibrate": 310,
+            "measure": 152
+          },
+          "table": {
+            "calibrate": 313,
+            "measure": 149
+          },
+          "measure": {
+            "measure": 462
+          },
+          "calibrate": {
+            "calibrate": 462
+          }
+        }
+      }
+    },
+    "main_8192": {
+      "pending": {
+        "n": 2354,
+        "best_realized": 1266,
+        "arms": {
+          "conditional": {
+            "actions": {
+              "calibrate": 1089,
+              "measure": 1265
+            },
+            "correct": 1099,
+            "regret": 167,
+            "inconclusive": 1255,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 2354,
+            "mean_width": 0.12658893143592242
+          },
+          "direct": {
+            "actions": {
+              "calibrate": 1002,
+              "measure": 1352
+            },
+            "correct": 1107,
+            "regret": 159,
+            "inconclusive": 1247,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 2354,
+            "mean_width": 0.12641479821103205
+          },
+          "guarded": {
+            "actions": {
+              "calibrate": 998,
+              "measure": 1356
+            },
+            "correct": 1113,
+            "regret": 153,
+            "inconclusive": 1241,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 2354,
+            "mean_width": 0.1262686641725734
+          },
+          "triage": {
+            "actions": {
+              "calibrate": 995,
+              "measure": 1359
+            },
+            "correct": 1112,
+            "regret": 154,
+            "inconclusive": 1242,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 2354,
+            "mean_width": 0.12625715221099246
+          },
+          "table": {
+            "actions": {
+              "calibrate": 910,
+              "measure": 1444
+            },
+            "correct": 1108,
+            "regret": 158,
+            "inconclusive": 1246,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 2354,
+            "mean_width": 0.12639006707870265
+          },
+          "measure": {
+            "actions": {
+              "measure": 2354
+            },
+            "correct": 1061,
+            "regret": 205,
+            "inconclusive": 1293,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 2354,
+            "mean_width": 0.126893918573235
+          },
+          "calibrate": {
+            "actions": {
+              "calibrate": 2354
+            },
+            "correct": 948,
+            "regret": 318,
+            "inconclusive": 1406,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 2354,
+            "mean_width": 0.1284553886947438
+          }
+        },
+        "total_spend": 38567936,
+        "mean_spend": 16384.0
+      },
+      "middle": {
+        "n": 866,
+        "classes": {
+          "measure_only": 214,
+          "calibrate_only": 152,
+          "neither": 174,
+          "both": 326
+        },
+        "decisions": {
+          "above/inconclusive": 104,
+          "inconclusive/at_or_below": 63,
+          "inconclusive/inconclusive": 174,
+          "above/above": 186,
+          "at_or_below/at_or_below": 140,
+          "at_or_below/inconclusive": 110,
+          "inconclusive/above": 89
+        },
+        "different_decisions": 366,
+        "transition": [
+          [
+            78,
+            66,
+            8
+          ],
+          [
+            77,
+            337,
+            86
+          ],
+          [
+            15,
+            84,
+            115
+          ]
+        ],
+        "first": 366,
+        "second": 379,
+        "same_winner": 193,
+        "opposite": 23,
+        "repeat_tie": 150,
+        "repeat_changes": {
+          "measure": 205,
+          "calibrate": 208
+        },
+        "mean_discordance": 0.43013856812933027,
+        "squared_gap": 0.19630484988452657,
+        "noise": 0.2338337182448037,
+        "mean_gain": 0.07159353348729793,
+        "hits": {
+          "conditional": 240,
+          "direct": 248,
+          "guarded": 254,
+          "triage": 253,
+          "table": 249,
+          "measure": 214,
+          "calibrate": 152
+        },
+        "repeat_hits": {
+          "conditional": 251,
+          "direct": 266,
+          "guarded": 266,
+          "triage": 266,
+          "table": 264,
+          "measure": 209,
+          "calibrate": 170
+        },
+        "repeated_exclusive": 216,
+        "first_on_repeated": {
+          "conditional": 152,
+          "direct": 156,
+          "guarded": 158,
+          "triage": 158,
+          "table": 156,
+          "measure": 130,
+          "calibrate": 86
+        },
+        "second_on_repeated": {
+          "conditional": 153,
+          "direct": 155,
+          "guarded": 155,
+          "triage": 155,
+          "table": 155,
+          "measure": 123,
+          "calibrate": 93
+        },
+        "predictions": {
+          "brier": {
+            "conditional": 0.22208348680550982,
+            "constant": 0.29002686432187536,
+            "raw": 0.2038348866393572,
+            "table": 0.23266445962131127
+          },
+          "reliability": [
+            {
+              "n": 0,
+              "mean_prediction": null,
+              "measure_wins": 0
+            },
+            {
+              "n": 101,
+              "mean_prediction": 0.34827383163876235,
+              "measure_wins": 36
+            },
+            {
+              "n": 186,
+              "mean_prediction": 0.4919426224247688,
+              "measure_wins": 111
+            },
+            {
+              "n": 79,
+              "mean_prediction": 0.6557122805117721,
+              "measure_wins": 67
+            },
+            {
+              "n": 0,
+              "mean_prediction": null,
+              "measure_wins": 0
+            }
+          ]
+        },
+        "correct_all": {
+          "conditional": 566,
+          "direct": 574,
+          "guarded": 580,
+          "triage": 579,
+          "table": 575,
+          "measure": 540,
+          "calibrate": 478
+        },
+        "actions": {
+          "conditional": {
+            "calibrate": 557,
+            "measure": 309
+          },
+          "direct": {
+            "calibrate": 470,
+            "measure": 396
+          },
+          "guarded": {
+            "calibrate": 466,
+            "measure": 400
+          },
+          "triage": {
+            "calibrate": 463,
+            "measure": 403
+          },
+          "table": {
+            "calibrate": 378,
+            "measure": 488
+          },
+          "measure": {
+            "measure": 866
+          },
+          "calibrate": {
+            "calibrate": 866
+          }
+        }
+      }
+    },
+    "main_8960": {
+      "pending": {
+        "n": 2372,
+        "best_realized": 1227,
+        "arms": {
+          "conditional": {
+            "actions": {
+              "calibrate": 1600,
+              "measure": 772
+            },
+            "correct": 1061,
+            "regret": 166,
+            "inconclusive": 1311,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 2372,
+            "mean_width": 0.12689024976567903
+          },
+          "direct": {
+            "actions": {
+              "calibrate": 1512,
+              "measure": 860
+            },
+            "correct": 1066,
+            "regret": 161,
+            "inconclusive": 1306,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 2372,
+            "mean_width": 0.1266995837302229
+          },
+          "guarded": {
+            "actions": {
+              "calibrate": 1429,
+              "measure": 943
+            },
+            "correct": 1072,
+            "regret": 155,
+            "inconclusive": 1300,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 2372,
+            "mean_width": 0.12656670880521692
+          },
+          "triage": {
+            "actions": {
+              "calibrate": 1391,
+              "measure": 981
+            },
+            "correct": 1073,
+            "regret": 154,
+            "inconclusive": 1299,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 2372,
+            "mean_width": 0.12650915464633464
+          },
+          "table": {
+            "actions": {
+              "calibrate": 1556,
+              "measure": 816
+            },
+            "correct": 1037,
+            "regret": 190,
+            "inconclusive": 1335,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 2372,
+            "mean_width": 0.12681450866277383
+          },
+          "measure": {
+            "actions": {
+              "measure": 2372
+            },
+            "correct": 965,
+            "regret": 262,
+            "inconclusive": 1407,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 2372,
+            "mean_width": 0.12996363213566792
+          },
+          "calibrate": {
+            "actions": {
+              "calibrate": 2372
+            },
+            "correct": 1003,
+            "regret": 224,
+            "inconclusive": 1369,
+            "wrong": 0,
+            "failed": 0,
+            "covered": 2372,
+            "mean_width": 0.1272049769576487
+          }
+        },
+        "total_spend": 38862848,
+        "mean_spend": 16384.0
+      },
+      "middle": {
+        "n": 886,
+        "classes": {
+          "calibrate_only": 202,
+          "measure_only": 157,
+          "both": 368,
+          "neither": 159
+        },
+        "decisions": {
+          "inconclusive/above": 101,
+          "above/inconclusive": 73,
+          "at_or_below/at_or_below": 167,
+          "above/above": 201,
+          "inconclusive/at_or_below": 101,
+          "inconclusive/inconclusive": 159,
+          "at_or_below/inconclusive": 84
+        },
+        "different_decisions": 359,
+        "transition": [
+          [
+            100,
+            91,
+            11
+          ],
+          [
+            100,
+            357,
+            70
+          ],
+          [
+            10,
+            70,
+            77
+          ]
+        ],
+        "first": 359,
+        "second": 368,
+        "same_winner": 177,
+        "opposite": 21,
+        "repeat_tie": 161,
+        "repeat_changes": {
+          "measure": 217,
+          "calibrate": 206
+        },
+        "mean_discordance": 0.4102708803611738,
+        "squared_gap": 0.17607223476297967,
+        "noise": 0.23419864559819414,
+        "mean_gain": -0.050790067720090294,
+        "hits": {
+          "conditional": 232,
+          "direct": 237,
+          "guarded": 243,
+          "triage": 244,
+          "table": 208,
+          "measure": 157,
+          "calibrate": 202
+        },
+        "repeat_hits": {
+          "conditional": 242,
+          "direct": 247,
+          "guarded": 253,
+          "triage": 255,
+          "table": 217,
+          "measure": 158,
+          "calibrate": 210
+        },
+        "repeated_exclusive": 198,
+        "first_on_repeated": {
+          "conditional": 133,
+          "direct": 141,
+          "guarded": 139,
+          "triage": 141,
+          "table": 113,
+          "measure": 87,
+          "calibrate": 111
+        },
+        "second_on_repeated": {
+          "conditional": 134,
+          "direct": 138,
+          "guarded": 142,
+          "triage": 142,
+          "table": 108,
+          "measure": 88,
+          "calibrate": 110
+        },
+        "predictions": {
+          "brier": {
+            "conditional": 0.2246462201348603,
+            "constant": 0.25095573757402556,
+            "raw": 0.20888308773829412,
+            "table": 0.23876385553702253
+          },
+          "reliability": [
+            {
+              "n": 4,
+              "mean_prediction": 0.19178345429725,
+              "measure_wins": 1
+            },
+            {
+              "n": 229,
+              "mean_prediction": 0.30432986497134495,
+              "measure_wins": 77
+            },
+            {
+              "n": 114,
+              "mean_prediction": 0.47250661218965795,
+              "measure_wins": 69
+            },
+            {
+              "n": 12,
+              "mean_prediction": 0.6275195834474167,
+              "measure_wins": 10
+            },
+            {
+              "n": 0,
+              "mean_prediction": null,
+              "measure_wins": 0
+            }
+          ]
+        },
+        "correct_all": {
+          "conditional": 600,
+          "direct": 605,
+          "guarded": 611,
+          "triage": 612,
+          "table": 576,
+          "measure": 525,
+          "calibrate": 570
+        },
+        "actions": {
+          "conditional": {
+            "calibrate": 804,
+            "measure": 82
+          },
+          "direct": {
+            "calibrate": 716,
+            "measure": 170
+          },
+          "guarded": {
+            "calibrate": 633,
+            "measure": 253
+          },
+          "triage": {
+            "calibrate": 595,
+            "measure": 291
+          },
+          "table": {
+            "calibrate": 760,
+            "measure": 126
+          },
+          "measure": {
+            "measure": 886
+          },
+          "calibrate": {
+            "calibrate": 886
+          }
+        }
+      }
+    }
+  },
+  "all_pending_pairs": {
+    "n": 4726,
+    "classes": {
+      "measure_only": 542,
+      "calibrate_only": 467,
+      "neither": 2233,
+      "both": 1484
+    },
+    "decisions": {
+      "above/inconclusive": 267,
+      "inconclusive/at_or_below": 209,
+      "inconclusive/inconclusive": 2233,
+      "above/above": 820,
+      "inconclusive/above": 258,
+      "at_or_below/at_or_below": 664,
+      "at_or_below/inconclusive": 275
+    },
+    "different_decisions": 1009,
+    "transition": [
+      [
+        220,
+        228,
+        19
+      ],
+      [
+        250,
+        3235,
+        232
+      ],
+      [
+        27,
+        246,
+        269
+      ]
+    ],
+    "first": 1009,
+    "second": 1017,
+    "same_winner": 489,
+    "opposite": 46,
+    "repeat_tie": 474,
+    "repeat_changes": {
+      "measure": 643,
+      "calibrate": 533
+    },
+    "mean_discordance": 0.21434617012272536,
+    "squared_gap": 0.09373677528565383,
+    "noise": 0.12060939483707152,
+    "mean_gain": 0.015869657215404148
+  },
+  "promote": false
+}

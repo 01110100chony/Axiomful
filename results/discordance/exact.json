@@ -1,0 +1,28 @@
+{
+  "chance": {
+    "first_pair": {
+      "00": "1/4",
+      "01": "1/4",
+      "10": "1/4",
+      "11": "1/4"
+    },
+    "discordance": "1/2",
+    "same": "1/8",
+    "reversal": "1/8",
+    "squared_gap": "0",
+    "noise": "1/2"
+  },
+  "deterministic_mixture": {
+    "first_pair": {
+      "00": "1/4",
+      "01": "1/4",
+      "10": "1/4",
+      "11": "1/4"
+    },
+    "discordance": "1/2",
+    "same": "1/2",
+    "reversal": "0",
+    "squared_gap": "1/2",
+    "noise": "0"
+  }
+}

@@ -1,0 +1,1691 @@
+{
+  "inputs": {
+    "protocol.json": "1f1256d58cafe96f48dbec677b4de057d8174f292fd62944d30318f4ffa2e32e",
+    "PROTOCOL.md": "fde6c1df7e79284dffb3ee12343d2dc4747e78fe96973b311644f75c03f8daa9",
+    "model.json": "102665c5e14169886d42ea7c277dfef8cb475bdda11f02061af25e926d527d7d",
+    "design.py": "0edb96d78935275a74eb8846b86284caae2d7efb3f90c9d82d3bcbe217309202",
+    "fit.py": "f57b88bc2f79aa2c50651bcfb2b33c5a9deb650694e9d6d66c28b0bfbc39010e",
+    "simulate.py": "6845ec9b74c1fce3b79a13217c0250f03e89f914858ed9ac13a5bac1464d6e92",
+    "../winner/design.py": "5ecc02c8e69ea7a03ddb54e41a58d2f9bf1e7cfe8452aaca9ef5f3bd2b43fa0b"
+  },
+  "failures": 0,
+  "n": 6000,
+  "spend": 58150912,
+  "first": {
+    "n": 3551,
+    "losses": 210,
+    "wins": 463,
+    "ties": 2878,
+    "net": {
+      "selective": 3,
+      "triage": 0,
+      "score_only": 3,
+      "flip_alert": -89,
+      "measure": -125,
+      "calibrate": -128
+    }
+  },
+  "repeat": {
+    "n": 3551,
+    "losses": 220,
+    "wins": 481,
+    "ties": 2850,
+    "net": {
+      "selective": 3,
+      "triage": 0,
+      "score_only": 4,
+      "flip_alert": -99,
+      "measure": -122,
+      "calibrate": -139
+    }
+  },
+  "intervals": {
+    "precision_full": {
+      "n": 703,
+      "events": 120,
+      "estimate": 0.17069701280227595,
+      "low": "634418839/5000000000",
+      "high": "34647117/156250000"
+    },
+    "sensitivity_full": {
+      "n": 210,
+      "events": 120,
+      "estimate": 0.5714285714285714,
+      "low": "4553338521/10000000000",
+      "high": "426433343/625000000"
+    },
+    "precision_score": {
+      "n": 698,
+      "events": 120,
+      "estimate": 0.17191977077363896,
+      "low": "319539257/2500000000",
+      "high": "446559487/2000000000"
+    },
+    "sensitivity_score": {
+      "n": 210,
+      "events": 120,
+      "estimate": 0.5714285714285714,
+      "low": "4553338521/10000000000",
+      "high": "426433343/625000000"
+    },
+    "sensitivity_gain_score": {
+      "n": 210,
+      "wins": 2,
+      "losses": 2,
+      "estimate": 0.0,
+      "low": "-3583345229352045591/50000000000000000000",
+      "high": "3583345229352045591/50000000000000000000",
+      "discordance": [
+        "8421453/5000000000",
+        "729813693/10000000000"
+      ],
+      "conditional_win": [
+        "90054813/10000000000",
+        "9909945187/10000000000"
+      ]
+    },
+    "false_positive_gain_score": {
+      "n": 3341,
+      "wins": 22,
+      "losses": 17,
+      "estimate": 0.00149655791679138,
+      "low": "-48378764731175927/6250000000000000000",
+      "high": "73276817077516809/6250000000000000000",
+      "discordance": [
+        "16210303/2500000000",
+        "95754419/5000000000"
+      ],
+      "conditional_win": [
+        "744762067/2500000000",
+        "2015257811/2500000000"
+      ]
+    },
+    "precision_raw": {
+      "n": 687,
+      "events": 123,
+      "estimate": 0.17903930131004367,
+      "low": "83606797/625000000",
+      "high": "2315182289/10000000000"
+    },
+    "sensitivity_raw": {
+      "n": 210,
+      "events": 123,
+      "estimate": 0.5857142857142857,
+      "low": "2347999249/5000000000",
+      "high": "6955521081/10000000000"
+    },
+    "sensitivity_gain_raw": {
+      "n": 210,
+      "wins": 1,
+      "losses": 4,
+      "estimate": -0.014285714285714285,
+      "low": "-4035691112272337777/50000000000000000000",
+      "high": "3220010377527354453/50000000000000000000",
+      "discordance": [
+        "30098761/10000000000",
+        "807293501/10000000000"
+      ],
+      "conditional_win": [
+        "961723/10000000000",
+        "8988648953/10000000000"
+      ]
+    },
+    "false_positive_gain_raw": {
+      "n": 3341,
+      "wins": 49,
+      "losses": 30,
+      "estimate": 0.005686920083807243,
+      "low": "-1192387709640903/250000000000000000",
+      "high": "1211338074639213/62500000000000000",
+      "discordance": [
+        "39739967/2500000000",
+        "1680493/50000000"
+      ],
+      "conditional_win": [
+        "4290453629/10000000000",
+        "1970823041/2500000000"
+      ]
+    },
+    "precision_gap": {
+      "n": 771,
+      "events": 5,
+      "estimate": 0.00648508430609598,
+      "low": "2037477/2500000000",
+      "high": "112344741/5000000000"
+    },
+    "sensitivity_gap": {
+      "n": 210,
+      "events": 5,
+      "estimate": 0.023809523809523808,
+      "low": "30098761/10000000000",
+      "high": "807293501/10000000000"
+    },
+    "sensitivity_gain_gap": {
+      "n": 210,
+      "wins": 116,
+      "losses": 1,
+      "estimate": 0.5476190476190477,
+      "low": "4603640338682456733/12500000000000000000",
+      "high": "33446783803487704351/50000000000000000000",
+      "discordance": [
+        "2205804771/5000000000",
+        "6689411749/10000000000"
+      ],
+      "conditional_win": [
+        "4587057023/5000000000",
+        "9999958899/10000000000"
+      ]
+    },
+    "precision_reversal": {
+      "n": 680,
+      "events": 47,
+      "estimate": 0.06911764705882353,
+      "low": "411550553/10000000000",
+      "high": "1069481977/10000000000"
+    },
+    "sensitivity_reversal": {
+      "n": 210,
+      "events": 47,
+      "estimate": 0.22380952380952382,
+      "low": "1377581207/10000000000",
+      "high": "3301705401/10000000000"
+    },
+    "sensitivity_gain_reversal": {
+      "n": 210,
+      "wins": 97,
+      "losses": 24,
+      "estimate": 0.3476190476190476,
+      "low": "231434088678484263/1562500000000000000",
+      "high": "554766665715252651/1000000000000000000",
+      "discordance": [
+        "4600787841/10000000000",
+        "3433616871/5000000000"
+      ],
+      "conditional_win": [
+        "206553143/312500000",
+        "361569181/400000000"
+      ]
+    },
+    "unflagged_loss": {
+      "n": 2848,
+      "events": 90,
+      "estimate": 0.03160112359550562,
+      "low": "43702751/2000000000",
+      "high": "439019161/10000000000"
+    },
+    "exclusive_high": {
+      "n": 329,
+      "events": 120,
+      "estimate": 0.364741641337386,
+      "low": "1397804739/5000000000",
+      "high": "4562519033/10000000000"
+    },
+    "exclusive_low": {
+      "n": 344,
+      "events": 90,
+      "estimate": 0.2616279069767442,
+      "low": "1878889501/10000000000",
+      "high": "3460553519/10000000000"
+    },
+    "gain_triage": {
+      "n": 3551,
+      "wins": 9,
+      "losses": 6,
+      "estimate": 0.0008448324415657561,
+      "low": "-35709867703109929/6250000000000000000",
+      "high": "48638077015971569/6250000000000000000",
+      "discordance": [
+        "1517247/1000000000",
+        "22871807/2500000000"
+      ],
+      "conditional_win": [
+        "938694953/5000000000",
+        "4626551567/5000000000"
+      ]
+    },
+    "gain_score_only": {
+      "n": 3551,
+      "wins": 4,
+      "losses": 4,
+      "estimate": 0.0,
+      "low": "-69888124524822851/12500000000000000000",
+      "high": "69888124524822851/12500000000000000000",
+      "discordance": [
+        "4952167/10000000000",
+        "31303051/5000000000"
+      ],
+      "conditional_win": [
+        "267370199/5000000000",
+        "4732629801/5000000000"
+      ]
+    },
+    "gain_flip_alert": {
+      "n": 3551,
+      "wins": 206,
+      "losses": 114,
+      "estimate": 0.02590819487468319,
+      "low": "19184605727534037/2500000000000000000",
+      "high": "490999805376547251/10000000000000000000",
+      "discordance": [
+        "187493803/2500000000",
+        "1070077961/10000000000"
+      ],
+      "conditional_win": [
+        "1102321279/2000000000",
+        "1458844891/2000000000"
+      ]
+    },
+    "gain_measure": {
+      "n": 3551,
+      "wins": 239,
+      "losses": 111,
+      "estimate": 0.03604618417347226,
+      "low": "794274687796003959/50000000000000000000",
+      "high": "37976572859255001/625000000000000000",
+      "discordance": [
+        "827789379/10000000000",
+        "1160856603/10000000000"
+      ],
+      "conditional_win": [
+        "5959513021/10000000000",
+        "95214267/125000000"
+      ]
+    },
+    "gain_calibrate": {
+      "n": 3551,
+      "wins": 227,
+      "losses": 96,
+      "estimate": 0.03689101661503802,
+      "low": "107194144343676111/6250000000000000000",
+      "high": "7627697575590383/125000000000000000",
+      "discordance": [
+        "94717319/1250000000",
+        "215834767/2000000000"
+      ],
+      "conditional_win": [
+        "6131726969/10000000000",
+        "97840449/125000000"
+      ]
+    },
+    "blind": {
+      "n": 3551,
+      "wins": 120,
+      "losses": 209,
+      "estimate": -0.025063362433117433,
+      "low": "-241899507052003867/5000000000000000000",
+      "high": "-84573561114226569/12500000000000000000",
+      "discordance": [
+        "193319407/2500000000",
+        "219470647/2000000000"
+      ],
+      "conditional_win": [
+        "1397804739/5000000000",
+        "4562519033/10000000000"
+      ]
+    },
+    "matched": {
+      "n": 414,
+      "wins": 27,
+      "losses": 6,
+      "estimate": 0.050724637681159424,
+      "low": "27922618974113613/12500000000000000000",
+      "high": "1557109485743962203/12500000000000000000",
+      "discordance": [
+        "424450071/10000000000",
+        "332032341/2500000000"
+      ],
+      "conditional_win": [
+        "1315785403/2500000000",
+        "9689631983/10000000000"
+      ]
+    }
+  },
+  "screening": true,
+  "incremental": false,
+  "adopt": false,
+  "screen": {
+    "full": {
+      "high": {
+        "n": 703,
+        "losses": 120,
+        "wins": 209,
+        "ties": 374,
+        "net": {
+          "selective": 4,
+          "triage": 0,
+          "score_only": 4,
+          "flip_alert": -89,
+          "measure": -43,
+          "calibrate": -46
+        }
+      },
+      "low": {
+        "n": 2848,
+        "losses": 90,
+        "wins": 254,
+        "ties": 2504,
+        "net": {
+          "selective": -1,
+          "triage": 0,
+          "score_only": -1,
+          "flip_alert": 0,
+          "measure": -82,
+          "calibrate": -82
+        }
+      },
+      "auc": 0.8294166274711022,
+      "mean": 0.06680537322853901,
+      "brier": 0.051075877467720326,
+      "full_minus_brier": 0.0,
+      "paired_se": 0.0,
+      "calibration": [
+        {
+          "n": 1751,
+          "mean": 0.0047258400077001715,
+          "losses": 3
+        },
+        {
+          "n": 288,
+          "mean": 0.03656030215829861,
+          "losses": 11
+        },
+        {
+          "n": 386,
+          "mean": 0.0737765844735829,
+          "losses": 29
+        },
+        {
+          "n": 839,
+          "mean": 0.15088399853915613,
+          "losses": 105
+        },
+        {
+          "n": 287,
+          "mean": 0.22073913267705228,
+          "losses": 62
+        }
+      ]
+    },
+    "score": {
+      "high": {
+        "n": 698,
+        "losses": 120,
+        "wins": 206,
+        "ties": 372,
+        "net": {
+          "selective": 4,
+          "triage": 0,
+          "score_only": 4,
+          "flip_alert": -83,
+          "measure": -41,
+          "calibrate": -45
+        }
+      },
+      "low": {
+        "n": 2853,
+        "losses": 90,
+        "wins": 257,
+        "ties": 2506,
+        "net": {
+          "selective": -1,
+          "triage": 0,
+          "score_only": -1,
+          "flip_alert": -6,
+          "measure": -84,
+          "calibrate": -83
+        }
+      },
+      "auc": 0.8295049956528556,
+      "mean": 0.06677675511977077,
+      "brier": 0.051063371026096455,
+      "full_minus_brier": 1.2506441623866491e-05,
+      "paired_se": 3.3283171458481723e-05,
+      "calibration": [
+        {
+          "n": 1755,
+          "mean": 0.004694150082719658,
+          "losses": 4
+        },
+        {
+          "n": 286,
+          "mean": 0.036909602367860145,
+          "losses": 12
+        },
+        {
+          "n": 382,
+          "mean": 0.07386695715050262,
+          "losses": 28
+        },
+        {
+          "n": 852,
+          "mean": 0.15110558349905284,
+          "losses": 106
+        },
+        {
+          "n": 276,
+          "mean": 0.22235776443927535,
+          "losses": 60
+        }
+      ]
+    },
+    "raw": {
+      "high": {
+        "n": 687,
+        "losses": 123,
+        "wins": 203,
+        "ties": 361,
+        "net": {
+          "selective": 4,
+          "triage": 0,
+          "score_only": 4,
+          "flip_alert": -76,
+          "measure": -46,
+          "calibrate": -34
+        }
+      },
+      "low": {
+        "n": 2864,
+        "losses": 87,
+        "wins": 260,
+        "ties": 2517,
+        "net": {
+          "selective": -1,
+          "triage": 0,
+          "score_only": -1,
+          "flip_alert": -13,
+          "measure": -79,
+          "calibrate": -94
+        }
+      },
+      "auc": 0.8305297815025442,
+      "mean": 0.06313098929088595,
+      "brier": 0.05092662519278595,
+      "full_minus_brier": 0.00014925227493437198,
+      "paired_se": 0.00010054312876506408,
+      "calibration": [
+        {
+          "n": 1786,
+          "mean": 0.004008961220669653,
+          "losses": 4
+        },
+        {
+          "n": 288,
+          "mean": 0.03585883658972222,
+          "losses": 13
+        },
+        {
+          "n": 412,
+          "mean": 0.0740112594811699,
+          "losses": 31
+        },
+        {
+          "n": 838,
+          "mean": 0.15051561860542723,
+          "losses": 109
+        },
+        {
+          "n": 227,
+          "mean": 0.22055535681229074,
+          "losses": 53
+        }
+      ]
+    },
+    "gap": {
+      "high": {
+        "n": 771,
+        "losses": 5,
+        "wins": 5,
+        "ties": 761,
+        "net": {
+          "selective": 0,
+          "triage": 0,
+          "score_only": 0,
+          "flip_alert": 1,
+          "measure": 1,
+          "calibrate": -1
+        }
+      },
+      "low": {
+        "n": 2780,
+        "losses": 205,
+        "wins": 458,
+        "ties": 2117,
+        "net": {
+          "selective": 3,
+          "triage": 0,
+          "score_only": 3,
+          "flip_alert": -90,
+          "measure": -126,
+          "calibrate": -127
+        }
+      },
+      "auc": 0.34739385128490186
+    },
+    "reversal": {
+      "high": {
+        "n": 680,
+        "losses": 47,
+        "wins": 60,
+        "ties": 573,
+        "net": {
+          "selective": -1,
+          "triage": 0,
+          "score_only": -2,
+          "flip_alert": -10,
+          "measure": -3,
+          "calibrate": -10
+        }
+      },
+      "low": {
+        "n": 2871,
+        "losses": 163,
+        "wins": 403,
+        "ties": 2305,
+        "net": {
+          "selective": 4,
+          "triage": 0,
+          "score_only": 5,
+          "flip_alert": -79,
+          "measure": -122,
+          "calibrate": -118
+        }
+      },
+      "auc": 0.6470589073701914
+    }
+  },
+  "screen_repeat": {
+    "full": {
+      "high": {
+        "n": 703,
+        "losses": 120,
+        "wins": 219,
+        "ties": 364,
+        "net": {
+          "selective": 4,
+          "triage": 0,
+          "score_only": 5,
+          "flip_alert": -99,
+          "measure": -43,
+          "calibrate": -56
+        }
+      },
+      "low": {
+        "n": 2848,
+        "losses": 100,
+        "wins": 262,
+        "ties": 2486,
+        "net": {
+          "selective": -1,
+          "triage": 0,
+          "score_only": -1,
+          "flip_alert": 0,
+          "measure": -79,
+          "calibrate": -83
+        }
+      },
+      "auc": 0.8174544908708824,
+      "mean": 0.06680537322853901,
+      "brier": 0.05355169854544266,
+      "full_minus_brier": 0.0,
+      "paired_se": 0.0,
+      "calibration": [
+        {
+          "n": 1751,
+          "mean": 0.0047258400077001715,
+          "losses": 7
+        },
+        {
+          "n": 288,
+          "mean": 0.03656030215829861,
+          "losses": 12
+        },
+        {
+          "n": 386,
+          "mean": 0.0737765844735829,
+          "losses": 30
+        },
+        {
+          "n": 839,
+          "mean": 0.15088399853915613,
+          "losses": 114
+        },
+        {
+          "n": 287,
+          "mean": 0.22073913267705228,
+          "losses": 57
+        }
+      ]
+    },
+    "score": {
+      "high": {
+        "n": 698,
+        "losses": 121,
+        "wins": 218,
+        "ties": 359,
+        "net": {
+          "selective": 3,
+          "triage": 0,
+          "score_only": 4,
+          "flip_alert": -95,
+          "measure": -42,
+          "calibrate": -55
+        }
+      },
+      "low": {
+        "n": 2853,
+        "losses": 99,
+        "wins": 263,
+        "ties": 2491,
+        "net": {
+          "selective": 0,
+          "triage": 0,
+          "score_only": 0,
+          "flip_alert": -4,
+          "measure": -80,
+          "calibrate": -84
+        }
+      },
+      "auc": 0.8176837422559428,
+      "mean": 0.06677675511977077,
+      "brier": 0.053540797851618284,
+      "full_minus_brier": 1.0900693824373845e-05,
+      "paired_se": 3.47275530314426e-05,
+      "calibration": [
+        {
+          "n": 1755,
+          "mean": 0.004694150082719658,
+          "losses": 8
+        },
+        {
+          "n": 286,
+          "mean": 0.036909602367860145,
+          "losses": 11
+        },
+        {
+          "n": 382,
+          "mean": 0.07386695715050262,
+          "losses": 33
+        },
+        {
+          "n": 852,
+          "mean": 0.15110558349905284,
+          "losses": 110
+        },
+        {
+          "n": 276,
+          "mean": 0.22235776443927535,
+          "losses": 58
+        }
+      ]
+    },
+    "raw": {
+      "high": {
+        "n": 687,
+        "losses": 122,
+        "wins": 216,
+        "ties": 349,
+        "net": {
+          "selective": 2,
+          "triage": 0,
+          "score_only": 3,
+          "flip_alert": -94,
+          "measure": -46,
+          "calibrate": -48
+        }
+      },
+      "low": {
+        "n": 2864,
+        "losses": 98,
+        "wins": 265,
+        "ties": 2501,
+        "net": {
+          "selective": 1,
+          "triage": 0,
+          "score_only": 1,
+          "flip_alert": -5,
+          "measure": -76,
+          "calibrate": -91
+        }
+      },
+      "auc": 0.8184192571163451,
+      "mean": 0.06313098929088595,
+      "brier": 0.053463465351789044,
+      "full_minus_brier": 8.823319365360603e-05,
+      "paired_se": 0.00010105685151987757,
+      "calibration": [
+        {
+          "n": 1786,
+          "mean": 0.004008961220669653,
+          "losses": 9
+        },
+        {
+          "n": 288,
+          "mean": 0.03585883658972222,
+          "losses": 13
+        },
+        {
+          "n": 412,
+          "mean": 0.0740112594811699,
+          "losses": 34
+        },
+        {
+          "n": 838,
+          "mean": 0.15051561860542723,
+          "losses": 116
+        },
+        {
+          "n": 227,
+          "mean": 0.22055535681229074,
+          "losses": 48
+        }
+      ]
+    },
+    "gap": {
+      "high": {
+        "n": 771,
+        "losses": 2,
+        "wins": 1,
+        "ties": 768,
+        "net": {
+          "selective": 0,
+          "triage": 0,
+          "score_only": 0,
+          "flip_alert": 1,
+          "measure": 1,
+          "calibrate": 0
+        }
+      },
+      "low": {
+        "n": 2780,
+        "losses": 218,
+        "wins": 480,
+        "ties": 2082,
+        "net": {
+          "selective": 3,
+          "triage": 0,
+          "score_only": 4,
+          "flip_alert": -100,
+          "measure": -123,
+          "calibrate": -139
+        }
+      },
+      "auc": 0.3504025545154335
+    },
+    "reversal": {
+      "high": {
+        "n": 680,
+        "losses": 51,
+        "wins": 54,
+        "ties": 575,
+        "net": {
+          "selective": -1,
+          "triage": 0,
+          "score_only": -1,
+          "flip_alert": -10,
+          "measure": 5,
+          "calibrate": -8
+        }
+      },
+      "low": {
+        "n": 2871,
+        "losses": 169,
+        "wins": 427,
+        "ties": 2275,
+        "net": {
+          "selective": 4,
+          "triage": 0,
+          "score_only": 5,
+          "flip_alert": -89,
+          "measure": -127,
+          "calibrate": -131
+        }
+      },
+      "auc": 0.6474645888485576
+    }
+  },
+  "transition": {
+    "all": [
+      [
+        245,
+        196,
+        22
+      ],
+      [
+        219,
+        2555,
+        104
+      ],
+      [
+        17,
+        99,
+        94
+      ]
+    ],
+    "high": [
+      [
+        117,
+        79,
+        13
+      ],
+      [
+        94,
+        230,
+        50
+      ],
+      [
+        8,
+        55,
+        57
+      ]
+    ],
+    "low": [
+      [
+        128,
+        117,
+        9
+      ],
+      [
+        125,
+        2325,
+        54
+      ],
+      [
+        9,
+        44,
+        37
+      ]
+    ]
+  },
+  "safety": {
+    "selective": {
+      "n": 6000,
+      "actions": {
+        "stop": 2449,
+        "measure": 1966,
+        "calibrate": 1585
+      },
+      "correct": 3882,
+      "wrong": 0,
+      "covered": 6000,
+      "failed": 0,
+      "inconclusive": 2118,
+      "width": 0.13507615471932344
+    },
+    "triage": {
+      "n": 6000,
+      "actions": {
+        "stop": 2449,
+        "measure": 1992,
+        "calibrate": 1559
+      },
+      "correct": 3879,
+      "wrong": 0,
+      "covered": 6000,
+      "failed": 0,
+      "inconclusive": 2121,
+      "width": 0.13505024369413351
+    },
+    "score_only": {
+      "n": 6000,
+      "actions": {
+        "stop": 2449,
+        "measure": 1962,
+        "calibrate": 1589
+      },
+      "correct": 3882,
+      "wrong": 0,
+      "covered": 6000,
+      "failed": 0,
+      "inconclusive": 2118,
+      "width": 0.13506917729748003
+    },
+    "flip_alert": {
+      "n": 6000,
+      "actions": {
+        "stop": 2449,
+        "measure": 1951,
+        "calibrate": 1600
+      },
+      "correct": 3790,
+      "wrong": 0,
+      "covered": 6000,
+      "failed": 0,
+      "inconclusive": 2210,
+      "width": 0.13534830592532124
+    },
+    "measure": {
+      "n": 6000,
+      "actions": {
+        "stop": 2449,
+        "measure": 3551
+      },
+      "correct": 3754,
+      "wrong": 0,
+      "covered": 6000,
+      "failed": 0,
+      "inconclusive": 2246,
+      "width": 0.13575572765156946
+    },
+    "calibrate": {
+      "n": 6000,
+      "actions": {
+        "stop": 2449,
+        "calibrate": 3551
+      },
+      "correct": 3751,
+      "wrong": 0,
+      "covered": 6000,
+      "failed": 0,
+      "inconclusive": 2249,
+      "width": 0.1354324549824238
+    }
+  },
+  "switches": {
+    "score_only": {
+      "first": {
+        "n": 42,
+        "losses": 8,
+        "wins": 5,
+        "ties": 29,
+        "net": {
+          "selective": 4,
+          "triage": 0,
+          "score_only": 3,
+          "flip_alert": 4,
+          "measure": 0,
+          "calibrate": 3
+        }
+      },
+      "second": {
+        "n": 42,
+        "losses": 9,
+        "wins": 5,
+        "ties": 28,
+        "net": {
+          "selective": 1,
+          "triage": 0,
+          "score_only": 4,
+          "flip_alert": 5,
+          "measure": 0,
+          "calibrate": 4
+        }
+      },
+      "transition": [
+        [
+          3,
+          2,
+          0
+        ],
+        [
+          2,
+          20,
+          7
+        ],
+        [
+          0,
+          6,
+          2
+        ]
+      ]
+    },
+    "flip_alert": {
+      "first": {
+        "n": 703,
+        "losses": 120,
+        "wins": 209,
+        "ties": 374,
+        "net": {
+          "selective": 4,
+          "triage": 0,
+          "score_only": 4,
+          "flip_alert": -89,
+          "measure": -43,
+          "calibrate": -46
+        }
+      },
+      "second": {
+        "n": 703,
+        "losses": 120,
+        "wins": 219,
+        "ties": 364,
+        "net": {
+          "selective": 4,
+          "triage": 0,
+          "score_only": 5,
+          "flip_alert": -99,
+          "measure": -43,
+          "calibrate": -56
+        }
+      },
+      "transition": [
+        [
+          117,
+          79,
+          13
+        ],
+        [
+          94,
+          230,
+          50
+        ],
+        [
+          8,
+          55,
+          57
+        ]
+      ]
+    },
+    "measure": {
+      "first": {
+        "n": 1559,
+        "losses": 107,
+        "wins": 232,
+        "ties": 1220,
+        "net": {
+          "selective": 0,
+          "triage": 0,
+          "score_only": 0,
+          "flip_alert": -43,
+          "measure": -125,
+          "calibrate": 0
+        }
+      },
+      "second": {
+        "n": 1559,
+        "losses": 122,
+        "wins": 244,
+        "ties": 1193,
+        "net": {
+          "selective": 1,
+          "triage": 0,
+          "score_only": 0,
+          "flip_alert": -43,
+          "measure": -122,
+          "calibrate": 0
+        }
+      },
+      "transition": [
+        [
+          116,
+          103,
+          13
+        ],
+        [
+          122,
+          1042,
+          56
+        ],
+        [
+          6,
+          48,
+          53
+        ]
+      ]
+    },
+    "calibrate": {
+      "first": {
+        "n": 1992,
+        "losses": 103,
+        "wins": 231,
+        "ties": 1658,
+        "net": {
+          "selective": 3,
+          "triage": 0,
+          "score_only": 3,
+          "flip_alert": -46,
+          "measure": 0,
+          "calibrate": -128
+        }
+      },
+      "second": {
+        "n": 1992,
+        "losses": 98,
+        "wins": 237,
+        "ties": 1657,
+        "net": {
+          "selective": 2,
+          "triage": 0,
+          "score_only": 4,
+          "flip_alert": -56,
+          "measure": 0,
+          "calibrate": -139
+        }
+      },
+      "transition": [
+        [
+          129,
+          93,
+          9
+        ],
+        [
+          97,
+          1513,
+          48
+        ],
+        [
+          11,
+          51,
+          41
+        ]
+      ]
+    },
+    "selective": {
+      "first": {
+        "n": 44,
+        "losses": 9,
+        "wins": 6,
+        "ties": 29,
+        "net": {
+          "selective": 3,
+          "triage": 0,
+          "score_only": 4,
+          "flip_alert": 4,
+          "measure": 0,
+          "calibrate": 3
+        }
+      },
+      "second": {
+        "n": 44,
+        "losses": 8,
+        "wins": 5,
+        "ties": 31,
+        "net": {
+          "selective": 3,
+          "triage": 0,
+          "score_only": 1,
+          "flip_alert": 4,
+          "measure": 1,
+          "calibrate": 2
+        }
+      },
+      "transition": [
+        [
+          3,
+          3,
+          0
+        ],
+        [
+          2,
+          22,
+          5
+        ],
+        [
+          0,
+          6,
+          3
+        ]
+      ]
+    }
+  },
+  "neutral": 0,
+  "strata": {
+    "budget_12288": {
+      "all": {
+        "n": 1183,
+        "losses": 65,
+        "wins": 151,
+        "ties": 967,
+        "net": {
+          "selective": 2,
+          "triage": 0,
+          "score_only": 0,
+          "flip_alert": -29,
+          "measure": -28,
+          "calibrate": -58
+        }
+      },
+      "high": {
+        "n": 223,
+        "losses": 36,
+        "wins": 65,
+        "ties": 122,
+        "net": {
+          "selective": 1,
+          "triage": 0,
+          "score_only": 0,
+          "flip_alert": -29,
+          "measure": -12,
+          "calibrate": -17
+        }
+      },
+      "repeat": {
+        "n": 1183,
+        "losses": 75,
+        "wins": 142,
+        "ties": 966,
+        "net": {
+          "selective": 2,
+          "triage": 0,
+          "score_only": 4,
+          "flip_alert": -19,
+          "measure": -23,
+          "calibrate": -44
+        }
+      },
+      "full_auc": 0.8410072932434292
+    },
+    "budget_16384": {
+      "all": {
+        "n": 1192,
+        "losses": 79,
+        "wins": 157,
+        "ties": 956,
+        "net": {
+          "selective": 1,
+          "triage": 0,
+          "score_only": 2,
+          "flip_alert": -25,
+          "measure": -42,
+          "calibrate": -36
+        }
+      },
+      "high": {
+        "n": 231,
+        "losses": 47,
+        "wins": 72,
+        "ties": 112,
+        "net": {
+          "selective": 2,
+          "triage": 0,
+          "score_only": 2,
+          "flip_alert": -25,
+          "measure": -14,
+          "calibrate": -11
+        }
+      },
+      "repeat": {
+        "n": 1192,
+        "losses": 81,
+        "wins": 169,
+        "ties": 942,
+        "net": {
+          "selective": 2,
+          "triage": 0,
+          "score_only": 0,
+          "flip_alert": -28,
+          "measure": -46,
+          "calibrate": -42
+        }
+      },
+      "full_auc": 0.8308255712124831
+    },
+    "budget_20480": {
+      "all": {
+        "n": 1176,
+        "losses": 66,
+        "wins": 155,
+        "ties": 955,
+        "net": {
+          "selective": 0,
+          "triage": 0,
+          "score_only": 1,
+          "flip_alert": -35,
+          "measure": -55,
+          "calibrate": -34
+        }
+      },
+      "high": {
+        "n": 249,
+        "losses": 37,
+        "wins": 72,
+        "ties": 140,
+        "net": {
+          "selective": 1,
+          "triage": 0,
+          "score_only": 2,
+          "flip_alert": -35,
+          "measure": -17,
+          "calibrate": -18
+        }
+      },
+      "repeat": {
+        "n": 1176,
+        "losses": 64,
+        "wins": 170,
+        "ties": 942,
+        "net": {
+          "selective": -1,
+          "triage": 0,
+          "score_only": 0,
+          "flip_alert": -52,
+          "measure": -53,
+          "calibrate": -53
+        }
+      },
+      "full_auc": 0.8157657657657658
+    },
+    "price_1": {
+      "all": {
+        "n": 1168,
+        "losses": 55,
+        "wins": 161,
+        "ties": 952,
+        "net": {
+          "selective": 0,
+          "triage": 0,
+          "score_only": 0,
+          "flip_alert": -31,
+          "measure": -94,
+          "calibrate": -12
+        }
+      },
+      "high": {
+        "n": 208,
+        "losses": 26,
+        "wins": 57,
+        "ties": 125,
+        "net": {
+          "selective": -1,
+          "triage": 0,
+          "score_only": 0,
+          "flip_alert": -31,
+          "measure": -29,
+          "calibrate": -2
+        }
+      },
+      "repeat": {
+        "n": 1168,
+        "losses": 70,
+        "wins": 173,
+        "ties": 925,
+        "net": {
+          "selective": 1,
+          "triage": 0,
+          "score_only": 1,
+          "flip_alert": -21,
+          "measure": -94,
+          "calibrate": -9
+        }
+      },
+      "full_auc": 0.8066650330801274
+    },
+    "price_4/3": {
+      "all": {
+        "n": 1153,
+        "losses": 87,
+        "wins": 145,
+        "ties": 921,
+        "net": {
+          "selective": 2,
+          "triage": 0,
+          "score_only": 1,
+          "flip_alert": -24,
+          "measure": -19,
+          "calibrate": -39
+        }
+      },
+      "high": {
+        "n": 241,
+        "losses": 52,
+        "wins": 76,
+        "ties": 113,
+        "net": {
+          "selective": 2,
+          "triage": 0,
+          "score_only": 1,
+          "flip_alert": -24,
+          "measure": -8,
+          "calibrate": -16
+        }
+      },
+      "repeat": {
+        "n": 1153,
+        "losses": 86,
+        "wins": 144,
+        "ties": 923,
+        "net": {
+          "selective": 0,
+          "triage": 0,
+          "score_only": 2,
+          "flip_alert": -25,
+          "measure": -22,
+          "calibrate": -36
+        }
+      },
+      "full_auc": 0.8273274244678787
+    },
+    "price_8/5": {
+      "all": {
+        "n": 1230,
+        "losses": 68,
+        "wins": 157,
+        "ties": 1005,
+        "net": {
+          "selective": 1,
+          "triage": 0,
+          "score_only": 2,
+          "flip_alert": -34,
+          "measure": -12,
+          "calibrate": -77
+        }
+      },
+      "high": {
+        "n": 254,
+        "losses": 42,
+        "wins": 76,
+        "ties": 136,
+        "net": {
+          "selective": 3,
+          "triage": 0,
+          "score_only": 3,
+          "flip_alert": -34,
+          "measure": -6,
+          "calibrate": -28
+        }
+      },
+      "repeat": {
+        "n": 1230,
+        "losses": 64,
+        "wins": 164,
+        "ties": 1002,
+        "net": {
+          "selective": 2,
+          "triage": 0,
+          "score_only": 1,
+          "flip_alert": -53,
+          "measure": -6,
+          "calibrate": -94
+        }
+      },
+      "full_auc": 0.8457401032702238
+    },
+    "family_A16": {
+      "all": {
+        "n": 436,
+        "losses": 39,
+        "wins": 71,
+        "ties": 326,
+        "net": {
+          "selective": 2,
+          "triage": 0,
+          "score_only": 2,
+          "flip_alert": -3,
+          "measure": -10,
+          "calibrate": -22
+        }
+      },
+      "high": {
+        "n": 136,
+        "losses": 27,
+        "wins": 30,
+        "ties": 79,
+        "net": {
+          "selective": 3,
+          "triage": 0,
+          "score_only": 3,
+          "flip_alert": -3,
+          "measure": -2,
+          "calibrate": -1
+        }
+      },
+      "repeat": {
+        "n": 436,
+        "losses": 39,
+        "wins": 77,
+        "ties": 320,
+        "net": {
+          "selective": -1,
+          "triage": 0,
+          "score_only": 1,
+          "flip_alert": -4,
+          "measure": -3,
+          "calibrate": -35
+        }
+      },
+      "full_auc": 0.7818252276690564
+    },
+    "family_B16": {
+      "all": {
+        "n": 931,
+        "losses": 63,
+        "wins": 127,
+        "ties": 741,
+        "net": {
+          "selective": -1,
+          "triage": 0,
+          "score_only": 1,
+          "flip_alert": -25,
+          "measure": -29,
+          "calibrate": -35
+        }
+      },
+      "high": {
+        "n": 194,
+        "losses": 32,
+        "wins": 57,
+        "ties": 105,
+        "net": {
+          "selective": -1,
+          "triage": 0,
+          "score_only": 1,
+          "flip_alert": -25,
+          "measure": -15,
+          "calibrate": -10
+        }
+      },
+      "repeat": {
+        "n": 931,
+        "losses": 57,
+        "wins": 134,
+        "ties": 740,
+        "net": {
+          "selective": 0,
+          "triage": 0,
+          "score_only": 1,
+          "flip_alert": -31,
+          "measure": -34,
+          "calibrate": -43
+        }
+      },
+      "full_auc": 0.8066344817496891
+    },
+    "family_C16": {
+      "all": {
+        "n": 1354,
+        "losses": 59,
+        "wins": 155,
+        "ties": 1140,
+        "net": {
+          "selective": 4,
+          "triage": 0,
+          "score_only": 1,
+          "flip_alert": -35,
+          "measure": -62,
+          "calibrate": -34
+        }
+      },
+      "high": {
+        "n": 212,
+        "losses": 35,
+        "wins": 70,
+        "ties": 107,
+        "net": {
+          "selective": 3,
+          "triage": 0,
+          "score_only": 1,
+          "flip_alert": -35,
+          "measure": -20,
+          "calibrate": -15
+        }
+      },
+      "repeat": {
+        "n": 1354,
+        "losses": 71,
+        "wins": 158,
+        "ties": 1125,
+        "net": {
+          "selective": 4,
+          "triage": 0,
+          "score_only": 3,
+          "flip_alert": -38,
+          "measure": -66,
+          "calibrate": -21
+        }
+      },
+      "full_auc": 0.8709377658530201
+    },
+    "family_D16": {
+      "all": {
+        "n": 830,
+        "losses": 49,
+        "wins": 110,
+        "ties": 671,
+        "net": {
+          "selective": -2,
+          "triage": 0,
+          "score_only": -1,
+          "flip_alert": -26,
+          "measure": -24,
+          "calibrate": -37
+        }
+      },
+      "high": {
+        "n": 161,
+        "losses": 26,
+        "wins": 52,
+        "ties": 83,
+        "net": {
+          "selective": -1,
+          "triage": 0,
+          "score_only": -1,
+          "flip_alert": -26,
+          "measure": -6,
+          "calibrate": -20
+        }
+      },
+      "repeat": {
+        "n": 830,
+        "losses": 53,
+        "wins": 112,
+        "ties": 665,
+        "net": {
+          "selective": 0,
+          "triage": 0,
+          "score_only": -1,
+          "flip_alert": -26,
+          "measure": -19,
+          "calibrate": -40
+        }
+      },
+      "full_auc": 0.8067626538451488
+    }
+  },
+  "matched": [
+    {
+      "n": 414,
+      "small": 135,
+      "large": 156,
+      "calibrate": 155,
+      "changed": 68,
+      "alerts_changed": 18
+    },
+    {
+      "n": 414,
+      "small": 125,
+      "large": 152,
+      "calibrate": 152,
+      "changed": 68,
+      "alerts_changed": 18
+    }
+  ]
+}

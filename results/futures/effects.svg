@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="540" viewBox="0 0 1024 540" role="img" aria-labelledby="t d">
+<title id="t">Do simulated futures improve triage decisions?</title>
+<desc id="d">Gains with simultaneous intervals and counts of changes under independent simulation.</desc>
+<rect width="1024" height="540" fill="#f6f8fa"/>
+<g font-family="Segoe UI, DejaVu Sans, sans-serif" fill="#172f45">
+<text x="42" y="41" font-size="13" text-anchor="start" fill="#006960" font-weight="700">AXIOM   /   0.17      +      SYNTHETIC STUDY</text>
+<text x="40" y="83" font-size="32" text-anchor="start" fill="#172f45" font-weight="700">Does simulating the next block improve triage?</text>
+<text x="42" y="117" font-size="17" text-anchor="start" fill="#172f45" font-weight="400">Correct decisions gained per 100 pending cases   ·   n = 2,842   ·   simultaneous 95% intervals</text>
+<text x="42" y="166" font-size="15" text-anchor="start" fill="#172f45" font-weight="700">Prediction rule</text>
+<text x="816" y="166" font-size="15" text-anchor="middle" fill="#172f45" font-weight="700">Helped</text>
+<text x="929" y="166" font-size="15" text-anchor="middle" fill="#172f45" font-weight="700">Hurt</text>
+<path d="M250 180 L250 344" stroke="#d4dee6" stroke-width="1"/>
+<text x="250" y="166" font-size="14" text-anchor="middle" fill="#172f45" font-weight="400">-1.5</text>
+<path d="M365.0 180 L365.0 344" stroke="#d4dee6" stroke-width="1"/>
+<text x="365.0" y="166" font-size="14" text-anchor="middle" fill="#172f45" font-weight="400">-0.75</text>
+<path d="M480 180 L480 344" stroke="#698399" stroke-width="2"/>
+<text x="480" y="166" font-size="14" text-anchor="middle" fill="#172f45" font-weight="400">0</text>
+<path d="M595.0 180 L595.0 344" stroke="#d4dee6" stroke-width="1"/>
+<text x="595.0" y="166" font-size="14" text-anchor="middle" fill="#172f45" font-weight="400">+0.75</text>
+<path d="M710 180 L710 344" stroke="#d4dee6" stroke-width="1"/>
+<text x="710" y="166" font-size="14" text-anchor="middle" fill="#172f45" font-weight="400">+1.5</text>
+<text x="42" y="213" font-size="17" text-anchor="start" fill="#335d99" font-weight="700">32 worlds</text>
+<path d="M258.27 207 L674.36 207" stroke="#335d99" stroke-width="3"/>
+<path d="M258.27 200 L258.27 214" stroke="#335d99" stroke-width="2"/>
+<path d="M674.36 200 L674.36 214" stroke="#335d99" stroke-width="2"/>
+<circle cx="469.21" cy="207" r="7" fill="#335d99"/>
+<text x="816" y="213" font-size="18" text-anchor="middle" fill="#172f45" font-weight="700">40</text>
+<text x="929" y="213" font-size="18" text-anchor="middle" fill="#172f45" font-weight="700">42</text>
+<text x="42" y="268" font-size="17" text-anchor="start" fill="#335d99" font-weight="700">256 worlds</text>
+<path d="M322.31 262 L637.69 262" stroke="#335d99" stroke-width="3"/>
+<path d="M322.31 255 L322.31 269" stroke="#335d99" stroke-width="2"/>
+<path d="M637.69 255 L637.69 269" stroke="#335d99" stroke-width="2"/>
+<circle cx="480.0" cy="262" r="7" fill="#335d99"/>
+<text x="816" y="268" font-size="18" text-anchor="middle" fill="#172f45" font-weight="700">18</text>
+<text x="929" y="268" font-size="18" text-anchor="middle" fill="#172f45" font-weight="700">18</text>
+<text x="42" y="323" font-size="17" text-anchor="start" fill="#006960" font-weight="700">256 guarded</text>
+<path d="M409.98 317 L547.44 317" stroke="#006960" stroke-width="3"/>
+<path d="M409.98 310 L409.98 324" stroke="#006960" stroke-width="2"/>
+<path d="M547.44 310 L547.44 324" stroke="#006960" stroke-width="2"/>
+<circle cx="474.6" cy="317" r="7" fill="#006960"/>
+<text x="816" y="323" font-size="18" text-anchor="middle" fill="#172f45" font-weight="700">1</text>
+<text x="929" y="323" font-size="18" text-anchor="middle" fill="#172f45" font-weight="700">2</text>
+<path d="M42 364 L982 364" stroke="#c8d4dc" stroke-width="1"/>
+<text x="42" y="401" font-size="18" text-anchor="start" fill="#172f45" font-weight="700">Change of action when only the simulation seed changes   ·   n = 948</text>
+<text x="42" y="440" font-size="15" text-anchor="start" fill="#172f45" font-weight="400">32 worlds</text>
+<text x="42" y="484" font-size="29" text-anchor="start" fill="#006960" font-weight="700">27.1%</text>
+<text x="157" y="482" font-size="15" text-anchor="start" fill="#172f45" font-weight="400">257 cases</text>
+<text x="364" y="440" font-size="15" text-anchor="start" fill="#172f45" font-weight="400">256 worlds</text>
+<text x="364" y="484" font-size="29" text-anchor="start" fill="#006960" font-weight="700">13.7%</text>
+<text x="479" y="482" font-size="15" text-anchor="start" fill="#172f45" font-weight="400">130 cases</text>
+<text x="686" y="440" font-size="15" text-anchor="start" fill="#172f45" font-weight="400">256 guarded</text>
+<text x="686" y="484" font-size="29" text-anchor="start" fill="#006960" font-weight="700">0.6%</text>
+<text x="801" y="482" font-size="15" text-anchor="start" fill="#172f45" font-weight="400">6 cases</text>
+<text x="42" y="520" font-size="14" text-anchor="start" fill="#172f45" font-weight="400">The second simulation batch is diagnostic only. The guarded rule retains triage when direction is unresolved.</text>
+</g></svg>

@@ -1,0 +1,21 @@
+{
+  "matched": 9000,
+  "middle": 1752,
+  "exclusive": 725,
+  "intervals": 20,
+  "fit_errors": {
+    "conditional": 4.843889733763262e-10,
+    "direct": 4.857120955437111e-10
+  },
+  "max_outward_difference": 1.3874540405467428e-10,
+  "max_forecast_difference": 5.002664948960955e-13,
+  "correct": {
+    "conditional": 6434,
+    "direct": 6447,
+    "guarded": 6459,
+    "triage": 6459,
+    "table": 6419,
+    "measure": 6300,
+    "calibrate": 6225
+  }
+}

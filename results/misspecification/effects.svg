@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="630" viewBox="0 0 1100 630" role="img" aria-labelledby="title desc">
+<title id="title">Which predictive assumptions matter?</title>
+<desc id="desc">Mean residual error, simulation variance and expected gain when changing the acquisition decision.</desc>
+<rect width="1100" height="630" fill="#f7fafb"/>
+<g font-family="Segoe UI, DejaVu Sans, sans-serif">
+<text x="40" y="42" font-size="14" fill="#006e67" font-weight="700" text-anchor="start">AXIOM    /    0.18        SYNTHETIC MODEL CHECK</text>
+<text x="39" y="87" font-size="34" fill="#102f45" font-weight="700" text-anchor="start">Which predictive assumptions matter?</text>
+<text x="40" y="121" font-size="18" fill="#102f45" font-weight="400" text-anchor="start">584 eligible subjects    ·    256 worlds per forecast    ·    1,024 external pairs per subject</text>
+<text x="40" y="178" font-size="17" fill="#102f45" font-weight="700" text-anchor="start">Predictive law</text>
+<text x="247" y="178" font-size="17" fill="#102f45" font-weight="700" text-anchor="start">Squared error of predicted advantage</text>
+<text x="713" y="178" font-size="17" fill="#102f45" font-weight="700" text-anchor="start">Action gain over triage (pp)</text>
+<path d="M248 209 L266 209" stroke="#325f94" stroke-width="10"/>
+<text x="275" y="214" font-size="14" fill="#102f45" font-weight="400" text-anchor="start">Residual</text>
+<path d="M376 209 L394 209" stroke="#ba5b16" stroke-width="10"/>
+<text x="404" y="214" font-size="14" fill="#102f45" font-weight="400" text-anchor="start">Simulation variance</text>
+<text x="720" y="214" font-size="14" fill="#102f45" font-weight="400" text-anchor="middle">-10</text>
+<path d="M720 230 L720 510" stroke="#cfdae0" stroke-width="1.5"/>
+<text x="870" y="214" font-size="14" fill="#102f45" font-weight="400" text-anchor="middle">0</text>
+<path d="M870 230 L870 510" stroke="#718899" stroke-width="1.5"/>
+<text x="1020" y="214" font-size="14" fill="#102f45" font-weight="400" text-anchor="middle">10</text>
+<path d="M1020 230 L1020 510" stroke="#cfdae0" stroke-width="1.5"/>
+<text x="40" y="268" font-size="17" fill="#102f45" font-weight="700" text-anchor="start">Raw proxy</text>
+<path d="M247 262 L549.7695020992544 262" stroke="#325f94" stroke-width="17"/>
+<path d="M549.7695020992544 262 L549.7695020992544 262" stroke="#ba5b16" stroke-width="17"/>
+<text x="570" y="267" font-size="15" fill="#102f45" font-weight="700" text-anchor="start">0.1590</text>
+<text x="805" y="267" font-size="14" fill="#102f45" font-weight="400" text-anchor="middle">same action</text>
+<text x="40" y="322" font-size="17" fill="#102f45" font-weight="700" text-anchor="start">Current</text>
+<path d="M247 316 L547.853152754167 316" stroke="#325f94" stroke-width="17"/>
+<path d="M547.853152754167 316 L550.8299501917993 316" stroke="#ba5b16" stroke-width="17"/>
+<text x="570" y="321" font-size="15" fill="#102f45" font-weight="700" text-anchor="start">0.1596</text>
+<path d="M853.3162550881109 316 L890.3960201687383 316" stroke="#006e67" stroke-width="3"/>
+<path d="M853.3162550881109 309 L853.3162550881109 323" stroke="#006e67" stroke-width="2"/>
+<path d="M890.3960201687383 309 L890.3960201687383 323" stroke="#006e67" stroke-width="2"/>
+<circle cx="871.8561376284247" cy="316" r="6" fill="#006e67"/>
+<text x="40" y="376" font-size="17" fill="#102f45" font-weight="700" text-anchor="start">Flat in x</text>
+<path d="M247 370 L548.020836324318 370" stroke="#325f94" stroke-width="17"/>
+<path d="M548.020836324318 370 L551.0 370" stroke="#ba5b16" stroke-width="17"/>
+<text x="570" y="375" font-size="15" fill="#102f45" font-weight="700" text-anchor="start">0.1597</text>
+<path d="M853.1389652798835 370 L890.6636085642946 370" stroke="#006e67" stroke-width="3"/>
+<path d="M853.1389652798835 363 L853.1389652798835 377" stroke="#006e67" stroke-width="2"/>
+<path d="M890.6636085642946 363 L890.6636085642946 377" stroke="#006e67" stroke-width="2"/>
+<circle cx="871.9012869220891" cy="370" r="6" fill="#006e67"/>
+<text x="40" y="430" font-size="17" fill="#102f45" font-weight="700" text-anchor="start">Response list</text>
+<path d="M247 424 L409.14960007756656 424" stroke="#325f94" stroke-width="17"/>
+<path d="M409.14960007756656 424 L411.6351432457177 424" stroke="#ba5b16" stroke-width="17"/>
+<text x="570" y="429" font-size="15" fill="#102f45" font-weight="700" text-anchor="start">0.0865</text>
+<path d="M938.4521094785317 424 L1014.4468765017765 424" stroke="#006e67" stroke-width="3"/>
+<path d="M938.4521094785317 417 L938.4521094785317 431" stroke="#006e67" stroke-width="2"/>
+<path d="M1014.4468765017765 417 L1014.4468765017765 431" stroke="#006e67" stroke-width="2"/>
+<circle cx="976.4494929901541" cy="424" r="6" fill="#006e67"/>
+<text x="40" y="484" font-size="17" fill="#102f45" font-weight="700" text-anchor="start">Full design</text>
+<path d="M247 478 L399.1641538551774 478" stroke="#325f94" stroke-width="17"/>
+<path d="M399.1641538551774 478 L401.6475582156955 478" stroke="#ba5b16" stroke-width="17"/>
+<text x="570" y="483" font-size="15" fill="#102f45" font-weight="700" text-anchor="start">0.0812</text>
+<path d="M944.3081498360013 478 L1018.0822209901972 478" stroke="#006e67" stroke-width="3"/>
+<path d="M944.3081498360013 471 L944.3081498360013 485" stroke="#006e67" stroke-width="2"/>
+<path d="M1018.0822209901972 471 L1018.0822209901972 485" stroke="#006e67" stroke-width="2"/>
+<circle cx="981.1951854130994" cy="478" r="6" fill="#006e67"/>
+<path d="M40 530 L1060 530" stroke="#cfdae0" stroke-width="1"/>
+<text x="40" y="563" font-size="15" fill="#102f45" font-weight="400" text-anchor="start">Left bars sum two separately estimated components. Right intervals use paired subjects and a 95% family level.</text>
+<text x="40" y="593" font-size="15" fill="#102f45" font-weight="400" text-anchor="start">The last two controls know the synthetic response catalogue. Only the last knows the composition distribution.</text>
+</g></svg>

@@ -1,0 +1,136 @@
+{
+  "inputs": {
+    "../../src/axiom/__init__.py": "76681f75eeaf97bf6cc9827f59c65b35b7c54ccab080d67c145ecc95e253ac2b",
+    "../../src/axiom/__main__.py": "ebdb9e2a408f07dc0babbc8e9c80e17aa5a537374353df57c99aa00819b77ee2",
+    "../../src/axiom/adaptive.py": "7e76f16ec3cd539e37a8bcabd2d1641d72c6584567280550ea39a6623d751bb6",
+    "../../src/axiom/boxes.py": "db91ea59d561213c5d70d1d822a8a4b932e770eede026e45e68d797447e53b02",
+    "../../src/axiom/certificate.py": "43d552cde641758b913d5546a81b8f5154fdc9dd08c418319d30c27f2adb57ef",
+    "../../src/axiom/legacy.py": "1920b4192187378f86c4aad866097e971e46842669a88489950a0b7a44f5c47d",
+    "../../src/axiom/lp.py": "eca6190344b0ffd4b8fecc5a34d45359011eae1fb8354eb1d02d3dd896939a68",
+    "../../src/axiom/model.py": "56e4b272e8d722f14c7bcd2e223e923b54994f10dcf37b7f918cf7dcb0983709",
+    "../../src/axiom/refinement.py": "1358e5d713ed735cc8aeff42c218192836a63b989ffbe05206bac5cee7d859eb",
+    "protocol.json": "ea5e8b7255fb8700fb37746d125513c27047fbacb8ded308347f6fa5c1275810",
+    "PROTOCOL.md": "da73721d6b204b798fe0ef75cd3371cd1e4caec6f6a6356db1a899dddec5bd3a",
+    "../futures/cuts.c": "b5ac79d8059020e96dd0ae1d2cf760a4c882454f5510ec29849bc2eadce5921e",
+    "../futures/engine.py": "a3d1c541880a08c22bcdb849562ff3f3c4b42811efee74e3df03916c36d5b846",
+    "../futures/design.py": "9ecf9489f311321d7a96798ff47125c14a1c6ddccce493a66512f1e8f17354e6",
+    "../futures/protocol.json": "44e91adecba4958edb87a5cd35dfea0536b71027457dbbc6077839a0da1239ba",
+    "catalogue.py": "c8093118e84138731865e4201c78c1d82fbde2166eea1c706fa22f5c92737189",
+    "../futures/kernel.py": "efb3c2e19d10a805d7c5e7bf11ddcd3053e113339efcf3b9e66030a12514d3da",
+    "engine.py": "fefbb4986eafd37bb1665e99977fb0990a27346fcb92b741e060c1bf91b16aa7",
+    "design.py": "88dff4bd9b7a941e65359462ea3ba82bde7ed1c8237c62ddd0fa1f4992884f4d",
+    "../../standalone/verify.py": "85f0948f5b0379237be5cf3c3ad15ee358f6ace05e3d848ab10f270be3e88531",
+    "simulate.py": "b725531ed4f5dad59217f7640897f9cd66184ccba4a7cdcb36250e833868fb70",
+    "../winner/design.py": "5ecc02c8e69ea7a03ddb54e41a58d2f9bf1e7cfe8452aaca9ef5f3bd2b43fa0b",
+    "../winner/protocol.json": "a1c2d829b486b00641b6337cf438905b0011ab73bcf48cd3d3d41460038b6302"
+  },
+  "cells": {
+    "part_00": {
+      "verified": 980,
+      "failures": 0,
+      "pending": 170,
+      "projections": 340,
+      "attempts": 0,
+      "terminals": 340,
+      "records_sha256": "cb09de00c3e5e9b58eb1430447dd336e12cad771a7e6b2d45d0a3a028ccbb5c0",
+      "verified_sha256": "c6d5c23954250faf1f8c636530857108af1295d32252c1984e0ebea370d25e7f"
+    },
+    "part_01": {
+      "verified": 1004,
+      "failures": 0,
+      "pending": 176,
+      "projections": 352,
+      "attempts": 0,
+      "terminals": 352,
+      "records_sha256": "e45b886f6bf17006463bd8abc32697987819e40137ce9e1df45fbd5015f34127",
+      "verified_sha256": "8460ab1e09c24b031d1bc2c7199397e5158a51c8e3ea836b82ba5104aa8a6521"
+    },
+    "part_02": {
+      "verified": 1024,
+      "failures": 0,
+      "pending": 181,
+      "projections": 362,
+      "attempts": 0,
+      "terminals": 362,
+      "records_sha256": "a1634ec6a8d02db75bb94cb43db15e10c623f0d3763228c39042ec76f706f311",
+      "verified_sha256": "56dee978ffad13aca4e63460b3553095a17306a0fe7106859ec861be4f2e07d5"
+    },
+    "part_03": {
+      "verified": 1024,
+      "failures": 0,
+      "pending": 181,
+      "projections": 362,
+      "attempts": 0,
+      "terminals": 362,
+      "records_sha256": "5bddd2152f37d4d95d5cce0834ad1d7eff5dbb86b629e2b522b8ba68089342d5",
+      "verified_sha256": "839d47e2c8f11f8466dc2c0c622ab54ef6e1787f55ff9aed88a8e0771ff5ff42"
+    },
+    "part_04": {
+      "verified": 1028,
+      "failures": 0,
+      "pending": 182,
+      "projections": 364,
+      "attempts": 0,
+      "terminals": 364,
+      "records_sha256": "296f7daef924fce3e35e6512df2b956c3127c2e290fa286c1c63bf58a1e27805",
+      "verified_sha256": "f4f809e9a65bd19dd7d2117ecd098daef84a7fec0c2f7e089023b173314fc31f"
+    },
+    "part_05": {
+      "verified": 1020,
+      "failures": 0,
+      "pending": 180,
+      "projections": 360,
+      "attempts": 0,
+      "terminals": 360,
+      "records_sha256": "644655582e7f72255aa78217097ed06868e1fd1b3c3f3ac11e9a10cb8a1341ee",
+      "verified_sha256": "afc96a892eb3551a23691614fa7e5d60e0f629740aa6a1b8083d875e36c5f861"
+    },
+    "part_06": {
+      "verified": 1032,
+      "failures": 0,
+      "pending": 183,
+      "projections": 366,
+      "attempts": 0,
+      "terminals": 366,
+      "records_sha256": "e688d90954fb06b57440891f624fac93b49623d0a027207d33aed934a8882357",
+      "verified_sha256": "552aa660953416b81ad80ee34c562a4502aca6cd3975a8b0bb753aaab9d3de02"
+    },
+    "part_07": {
+      "verified": 1028,
+      "failures": 0,
+      "pending": 182,
+      "projections": 364,
+      "attempts": 0,
+      "terminals": 364,
+      "records_sha256": "1dcff01d4261fd683c4ec91d711392f9c504905a0a7e501ad4c2bcc865126968",
+      "verified_sha256": "2b9530330aa81cfe380bfe3c674135fa2e770eb5fea22e5b3b4e306b235b010e"
+    },
+    "part_08": {
+      "verified": 968,
+      "failures": 0,
+      "pending": 167,
+      "projections": 334,
+      "attempts": 0,
+      "terminals": 334,
+      "records_sha256": "777949ca51462f45ae17ef81eb7cfa1e50639bb429f0d637c6e32e6d259579d2",
+      "verified_sha256": "4725f4e95bb554884473775979cbd788d1ff7b41806399d11cc3708a9b201d6b"
+    },
+    "part_09": {
+      "verified": 1008,
+      "failures": 0,
+      "pending": 177,
+      "projections": 354,
+      "attempts": 0,
+      "terminals": 354,
+      "records_sha256": "fe500ee77b60307b972cc29728e9a76063b62c90a43860d6343cc513043a800d",
+      "verified_sha256": "5ff7aab82c41ab0044dea937cb896c961176b755a2d05fb747ea59dafdfd2481"
+    }
+  },
+  "trials": 3000,
+  "verified": 10116,
+  "failures": 0,
+  "pending": 1779,
+  "projections": 3558,
+  "attempts": 0,
+  "terminals": 3558
+}

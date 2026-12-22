@@ -1,0 +1,9 @@
+{
+  "subjects": 4800,
+  "certified_inner_endpoints": 64,
+  "proposed": 554496,
+  "retained_worlds": 485120,
+  "max_interval_difference": 7.965350601324417e-11,
+  "comparisons": 12,
+  "outer_pairs": 9600
+}

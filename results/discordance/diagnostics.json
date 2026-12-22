@@ -1,0 +1,85 @@
+{
+  "cells": 28,
+  "gate_changes": 0,
+  "overrides": [
+    {
+      "main": 8192,
+      "triage": "calibrate",
+      "bin": 2,
+      "discordance": "127/328",
+      "measure_given_discordance": "17/30",
+      "expected_gain": "127/2460",
+      "risk": "high",
+      "unrestricted": "measure",
+      "gated": "measure",
+      "n": 59,
+      "primary": {
+        "wins": 15,
+        "losses": 11,
+        "ties": 33
+      },
+      "repeat": {
+        "wins": 12,
+        "losses": 11,
+        "ties": 36
+      }
+    },
+    {
+      "main": 8960,
+      "triage": "measure",
+      "bin": 2,
+      "discordance": "127/328",
+      "measure_given_discordance": "4/9",
+      "expected_gain": "-127/2952",
+      "risk": "high",
+      "unrestricted": "calibrate",
+      "gated": "calibrate",
+      "n": 14,
+      "primary": {
+        "wins": 2,
+        "losses": 3,
+        "ties": 9
+      },
+      "repeat": {
+        "wins": 3,
+        "losses": 3,
+        "ties": 8
+      }
+    },
+    {
+      "main": 8960,
+      "triage": "measure",
+      "bin": 3,
+      "discordance": "52/99",
+      "measure_given_discordance": "1/3",
+      "expected_gain": "-52/297",
+      "risk": "high",
+      "unrestricted": "calibrate",
+      "gated": "calibrate",
+      "n": 9,
+      "primary": {
+        "wins": 3,
+        "losses": 2,
+        "ties": 4
+      },
+      "repeat": {
+        "wins": 3,
+        "losses": 1,
+        "ties": 5
+      }
+    }
+  ],
+  "switched": 82,
+  "primary": {
+    "wins": 20,
+    "losses": 16,
+    "ties": 46
+  },
+  "repeat": {
+    "wins": 18,
+    "losses": 15,
+    "ties": 49
+  },
+  "high_share": "871/3482",
+  "high_capture": "349/463"
+}

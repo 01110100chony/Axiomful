@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="600" viewBox="0 0 1120 600" role="img" aria-labelledby="t d">
+<title id="t">Measuring versus recalibrating as prices rise</title>
+<desc id="d">Paired differences on a common pending population with simultaneous intervals and a separate comparison of winner probabilities.</desc>
+<rect width="1120" height="600" fill="#fafcfd"/>
+<text x="32" y="35" font-family="Arial, sans-serif" font-size="14" fill="#006c61" font-weight="700" text-anchor="start">AXIOM    /    0.15      •      MATCHED PRICE STUDY</text>
+<text x="32" y="79" font-family="Arial, sans-serif" font-size="32" fill="#14314b" font-weight="700" text-anchor="start">One budget, three prices for recalibration</text>
+<text x="32" y="111" font-family="Arial, sans-serif" font-size="18" fill="#425e73" font-weight="400" text-anchor="start">4,800 simulated baselines    /    2,817 pending at every price    /    16,384 units per action</text>
+<line x1="32" y1="134" x2="1088" y2="134" stroke="#cfdae1" stroke-width="1" stroke-linecap="round"/>
+<line x1="557" y1="156" x2="557" y2="514" stroke="#cfdae1" stroke-width="1" stroke-linecap="round"/>
+<text x="32" y="174" font-family="Arial, sans-serif" font-size="21" fill="#14314b" font-weight="700" text-anchor="start">Gain from measuring</text>
+<text x="32" y="201" font-family="Arial, sans-serif" font-size="15" fill="#425e73" font-weight="400" text-anchor="start">Correct decisions minus recalibration, percentage points</text>
+<text x="587" y="174" font-family="Arial, sans-serif" font-size="21" fill="#14314b" font-weight="700" text-anchor="start">Who wins when the choice matters?</text>
+<text x="587" y="201" font-family="Arial, sans-serif" font-size="15" fill="#425e73" font-weight="400" text-anchor="start">Share of measurement wins in the intermediate range</text>
+<line x1="152.0" y1="231" x2="152.0" y2="468" stroke="#cfdae1" stroke-width="1" stroke-linecap="round"/>
+<text x="152.0" y="491" font-family="Arial, sans-serif" font-size="14" fill="#425e73" font-weight="400" text-anchor="middle">-10</text>
+<line x1="240.5" y1="231" x2="240.5" y2="468" stroke="#cfdae1" stroke-width="1" stroke-linecap="round"/>
+<text x="240.5" y="491" font-family="Arial, sans-serif" font-size="14" fill="#425e73" font-weight="400" text-anchor="middle">-5</text>
+<line x1="329.0" y1="231" x2="329.0" y2="468" stroke="#425e73" stroke-width="1" stroke-linecap="round"/>
+<text x="329.0" y="491" font-family="Arial, sans-serif" font-size="14" fill="#425e73" font-weight="400" text-anchor="middle">0</text>
+<line x1="417.5" y1="231" x2="417.5" y2="468" stroke="#cfdae1" stroke-width="1" stroke-linecap="round"/>
+<text x="417.5" y="491" font-family="Arial, sans-serif" font-size="14" fill="#425e73" font-weight="400" text-anchor="middle">+5</text>
+<line x1="506.0" y1="231" x2="506.0" y2="468" stroke="#cfdae1" stroke-width="1" stroke-linecap="round"/>
+<text x="506.0" y="491" font-family="Arial, sans-serif" font-size="14" fill="#425e73" font-weight="400" text-anchor="middle">+10</text>
+<line x1="716.0" y1="231" x2="716.0" y2="468" stroke="#cfdae1" stroke-width="1" stroke-linecap="round"/>
+<text x="716.0" y="491" font-family="Arial, sans-serif" font-size="14" fill="#425e73" font-weight="400" text-anchor="middle">0%</text>
+<line x1="802.25" y1="231" x2="802.25" y2="468" stroke="#cfdae1" stroke-width="1" stroke-linecap="round"/>
+<text x="802.25" y="491" font-family="Arial, sans-serif" font-size="14" fill="#425e73" font-weight="400" text-anchor="middle">25%</text>
+<line x1="888.5" y1="231" x2="888.5" y2="468" stroke="#cfdae1" stroke-width="1" stroke-linecap="round"/>
+<text x="888.5" y="491" font-family="Arial, sans-serif" font-size="14" fill="#425e73" font-weight="400" text-anchor="middle">50%</text>
+<line x1="974.75" y1="231" x2="974.75" y2="468" stroke="#cfdae1" stroke-width="1" stroke-linecap="round"/>
+<text x="974.75" y="491" font-family="Arial, sans-serif" font-size="14" fill="#425e73" font-weight="400" text-anchor="middle">75%</text>
+<line x1="1061.0" y1="231" x2="1061.0" y2="468" stroke="#cfdae1" stroke-width="1" stroke-linecap="round"/>
+<text x="1061.0" y="491" font-family="Arial, sans-serif" font-size="14" fill="#425e73" font-weight="400" text-anchor="middle">100%</text>
+<text x="32" y="266" font-family="Arial, sans-serif" font-size="19" fill="#14314b" font-weight="700" text-anchor="start">16/15 ×</text>
+<text x="32" y="288" font-family="Arial, sans-serif" font-size="14" fill="#425e73" font-weight="400" text-anchor="start">15,360 draws</text>
+<line x1="194.67191270118903" y1="275" x2="312.5682327718396" y2="275" stroke="#b04b24" stroke-width="4" stroke-linecap="round"/>
+<circle cx="259.2555910543131" cy="275" r="6" fill="#b04b24"/>
+<text x="259.2555910543131" y="259" font-family="Arial, sans-serif" font-size="16" fill="#b04b24" font-weight="700" text-anchor="middle">-3.94</text>
+<text x="587" y="266" font-family="Arial, sans-serif" font-size="19" fill="#14314b" font-weight="700" text-anchor="start">16/15 ×</text>
+<text x="587" y="288" font-family="Arial, sans-serif" font-size="14" fill="#425e73" font-weight="400" text-anchor="start">n = 419</text>
+<line x1="716" y1="252" x2="845.272076372315" y2="252" stroke="#006c61" stroke-width="7" stroke-linecap="round"/>
+<text x="855.272076372315" y="256" font-family="Arial, sans-serif" font-size="13" fill="#006c61" font-weight="700" text-anchor="start">37.5%</text>
+<line x1="716" y1="269" x2="852.9140442194896" y2="269" stroke="#3456a8" stroke-width="7" stroke-linecap="round"/>
+<text x="862.9140442194896" y="273" font-family="Arial, sans-serif" font-size="13" fill="#3456a8" font-weight="700" text-anchor="start">39.7%</text>
+<line x1="716" y1="286" x2="877.4621892233749" y2="286" stroke="#b04b24" stroke-width="7" stroke-linecap="round"/>
+<text x="887.4621892233749" y="290" font-family="Arial, sans-serif" font-size="13" fill="#b04b24" font-weight="700" text-anchor="start">46.8%</text>
+<text x="32" y="349" font-family="Arial, sans-serif" font-size="19" fill="#14314b" font-weight="700" text-anchor="start">4/3 ×</text>
+<text x="32" y="371" font-family="Arial, sans-serif" font-size="14" fill="#425e73" font-weight="400" text-anchor="start">12,288 draws</text>
+<line x1="287.8554269019548" y1="358" x2="402.39171511722793" y2="358" stroke="#006c61" stroke-width="4" stroke-linecap="round"/>
+<circle cx="343.45154419595315" cy="358" r="6" fill="#006c61"/>
+<text x="343.45154419595315" y="342" font-family="Arial, sans-serif" font-size="16" fill="#006c61" font-weight="700" text-anchor="middle">+0.82</text>
+<text x="587" y="349" font-family="Arial, sans-serif" font-size="19" fill="#14314b" font-weight="700" text-anchor="start">4/3 ×</text>
+<text x="587" y="371" font-family="Arial, sans-serif" font-size="14" fill="#425e73" font-weight="400" text-anchor="start">n = 409</text>
+<line x1="716" y1="335" x2="881.3300733496333" y2="335" stroke="#006c61" stroke-width="7" stroke-linecap="round"/>
+<text x="891.3300733496333" y="339" font-family="Arial, sans-serif" font-size="13" fill="#006c61" font-weight="700" text-anchor="start">47.9%</text>
+<line x1="716" y1="352" x2="893.5167898266651" y2="352" stroke="#3456a8" stroke-width="7" stroke-linecap="round"/>
+<text x="903.5167898266651" y="356" font-family="Arial, sans-serif" font-size="13" fill="#3456a8" font-weight="700" text-anchor="start">51.5%</text>
+<line x1="716" y1="369" x2="920.981158544765" y2="369" stroke="#b04b24" stroke-width="7" stroke-linecap="round"/>
+<text x="930.981158544765" y="373" font-family="Arial, sans-serif" font-size="13" fill="#b04b24" font-weight="700" text-anchor="start">59.4%</text>
+<text x="32" y="432" font-family="Arial, sans-serif" font-size="19" fill="#14314b" font-weight="700" text-anchor="start">8/5 ×</text>
+<text x="32" y="454" font-family="Arial, sans-serif" font-size="14" fill="#425e73" font-weight="400" text-anchor="start">10,240 draws</text>
+<line x1="364.56834405053496" y1="441" x2="485.068174573175" y2="441" stroke="#006c61" stroke-width="4" stroke-linecap="round"/>
+<circle cx="419.4792332268371" cy="441" r="6" fill="#006c61"/>
+<text x="419.4792332268371" y="425" font-family="Arial, sans-serif" font-size="16" fill="#006c61" font-weight="700" text-anchor="middle">+5.11</text>
+<text x="587" y="432" font-family="Arial, sans-serif" font-size="19" fill="#14314b" font-weight="700" text-anchor="start">8/5 ×</text>
+<text x="587" y="454" font-family="Arial, sans-serif" font-size="14" fill="#425e73" font-weight="400" text-anchor="start">n = 403</text>
+<line x1="716" y1="418" x2="915.4665012406948" y2="418" stroke="#006c61" stroke-width="7" stroke-linecap="round"/>
+<text x="925.4665012406948" y="422" font-family="Arial, sans-serif" font-size="13" fill="#006c61" font-weight="700" text-anchor="start">57.8%</text>
+<line x1="716" y1="435" x2="927.2085308579121" y2="435" stroke="#3456a8" stroke-width="7" stroke-linecap="round"/>
+<text x="937.2085308579121" y="439" font-family="Arial, sans-serif" font-size="13" fill="#3456a8" font-weight="700" text-anchor="start">61.2%</text>
+<line x1="716" y1="452" x2="948.10018322936" y2="452" stroke="#b04b24" stroke-width="7" stroke-linecap="round"/>
+<text x="958.10018322936" y="456" font-family="Arial, sans-serif" font-size="13" fill="#b04b24" font-weight="700" text-anchor="start">67.3%</text>
+<line x1="32" y1="517" x2="1088" y2="517" stroke="#cfdae1" stroke-width="1" stroke-linecap="round"/>
+<text x="32" y="547" font-family="Arial, sans-serif" font-size="16" fill="#14314b" font-weight="700" text-anchor="start">Simultaneous 95% intervals for 33 paired contrasts</text>
+<text x="32" y="575" font-family="Arial, sans-serif" font-size="15" fill="#425e73" font-weight="400" text-anchor="start">Negative values favor recalibration. First future pair only.</text>
+<circle cx="590" cy="542" r="5" fill="#006c61"/>
+<text x="602" y="547" font-family="Arial, sans-serif" font-size="15" fill="#14314b" font-weight="700" text-anchor="start">Observed</text>
+<circle cx="730" cy="542" r="5" fill="#3456a8"/>
+<text x="742" y="547" font-family="Arial, sans-serif" font-size="15" fill="#14314b" font-weight="700" text-anchor="start">Case + price</text>
+<circle cx="904" cy="542" r="5" fill="#b04b24"/>
+<text x="916" y="547" font-family="Arial, sans-serif" font-size="15" fill="#14314b" font-weight="700" text-anchor="start">Price only</text>
+<text x="587" y="575" font-family="Arial, sans-serif" font-size="15" fill="#425e73" font-weight="400" text-anchor="start">Descriptive only. Eligible cases can change with price.</text>
+</svg>

@@ -1,0 +1,844 @@
+{
+  "moments": {
+    "all": {
+      "n": 3551,
+      "loss_first": 210,
+      "loss_second": 220,
+      "both_losses": 94,
+      "loss_to_win": 17,
+      "loss_to_tie": 99,
+      "exclusive": 0.19346662911855816,
+      "squared_direction": 0.08448324415657561,
+      "direction_noise": 0.10898338496198254,
+      "predicted_loss": 0.06680537322853901,
+      "brier": 0.05231378800658149,
+      "latent_mse": 0.01823887953009599,
+      "loss_noise": 0.0340749084764855
+    },
+    "high": {
+      "n": 703,
+      "loss_first": 120,
+      "loss_second": 120,
+      "both_losses": 57,
+      "loss_to_win": 8,
+      "loss_to_tie": 55,
+      "exclusive": 0.4751066856330014,
+      "squared_direction": 0.21763869132290184,
+      "direction_noise": 0.2574679943100996,
+      "predicted_loss": 0.19404035887367427,
+      "brier": 0.14096578246974215,
+      "latent_mse": 0.05134985074854727,
+      "loss_noise": 0.08961593172119488
+    },
+    "low": {
+      "n": 2848,
+      "loss_first": 90,
+      "loss_second": 100,
+      "both_losses": 37,
+      "loss_to_win": 9,
+      "loss_to_tie": 44,
+      "exclusive": 0.12394662921348315,
+      "squared_direction": 0.051615168539325844,
+      "direction_noise": 0.0723314606741573,
+      "predicted_loss": 0.03539870366795962,
+      "brier": 0.030430939654193162,
+      "latent_mse": 0.010065771114867322,
+      "loss_noise": 0.020365168539325844
+    },
+    "selective": {
+      "n": 44,
+      "loss_first": 9,
+      "loss_second": 8,
+      "both_losses": 3,
+      "loss_to_win": 0,
+      "loss_to_tie": 6,
+      "exclusive": 0.3181818181818182,
+      "squared_direction": 0.13636363636363635,
+      "direction_noise": 0.18181818181818182,
+      "predicted_loss": 0.16982479307102272,
+      "brier": 0.14977445143311913,
+      "latent_mse": 0.02477445143311913,
+      "loss_noise": 0.125
+    }
+  },
+  "overlap": {
+    "raw": {
+      "10": {
+        "first": {
+          "n": 50,
+          "losses": 1,
+          "wins": 14,
+          "ties": 35,
+          "net": {
+            "selective": 0,
+            "triage": 0,
+            "score_only": 0,
+            "flip_alert": -13,
+            "measure": -2,
+            "calibrate": -11
+          }
+        },
+        "second": {
+          "n": 50,
+          "losses": 5,
+          "wins": 10,
+          "ties": 35,
+          "net": {
+            "selective": 2,
+            "triage": 0,
+            "score_only": 2,
+            "flip_alert": -5,
+            "measure": 2,
+            "calibrate": -7
+          }
+        }
+      },
+      "01": {
+        "first": {
+          "n": 34,
+          "losses": 4,
+          "wins": 8,
+          "ties": 22,
+          "net": {
+            "selective": 0,
+            "triage": 0,
+            "score_only": 0,
+            "flip_alert": 0,
+            "measure": -5,
+            "calibrate": 1
+          }
+        },
+        "second": {
+          "n": 34,
+          "losses": 7,
+          "wins": 7,
+          "ties": 20,
+          "net": {
+            "selective": 0,
+            "triage": 0,
+            "score_only": 0,
+            "flip_alert": 0,
+            "measure": -1,
+            "calibrate": 1
+          }
+        }
+      },
+      "11": {
+        "first": {
+          "n": 653,
+          "losses": 119,
+          "wins": 195,
+          "ties": 339,
+          "net": {
+            "selective": 4,
+            "triage": 0,
+            "score_only": 4,
+            "flip_alert": -76,
+            "measure": -41,
+            "calibrate": -35
+          }
+        },
+        "second": {
+          "n": 653,
+          "losses": 115,
+          "wins": 209,
+          "ties": 329,
+          "net": {
+            "selective": 2,
+            "triage": 0,
+            "score_only": 3,
+            "flip_alert": -94,
+            "measure": -45,
+            "calibrate": -49
+          }
+        }
+      },
+      "00": {
+        "first": {
+          "n": 2814,
+          "losses": 86,
+          "wins": 246,
+          "ties": 2482,
+          "net": {
+            "selective": -1,
+            "triage": 0,
+            "score_only": -1,
+            "flip_alert": 0,
+            "measure": -77,
+            "calibrate": -83
+          }
+        },
+        "second": {
+          "n": 2814,
+          "losses": 93,
+          "wins": 255,
+          "ties": 2466,
+          "net": {
+            "selective": -1,
+            "triage": 0,
+            "score_only": -1,
+            "flip_alert": 0,
+            "measure": -78,
+            "calibrate": -84
+          }
+        }
+      }
+    },
+    "score": {
+      "10": {
+        "first": {
+          "n": 24,
+          "losses": 2,
+          "wins": 8,
+          "ties": 14,
+          "net": {
+            "selective": 0,
+            "triage": 0,
+            "score_only": 0,
+            "flip_alert": -6,
+            "measure": -5,
+            "calibrate": -1
+          }
+        },
+        "second": {
+          "n": 24,
+          "losses": 2,
+          "wins": 6,
+          "ties": 16,
+          "net": {
+            "selective": 0,
+            "triage": 0,
+            "score_only": 0,
+            "flip_alert": -4,
+            "measure": -3,
+            "calibrate": -1
+          }
+        }
+      },
+      "01": {
+        "first": {
+          "n": 19,
+          "losses": 2,
+          "wins": 5,
+          "ties": 12,
+          "net": {
+            "selective": 0,
+            "triage": 0,
+            "score_only": 0,
+            "flip_alert": 0,
+            "measure": -3,
+            "calibrate": 0
+          }
+        },
+        "second": {
+          "n": 19,
+          "losses": 3,
+          "wins": 5,
+          "ties": 11,
+          "net": {
+            "selective": -1,
+            "triage": 0,
+            "score_only": -1,
+            "flip_alert": 0,
+            "measure": -2,
+            "calibrate": 0
+          }
+        }
+      },
+      "11": {
+        "first": {
+          "n": 679,
+          "losses": 118,
+          "wins": 201,
+          "ties": 360,
+          "net": {
+            "selective": 4,
+            "triage": 0,
+            "score_only": 4,
+            "flip_alert": -83,
+            "measure": -38,
+            "calibrate": -45
+          }
+        },
+        "second": {
+          "n": 679,
+          "losses": 118,
+          "wins": 213,
+          "ties": 348,
+          "net": {
+            "selective": 4,
+            "triage": 0,
+            "score_only": 5,
+            "flip_alert": -95,
+            "measure": -40,
+            "calibrate": -55
+          }
+        }
+      },
+      "00": {
+        "first": {
+          "n": 2829,
+          "losses": 88,
+          "wins": 249,
+          "ties": 2492,
+          "net": {
+            "selective": -1,
+            "triage": 0,
+            "score_only": -1,
+            "flip_alert": 0,
+            "measure": -79,
+            "calibrate": -82
+          }
+        },
+        "second": {
+          "n": 2829,
+          "losses": 97,
+          "wins": 257,
+          "ties": 2475,
+          "net": {
+            "selective": 0,
+            "triage": 0,
+            "score_only": 0,
+            "flip_alert": 0,
+            "measure": -77,
+            "calibrate": -83
+          }
+        }
+      }
+    },
+    "gap": {
+      "10": {
+        "first": {
+          "n": 691,
+          "losses": 116,
+          "wins": 206,
+          "ties": 369,
+          "net": {
+            "selective": 4,
+            "triage": 0,
+            "score_only": 4,
+            "flip_alert": -90,
+            "measure": -45,
+            "calibrate": -45
+          }
+        },
+        "second": {
+          "n": 691,
+          "losses": 118,
+          "wins": 218,
+          "ties": 355,
+          "net": {
+            "selective": 4,
+            "triage": 0,
+            "score_only": 5,
+            "flip_alert": -100,
+            "measure": -44,
+            "calibrate": -56
+          }
+        }
+      },
+      "01": {
+        "first": {
+          "n": 759,
+          "losses": 1,
+          "wins": 2,
+          "ties": 756,
+          "net": {
+            "selective": 0,
+            "triage": 0,
+            "score_only": 0,
+            "flip_alert": 0,
+            "measure": -1,
+            "calibrate": 0
+          }
+        },
+        "second": {
+          "n": 759,
+          "losses": 0,
+          "wins": 0,
+          "ties": 759,
+          "net": {
+            "selective": 0,
+            "triage": 0,
+            "score_only": 0,
+            "flip_alert": 0,
+            "measure": 0,
+            "calibrate": 0
+          }
+        }
+      },
+      "11": {
+        "first": {
+          "n": 12,
+          "losses": 4,
+          "wins": 3,
+          "ties": 5,
+          "net": {
+            "selective": 0,
+            "triage": 0,
+            "score_only": 0,
+            "flip_alert": 1,
+            "measure": 2,
+            "calibrate": -1
+          }
+        },
+        "second": {
+          "n": 12,
+          "losses": 2,
+          "wins": 1,
+          "ties": 9,
+          "net": {
+            "selective": 0,
+            "triage": 0,
+            "score_only": 0,
+            "flip_alert": 1,
+            "measure": 1,
+            "calibrate": 0
+          }
+        }
+      },
+      "00": {
+        "first": {
+          "n": 2089,
+          "losses": 89,
+          "wins": 252,
+          "ties": 1748,
+          "net": {
+            "selective": -1,
+            "triage": 0,
+            "score_only": -1,
+            "flip_alert": 0,
+            "measure": -81,
+            "calibrate": -82
+          }
+        },
+        "second": {
+          "n": 2089,
+          "losses": 100,
+          "wins": 262,
+          "ties": 1727,
+          "net": {
+            "selective": -1,
+            "triage": 0,
+            "score_only": -1,
+            "flip_alert": 0,
+            "measure": -79,
+            "calibrate": -83
+          }
+        }
+      }
+    },
+    "reversal": {
+      "10": {
+        "first": {
+          "n": 589,
+          "losses": 97,
+          "wins": 176,
+          "ties": 316,
+          "net": {
+            "selective": 5,
+            "triage": 0,
+            "score_only": 6,
+            "flip_alert": -79,
+            "measure": -46,
+            "calibrate": -33
+          }
+        },
+        "second": {
+          "n": 589,
+          "losses": 97,
+          "wins": 186,
+          "ties": 306,
+          "net": {
+            "selective": 5,
+            "triage": 0,
+            "score_only": 6,
+            "flip_alert": -89,
+            "measure": -43,
+            "calibrate": -46
+          }
+        }
+      },
+      "01": {
+        "first": {
+          "n": 566,
+          "losses": 24,
+          "wins": 27,
+          "ties": 515,
+          "net": {
+            "selective": 0,
+            "triage": 0,
+            "score_only": 0,
+            "flip_alert": 0,
+            "measure": -6,
+            "calibrate": 3
+          }
+        },
+        "second": {
+          "n": 566,
+          "losses": 28,
+          "wins": 21,
+          "ties": 517,
+          "net": {
+            "selective": 0,
+            "triage": 0,
+            "score_only": 0,
+            "flip_alert": 0,
+            "measure": 5,
+            "calibrate": 2
+          }
+        }
+      },
+      "11": {
+        "first": {
+          "n": 114,
+          "losses": 23,
+          "wins": 33,
+          "ties": 58,
+          "net": {
+            "selective": -1,
+            "triage": 0,
+            "score_only": -2,
+            "flip_alert": -10,
+            "measure": 3,
+            "calibrate": -13
+          }
+        },
+        "second": {
+          "n": 114,
+          "losses": 23,
+          "wins": 33,
+          "ties": 58,
+          "net": {
+            "selective": -1,
+            "triage": 0,
+            "score_only": -1,
+            "flip_alert": -10,
+            "measure": 0,
+            "calibrate": -10
+          }
+        }
+      },
+      "00": {
+        "first": {
+          "n": 2282,
+          "losses": 66,
+          "wins": 227,
+          "ties": 1989,
+          "net": {
+            "selective": -1,
+            "triage": 0,
+            "score_only": -1,
+            "flip_alert": 0,
+            "measure": -76,
+            "calibrate": -85
+          }
+        },
+        "second": {
+          "n": 2282,
+          "losses": 72,
+          "wins": 241,
+          "ties": 1969,
+          "net": {
+            "selective": -1,
+            "triage": 0,
+            "score_only": -1,
+            "flip_alert": 0,
+            "measure": -84,
+            "calibrate": -85
+          }
+        }
+      }
+    }
+  },
+  "cells": {
+    "12288_1": {
+      "all": {
+        "n": 414,
+        "losses": 22,
+        "wins": 52,
+        "ties": 340,
+        "net": {
+          "selective": 1,
+          "triage": 0,
+          "score_only": -1,
+          "flip_alert": -13,
+          "measure": -25,
+          "calibrate": -5
+        }
+      },
+      "high": {
+        "n": 84,
+        "losses": 11,
+        "wins": 24,
+        "ties": 49,
+        "net": {
+          "selective": 0,
+          "triage": 0,
+          "score_only": -1,
+          "flip_alert": -13,
+          "measure": -11,
+          "calibrate": -2
+        }
+      }
+    },
+    "12288_4/3": {
+      "all": {
+        "n": 367,
+        "losses": 27,
+        "wins": 50,
+        "ties": 290,
+        "net": {
+          "selective": 1,
+          "triage": 0,
+          "score_only": 1,
+          "flip_alert": -6,
+          "measure": -2,
+          "calibrate": -21
+        }
+      },
+      "high": {
+        "n": 70,
+        "losses": 17,
+        "wins": 23,
+        "ties": 30,
+        "net": {
+          "selective": 1,
+          "triage": 0,
+          "score_only": 1,
+          "flip_alert": -6,
+          "measure": 0,
+          "calibrate": -6
+        }
+      }
+    },
+    "12288_8/5": {
+      "all": {
+        "n": 402,
+        "losses": 16,
+        "wins": 49,
+        "ties": 337,
+        "net": {
+          "selective": 0,
+          "triage": 0,
+          "score_only": 0,
+          "flip_alert": -10,
+          "measure": -1,
+          "calibrate": -32
+        }
+      },
+      "high": {
+        "n": 69,
+        "losses": 8,
+        "wins": 18,
+        "ties": 43,
+        "net": {
+          "selective": 0,
+          "triage": 0,
+          "score_only": 0,
+          "flip_alert": -10,
+          "measure": -1,
+          "calibrate": -9
+        }
+      }
+    },
+    "16384_1": {
+      "all": {
+        "n": 400,
+        "losses": 19,
+        "wins": 53,
+        "ties": 328,
+        "net": {
+          "selective": -1,
+          "triage": 0,
+          "score_only": 0,
+          "flip_alert": -7,
+          "measure": -30,
+          "calibrate": -4
+        }
+      },
+      "high": {
+        "n": 67,
+        "losses": 11,
+        "wins": 18,
+        "ties": 38,
+        "net": {
+          "selective": -1,
+          "triage": 0,
+          "score_only": 0,
+          "flip_alert": -7,
+          "measure": -6,
+          "calibrate": -1
+        }
+      }
+    },
+    "16384_4/3": {
+      "all": {
+        "n": 372,
+        "losses": 31,
+        "wins": 42,
+        "ties": 299,
+        "net": {
+          "selective": 1,
+          "triage": 0,
+          "score_only": 1,
+          "flip_alert": -8,
+          "measure": -4,
+          "calibrate": -7
+        }
+      },
+      "high": {
+        "n": 79,
+        "losses": 17,
+        "wins": 25,
+        "ties": 37,
+        "net": {
+          "selective": 1,
+          "triage": 0,
+          "score_only": 1,
+          "flip_alert": -8,
+          "measure": -3,
+          "calibrate": -5
+        }
+      }
+    },
+    "16384_8/5": {
+      "all": {
+        "n": 420,
+        "losses": 29,
+        "wins": 62,
+        "ties": 329,
+        "net": {
+          "selective": 1,
+          "triage": 0,
+          "score_only": 1,
+          "flip_alert": -10,
+          "measure": -8,
+          "calibrate": -25
+        }
+      },
+      "high": {
+        "n": 85,
+        "losses": 19,
+        "wins": 29,
+        "ties": 37,
+        "net": {
+          "selective": 2,
+          "triage": 0,
+          "score_only": 1,
+          "flip_alert": -10,
+          "measure": -5,
+          "calibrate": -5
+        }
+      }
+    },
+    "20480_1": {
+      "all": {
+        "n": 354,
+        "losses": 14,
+        "wins": 56,
+        "ties": 284,
+        "net": {
+          "selective": 0,
+          "triage": 0,
+          "score_only": 1,
+          "flip_alert": -11,
+          "measure": -39,
+          "calibrate": -3
+        }
+      },
+      "high": {
+        "n": 57,
+        "losses": 4,
+        "wins": 15,
+        "ties": 38,
+        "net": {
+          "selective": 0,
+          "triage": 0,
+          "score_only": 1,
+          "flip_alert": -11,
+          "measure": -12,
+          "calibrate": 1
+        }
+      }
+    },
+    "20480_4/3": {
+      "all": {
+        "n": 414,
+        "losses": 29,
+        "wins": 53,
+        "ties": 332,
+        "net": {
+          "selective": 0,
+          "triage": 0,
+          "score_only": -1,
+          "flip_alert": -10,
+          "measure": -13,
+          "calibrate": -11
+        }
+      },
+      "high": {
+        "n": 92,
+        "losses": 18,
+        "wins": 28,
+        "ties": 46,
+        "net": {
+          "selective": 0,
+          "triage": 0,
+          "score_only": -1,
+          "flip_alert": -10,
+          "measure": -5,
+          "calibrate": -5
+        }
+      }
+    },
+    "20480_8/5": {
+      "all": {
+        "n": 408,
+        "losses": 23,
+        "wins": 46,
+        "ties": 339,
+        "net": {
+          "selective": 0,
+          "triage": 0,
+          "score_only": 1,
+          "flip_alert": -14,
+          "measure": -3,
+          "calibrate": -20
+        }
+      },
+      "high": {
+        "n": 100,
+        "losses": 15,
+        "wins": 29,
+        "ties": 56,
+        "net": {
+          "selective": 1,
+          "triage": 0,
+          "score_only": 2,
+          "flip_alert": -14,
+          "measure": 0,
+          "calibrate": -14
+        }
+      }
+    }
+  },
+  "exploratory_gap": {
+    "alerted": 771,
+    "both_inconclusive": 753,
+    "both_scores_at_most_five_percent": {
+      "n": 750,
+      "losses": 0,
+      "wins": 1,
+      "ties": 749,
+      "net": {
+        "selective": 0,
+        "triage": 0,
+        "score_only": 0,
+        "flip_alert": 0,
+        "measure": 0,
+        "calibrate": -1
+      }
+    }
+  }
+}

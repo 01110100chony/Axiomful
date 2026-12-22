@@ -1,0 +1,140 @@
+{
+  "performance": {
+    "outcomes": {
+      "guarded": {
+        "n": 4800,
+        "width": 0.1359580819059179,
+        "correct": 3067,
+        "covered": 4800,
+        "inconclusive": 1733
+      },
+      "triage": {
+        "n": 4800,
+        "width": 0.1359586138880414,
+        "correct": 3068,
+        "covered": 4800,
+        "inconclusive": 1732
+      },
+      "short": {
+        "n": 4800,
+        "width": 0.13600106331246137,
+        "correct": 3066,
+        "covered": 4800,
+        "inconclusive": 1734
+      },
+      "long": {
+        "n": 4800,
+        "width": 0.13595869330203372,
+        "correct": 3068,
+        "covered": 4800,
+        "inconclusive": 1732
+      },
+      "measure": {
+        "n": 4800,
+        "width": 0.13672578670024801,
+        "correct": 3014,
+        "covered": 4800,
+        "inconclusive": 1786
+      },
+      "calibrate": {
+        "n": 4800,
+        "width": 0.1363298494033368,
+        "correct": 2994,
+        "covered": 4800,
+        "inconclusive": 1806
+      }
+    },
+    "repeat": {
+      "guarded": {
+        "n": 4800,
+        "width": 0.13591112779660594,
+        "correct": 3091,
+        "covered": 4800,
+        "inconclusive": 1709
+      },
+      "triage": {
+        "n": 4800,
+        "width": 0.1359127647875642,
+        "correct": 3092,
+        "covered": 4800,
+        "inconclusive": 1708
+      },
+      "short": {
+        "n": 4800,
+        "width": 0.13594868586173672,
+        "correct": 3092,
+        "covered": 4800,
+        "inconclusive": 1708
+      },
+      "long": {
+        "n": 4800,
+        "width": 0.13591882108438882,
+        "correct": 3086,
+        "covered": 4800,
+        "inconclusive": 1714
+      },
+      "measure": {
+        "n": 4800,
+        "width": 0.13671975999597377,
+        "correct": 3011,
+        "covered": 4800,
+        "inconclusive": 1789
+      },
+      "calibrate": {
+        "n": 4800,
+        "width": 0.13629491648025455,
+        "correct": 3019,
+        "covered": 4800,
+        "inconclusive": 1781
+      }
+    }
+  },
+  "conditional_simulation": {
+    "short": {
+      "rms_noise": 0.10611976846955368,
+      "groups": {
+        "both_positive": {
+          "n": 58,
+          "predicted": 0.08836206896551724,
+          "first": 1,
+          "repeat": 6
+        },
+        "split": {
+          "n": 256,
+          "predicted": -0.00714111328125,
+          "first": -1,
+          "repeat": -5
+        },
+        "both_nonpositive": {
+          "n": 633,
+          "predicted": -0.14928909952606634,
+          "first": -47,
+          "repeat": -77
+        }
+      }
+    },
+    "long": {
+      "rms_noise": 0.03656397822409558,
+      "groups": {
+        "both_positive": {
+          "n": 26,
+          "predicted": 0.028245192307692308,
+          "first": -2,
+          "repeat": -8
+        },
+        "split": {
+          "n": 130,
+          "predicted": -0.006009615384615385,
+          "first": 3,
+          "repeat": 6
+        },
+        "both_nonpositive": {
+          "n": 791,
+          "predicted": -0.11017995417193426,
+          "first": -48,
+          "repeat": -74
+        }
+      }
+    }
+  }
+}

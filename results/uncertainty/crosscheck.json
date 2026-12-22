@@ -1,0 +1,14 @@
+{
+  "verified_subjects": 6000,
+  "scored_plans": 3965,
+  "fit_errors": {
+    "risk_score": 4.3507079189319953e-10,
+    "risk_full": 4.5613562926760665e-10,
+    "direction_score": 4.835077581366587e-10,
+    "direction_full": 4.896273247956273e-10
+  },
+  "intervals": 26,
+  "max_outward_difference": 1.6926782198112278e-10,
+  "max_projection_error": 5.017097848281082e-13,
+  "max_score_error": 5.124789481669723e-13
+}

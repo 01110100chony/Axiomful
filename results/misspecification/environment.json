@@ -1,0 +1,95 @@
+{
+  "python": "3.12.10",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "workers": 4,
+  "inputs": {
+    "../../src/axiom/__init__.py": "76681f75eeaf97bf6cc9827f59c65b35b7c54ccab080d67c145ecc95e253ac2b",
+    "../../src/axiom/__main__.py": "ebdb9e2a408f07dc0babbc8e9c80e17aa5a537374353df57c99aa00819b77ee2",
+    "../../src/axiom/adaptive.py": "7e76f16ec3cd539e37a8bcabd2d1641d72c6584567280550ea39a6623d751bb6",
+    "../../src/axiom/boxes.py": "db91ea59d561213c5d70d1d822a8a4b932e770eede026e45e68d797447e53b02",
+    "../../src/axiom/certificate.py": "43d552cde641758b913d5546a81b8f5154fdc9dd08c418319d30c27f2adb57ef",
+    "../../src/axiom/legacy.py": "1920b4192187378f86c4aad866097e971e46842669a88489950a0b7a44f5c47d",
+    "../../src/axiom/lp.py": "eca6190344b0ffd4b8fecc5a34d45359011eae1fb8354eb1d02d3dd896939a68",
+    "../../src/axiom/model.py": "56e4b272e8d722f14c7bcd2e223e923b54994f10dcf37b7f918cf7dcb0983709",
+    "../../src/axiom/refinement.py": "1358e5d713ed735cc8aeff42c218192836a63b989ffbe05206bac5cee7d859eb",
+    "protocol.json": "ea5e8b7255fb8700fb37746d125513c27047fbacb8ded308347f6fa5c1275810",
+    "PROTOCOL.md": "da73721d6b204b798fe0ef75cd3371cd1e4caec6f6a6356db1a899dddec5bd3a",
+    "../futures/cuts.c": "b5ac79d8059020e96dd0ae1d2cf760a4c882454f5510ec29849bc2eadce5921e",
+    "../futures/engine.py": "a3d1c541880a08c22bcdb849562ff3f3c4b42811efee74e3df03916c36d5b846",
+    "../futures/design.py": "9ecf9489f311321d7a96798ff47125c14a1c6ddccce493a66512f1e8f17354e6",
+    "../futures/protocol.json": "44e91adecba4958edb87a5cd35dfea0536b71027457dbbc6077839a0da1239ba",
+    "catalogue.py": "c8093118e84138731865e4201c78c1d82fbde2166eea1c706fa22f5c92737189",
+    "../futures/kernel.py": "efb3c2e19d10a805d7c5e7bf11ddcd3053e113339efcf3b9e66030a12514d3da",
+    "engine.py": "fefbb4986eafd37bb1665e99977fb0990a27346fcb92b741e060c1bf91b16aa7",
+    "design.py": "88dff4bd9b7a941e65359462ea3ba82bde7ed1c8237c62ddd0fa1f4992884f4d",
+    "../../standalone/verify.py": "85f0948f5b0379237be5cf3c3ad15ee358f6ace05e3d848ab10f270be3e88531",
+    "simulate.py": "b725531ed4f5dad59217f7640897f9cd66184ccba4a7cdcb36250e833868fb70",
+    "../winner/design.py": "5ecc02c8e69ea7a03ddb54e41a58d2f9bf1e7cfe8452aaca9ef5f3bd2b43fa0b",
+    "../winner/protocol.json": "a1c2d829b486b00641b6337cf438905b0011ab73bcf48cd3d3d41460038b6302"
+  },
+  "cells": {
+    "part_00": {
+      "elapsed_s": 71.14997450006194,
+      "spawn_key": [
+        0
+      ]
+    },
+    "part_01": {
+      "elapsed_s": 72.93160339992028,
+      "spawn_key": [
+        1
+      ]
+    },
+    "part_02": {
+      "elapsed_s": 77.47788869997021,
+      "spawn_key": [
+        2
+      ]
+    },
+    "part_03": {
+      "elapsed_s": 73.22155759995803,
+      "spawn_key": [
+        3
+      ]
+    },
+    "part_04": {
+      "elapsed_s": 64.8803691000212,
+      "spawn_key": [
+        4
+      ]
+    },
+    "part_05": {
+      "elapsed_s": 66.30532649997622,
+      "spawn_key": [
+        5
+      ]
+    },
+    "part_06": {
+      "elapsed_s": 66.50575539993588,
+      "spawn_key": [
+        6
+      ]
+    },
+    "part_07": {
+      "elapsed_s": 59.718328800052404,
+      "spawn_key": [
+        7
+      ]
+    },
+    "part_08": {
+      "elapsed_s": 57.97917619999498,
+      "spawn_key": [
+        8
+      ]
+    },
+    "part_09": {
+      "elapsed_s": 64.68423530005384,
+      "spawn_key": [
+        9
+      ]
+    }
+  },
+  "elapsed_s": 206.7337933999952
+}

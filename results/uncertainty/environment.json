@@ -1,0 +1,139 @@
+{
+  "python": "3.12.10",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "workers": 5,
+  "inputs": {
+    "protocol.json": "1f1256d58cafe96f48dbec677b4de057d8174f292fd62944d30318f4ffa2e32e",
+    "PROTOCOL.md": "fde6c1df7e79284dffb3ee12343d2dc4747e78fe96973b311644f75c03f8daa9",
+    "model.json": "102665c5e14169886d42ea7c277dfef8cb475bdda11f02061af25e926d527d7d",
+    "design.py": "0edb96d78935275a74eb8846b86284caae2d7efb3f90c9d82d3bcbe217309202",
+    "fit.py": "f57b88bc2f79aa2c50651bcfb2b33c5a9deb650694e9d6d66c28b0bfbc39010e",
+    "simulate.py": "6845ec9b74c1fce3b79a13217c0250f03e89f914858ed9ac13a5bac1464d6e92",
+    "../winner/design.py": "5ecc02c8e69ea7a03ddb54e41a58d2f9bf1e7cfe8452aaca9ef5f3bd2b43fa0b"
+  },
+  "cells": {
+    "part_00": {
+      "elapsed_s": 79.15565049997531,
+      "spawn_key": [
+        0
+      ]
+    },
+    "part_01": {
+      "elapsed_s": 77.34572049998678,
+      "spawn_key": [
+        1
+      ]
+    },
+    "part_02": {
+      "elapsed_s": 67.41857750003692,
+      "spawn_key": [
+        2
+      ]
+    },
+    "part_03": {
+      "elapsed_s": 76.01679400005378,
+      "spawn_key": [
+        3
+      ]
+    },
+    "part_04": {
+      "elapsed_s": 72.22226059995592,
+      "spawn_key": [
+        4
+      ]
+    },
+    "part_05": {
+      "elapsed_s": 78.59755780000705,
+      "spawn_key": [
+        5
+      ]
+    },
+    "part_06": {
+      "elapsed_s": 71.08382019994315,
+      "spawn_key": [
+        6
+      ]
+    },
+    "part_07": {
+      "elapsed_s": 70.82280279998668,
+      "spawn_key": [
+        7
+      ]
+    },
+    "part_08": {
+      "elapsed_s": 70.7879152999958,
+      "spawn_key": [
+        8
+      ]
+    },
+    "part_09": {
+      "elapsed_s": 71.64218470000196,
+      "spawn_key": [
+        9
+      ]
+    },
+    "part_10": {
+      "elapsed_s": 81.53785339999013,
+      "spawn_key": [
+        10
+      ]
+    },
+    "part_11": {
+      "elapsed_s": 79.20454120007344,
+      "spawn_key": [
+        11
+      ]
+    },
+    "part_12": {
+      "elapsed_s": 75.47525220003445,
+      "spawn_key": [
+        12
+      ]
+    },
+    "part_13": {
+      "elapsed_s": 86.82678100001067,
+      "spawn_key": [
+        13
+      ]
+    },
+    "part_14": {
+      "elapsed_s": 71.87191370001528,
+      "spawn_key": [
+        14
+      ]
+    },
+    "part_15": {
+      "elapsed_s": 74.00720499991439,
+      "spawn_key": [
+        15
+      ]
+    },
+    "part_16": {
+      "elapsed_s": 73.19770920008887,
+      "spawn_key": [
+        16
+      ]
+    },
+    "part_17": {
+      "elapsed_s": 72.59247229993343,
+      "spawn_key": [
+        17
+      ]
+    },
+    "part_18": {
+      "elapsed_s": 71.18757149996236,
+      "spawn_key": [
+        18
+      ]
+    },
+    "part_19": {
+      "elapsed_s": 73.82469040004071,
+      "spawn_key": [
+        19
+      ]
+    }
+  },
+  "elapsed_s": 312.13700690004043
+}

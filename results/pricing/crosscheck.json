@@ -1,0 +1,14 @@
+{
+  "subjects": 4800,
+  "plans_scored": 8451,
+  "intervals": 33,
+  "max_outward_error": 9.829866868399373e-11,
+  "fit_errors": {
+    "price": 4.2962094992660127e-10,
+    "case_price": 4.695017707945226e-10,
+    "case": 4.0536813489255863e-10,
+    "shift": 1.9101487058748035e-10
+  },
+  "max_projection_error": 5.007105841059456e-13,
+  "max_probability_error": 5.068723218926152e-13
+}
