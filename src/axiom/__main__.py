@@ -3,9 +3,10 @@ import json
 from pathlib import Path
 import sys
 
+from axiom_portable import selective
 from axiom_portable.verify import POLICIES, inspect_proof, load
 from .adaptive import finish, plan
-from . import analysis
+from . import analysis, sizing
 from .certificate import infer
 from .legacy import adapt
 from .lp import InferenceError
@@ -15,6 +16,12 @@ def main():
     parser = argparse.ArgumentParser(prog="axiom")
     subs = parser.add_subparsers(dest="action", required=True)
     analysis.add_commands(subs)
+    selective.commands(subs.add_parser("selective", help="certify or apply a selective risk rule"))
+    size = subs.add_parser("size-selective", help="compare selective designs before sampling")
+    size.add_argument("plan", type=Path)
+    size.add_argument(
+        "--errors", type=int, help="validation failures per direction, including unresolved"
+    )
     p = subs.add_parser("infer")
     planner = subs.add_parser("plan", help="stop, refine locally or choose one additional block")
     planner.add_argument("--threshold", required=True)
@@ -68,6 +75,12 @@ def main():
     terminal.add_argument("increment", type=Path)
     args = parser.parse_args()
     try:
+        if args.action == "size-selective":
+            print(json.dumps(sizing.size(load(args.plan), args.errors)))
+            return 0
+        if args.action == "selective":
+            selective.execute(args)
+            return 0
         if args.action in ("analyze", "check"):
             analysis.execute(args)
             return 0

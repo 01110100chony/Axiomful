@@ -1,0 +1,15 @@
+{
+  "alpha": "0.05",
+  "cases": 2048,
+  "delta": "0.05",
+  "mode": "validation",
+  "population": "optical",
+  "risk": "0.05",
+  "target": 0,
+  "threshold": "0.5",
+  "totals": [
+    512,
+    32,
+    32
+  ]
+}

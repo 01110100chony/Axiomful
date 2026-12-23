@@ -47,3 +47,5 @@ jobs:
       - run: python -m experiments.comparison.run
       - run: python -m experiments.binary.run
       - run: python -m experiments.binary.exact
+      - run: python -m experiments.selective.run
+      - run: python -I -S experiments/selective/crosscheck.py

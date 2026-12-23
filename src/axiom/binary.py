@@ -1,28 +1,14 @@
 """Exact fixed-sample inference for two true states and two readout categories."""
 
-from functools import lru_cache
-
-from axiom_portable.verify import BINARY, GRID, digest, tail_ok, verify
+from axiom_portable.verify import (
+    BINARY,
+    GRID,
+    binary_band as band,
+    digest,
+    lower_tick as lower_tick,
+    verify,
+)
 from .lp import InferenceError
-
-
-@lru_cache(maxsize=8192)
-def lower_tick(k, n, rate):
-    """Largest grid tick whose one-sided test passes, including equality."""
-    if k == 0:
-        return 0
-    safe, unsafe = 0, GRID
-    while unsafe - safe > 1:
-        tick = (safe + unsafe) // 2
-        if tail_ok(k, n, tick, rate):
-            safe = tick
-        else:
-            unsafe = tick
-    return safe
-
-
-def band(k, n, rate):
-    return lower_tick(k, n, rate), GRID - lower_tick(n - k, n, rate)
 
 
 def issue(sample):

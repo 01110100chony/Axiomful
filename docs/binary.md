@@ -23,6 +23,8 @@ Clip [0,1] by each half-line with rational arithmetic. A zero slope either rules
 
 For a strict question $x>t$, decide `above` for $L>t$, `at_or_below` for $U\le t$, otherwise `inconclusive`. A wrong direction implies a missed band. The probability of issuing a wrong direction is at most $\alpha$ per planned analysis, unconditionally. The same simultaneous event covers both targets and all thresholds of this design. It does not bound the fraction of wrong answers among decisive results, justify repeated looks, or protect selection across methods.
 
+For error rates **among issued decisions**, see [selective risk](selective.md). Its validation route filters this fixed binary rule. Its separated route uses a distinct contrast rule with explicit design assumptions.
+
 ## Implementation and proof boundary
 
 - Fixed `infer` and `analyze` select by shape before using the outcome values. Pin `--region binary` to require this design or `--region uniform` to reproduce the historical method. Do not select a method after seeing results. For `check`, a supplied method must match the certificate. Unpinned replay accepts either fixed method.

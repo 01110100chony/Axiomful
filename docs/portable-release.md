@@ -18,6 +18,16 @@ python -I -S standalone/verify.py examples/binary/certificate.json --counts exam
 
 The interval is [0.507033, 0.885483] rounded outward. The method is `binary` and the answer is `above`. The checker verifies the six binomial tails, the grid boundaries and their reflected complements before deriving the exact projection. The 5% risk allowance presumes fixed multinomial sampling and a transferable calibration.
 
+## Check risk among released decisions
+
+~~~sh
+python -I -S standalone/selective.py check examples/selective/validation/plan.json --certificate examples/selective/validation/certificate.json --validation examples/selective/validation/validation.csv
+python -I -S standalone/selective.py apply examples/selective/validation/plan.json --certificate examples/selective/validation/certificate.json --validation examples/selective/validation/validation.csv --counts examples/selective/validation/counts.json
+python -I -S standalone/selective.py apply examples/selective/separated/plan.json --certificate examples/selective/separated/certificate.json --counts examples/selective/separated/counts.json
+~~~
+
+Both applications withhold the decision by default. In the first synthetic study `--assume-population` asserts independent labelled validation and future experiments from the same law. At 95% simultaneous confidence the error rate for each enabled direction is bounded by 5% in that population. In the second example `--assume-separation` asserts independent binomial sampling, transferable response, a true contrast of at least 0.70 in absolute value and a true probability at least 0.20 away from 0.50. Under those restrictions the error among decisions is at most 5% for each eligible model. With their respective premises asserted both examples return `above`. No computation verifies these external claims. Keep `verify.py` next to `selective.py`.
+
 ## Inspect the same interleaved record twice
 
 ~~~sh

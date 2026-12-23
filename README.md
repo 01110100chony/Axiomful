@@ -8,6 +8,19 @@ In the included synthetic example the raw frequency is 6,342 / 16,384. After acc
 
 **[Research scope](docs/release-readiness.md).** The statistical guarantees depend on the assumptions in each design. Hardware behavior, preparation fidelity and transfer between experiments require independent evidence. The repository includes simulated studies and a [labelled optical example](docs/optical.md).
 
+## How reliable are the decisions you keep?
+
+A 5% per-experiment error guarantee can coexist with **79.84% wrong among rare decisions** in a specific asymmetric model at the threshold. The [selective risk guide](docs/selective.md) explains the impossibility of a nontrivial uniform solution with finite binary counts and documents two supported routes.
+
+- Validate each direction of the ordinary binary rule on independent, labelled experiments from the same population. A 5% cap at 95% simultaneous confidence needs at least 72 releases **per enabled direction** with no errors.
+- For controlled experiments with externally guaranteed separation of both the detector response and the true effect, precompute a contrast rule with a pointwise bound. `size-selective` compares sample allocations before collection.
+
+~~~sh
+python -I -S standalone/selective.py apply examples/selective/separated/plan.json --certificate examples/selective/separated/certificate.json --counts examples/selective/separated/counts.json
+~~~
+
+This returns `inconclusive` until the external assumptions are explicitly asserted. [Reproduce the checks and inspect the 50 scenarios](docs/selective.md#evidence-and-limitations) before applying either route.
+
 ## Fixed binary inference
 
 With two measured categories and two true states, `infer` and `analyze` use the complement relation to spend the error budget once per stream. The [replication and exact model calculation](docs/binary.md) found that in a well-separated channel with 32 calibration observations per state and 75% true prevalence, the probability of a correct answer at the 50% threshold rose from **46.58% to 62.78%**. Coverage also decreased slightly. A singular response still gives almost no information.

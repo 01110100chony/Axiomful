@@ -34,4 +34,4 @@ def test_exact_early_cue_grid_against_paired_study():
 def test_versions_and_formal_audit():
     release = runpy.run_path(str(ROOT / "scripts/verify_release.py"))
     version, count = release["metadata"]()
-    assert version and count >= 436
+    assert version and count >= 455

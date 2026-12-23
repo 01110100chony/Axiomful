@@ -13,7 +13,7 @@ import tomllib
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCES = ("verify", "temporal", "blind", "recognition", "challenge", "interleaved")
+SOURCES = ("verify", "temporal", "blind", "recognition", "challenge", "interleaved", "selective")
 
 
 def require(ok, message):
@@ -42,6 +42,12 @@ def metadata():
     require(len(expected) == len(deps) and set(expected) == set(deps), "stale audit inventory")
     require("formal/Axiom/Interleaved.lean" in audit["sha256_lf"], "missing proof fingerprint")
     require("Axiom.Interleaved.joint" in deps, "no joint theorem")
+    require(
+        {"Axiom.Selective.impossible", "Axiom.Selective.validation", "Axiom.Selective.separated"}
+        <= deps.keys()
+        and "standalone/selective.py" in audit["sha256_lf"],
+        "missing selective-risk audit",
+    )
     require(
         {"Axiom.Binary.simultaneous", "Axiom.Binary.band_nested", "Axiom.BinaryExample.correct"}
         <= deps.keys(),
@@ -100,6 +106,29 @@ def check(root):
         and binary["decision"] == "above",
         "binary projection",
     )
+    for mode, assumption in [("validation", "population"), ("separated", "separation")]:
+        base = Path("examples/selective") / mode
+        args = [
+            "apply",
+            base / "plan.json",
+            "--certificate",
+            base / "certificate.json",
+            "--counts",
+            base / "counts.json",
+        ]
+        if mode == "validation":
+            args.extend(["--validation", base / "validation.csv"])
+        withheld = run(root, "selective", *args)
+        issued = run(root, "selective", *args, "--assume-" + assumption)
+        require(
+            withheld["decision"] == "inconclusive"
+            and withheld["status"] == "assumptions_required"
+            and issued["decision"] == "above"
+            and issued["mode"] == mode
+            and issued["assumed"]
+            and not issued["assumptions_verified"],
+            "selective risk gate",
+        )
     tables = json.loads((ROOT / "results/challenge/bands.json").read_bytes())
     checked = []
     for case in sorted((root / "examples/interleaved").glob("*/proof.json")):
@@ -171,6 +200,10 @@ def kit(path):
         "docs/interleaved-proof.md",
     ]
     names.extend("standalone/" + name + ".py" for name in SOURCES)
+    for mode in ("validation", "separated"):
+        for name in ("plan.json", "certificate.json", "counts.json"):
+            names.append(f"examples/selective/{mode}/{name}")
+    names.append("examples/selective/validation/validation.csv")
     for p in (ROOT / "examples/interleaved").glob("*/proof.json"):
         for name in ("proof.json", "plan.csv", "observed.csv", "view.csv"):
             names.append((p.parent / name).relative_to(ROOT).as_posix())

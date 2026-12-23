@@ -40,12 +40,17 @@ Use the full checkout with the numerical package installed. The paired simulatio
 ~~~sh
 python examples/interleaved/reproduce.py
 python -m experiments.interleaved.run
+python -m experiments.binary.run
+python -m experiments.binary.exact
+python -m experiments.selective.run
 python -I -S scripts/check_early_cues.py
 python -I -S scripts/check_route_dependence.py
 python -m pytest -q -W error tests/test_interleaved_integration.py
 ~~~
 
 [Event-level tests](../tests/test_interleaved_integration.py) send a complete synthetic trace for each of the 13 study profiles through the package at a true source probability of 1/2. The suppression trace contains missing records and must fail. The 12 complete traces must agree with the count-level study on the extracted successes, recognition cap, interval emptiness, coverage and direction. Latent routes are excluded from the audit inputs. The [paired experiment](interleaved-study.md) tests many runs per cell with a separate aggregate generator.
+
+The [selective risk study](selective.md) includes exact finite sums and independent validation cohorts simulated under fixed population laws. Check the guarantee's denominator and scope before deployment. The validation route requires trustworthy reference decisions from a representative cohort. The separated route requires lower bounds established outside the data being classified. A passing CI run verifies neither premise.
 
 ## Working in parallel
 

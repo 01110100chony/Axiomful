@@ -1,0 +1,27 @@
+{
+  "boundary": {
+    "balanced": {
+      "cases": 124,
+      "maximum_risk_ceil": 77428,
+      "minimum_correct_floor": 999999885553,
+      "one_maximizer_percent": [
+        80,
+        10,
+        70
+      ]
+    },
+    "thin": {
+      "cases": 124,
+      "maximum_risk_ceil": 319482695,
+      "minimum_correct_floor": 986639411138,
+      "one_maximizer_percent": [
+        84,
+        14,
+        30
+      ]
+    }
+  },
+  "boundary_sha256": "d628c6581cdf5d86336813448cb2c40e9c678240011d9185c88ea10dcd261abf",
+  "grid": 1000000000000,
+  "original_matches": 50
+}

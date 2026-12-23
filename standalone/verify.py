@@ -302,6 +302,25 @@ def _verify(data, external=None, *, prefix=False, frozen=None):
 BINARY = "axiom/binary"
 
 
+@lru_cache(maxsize=8192)
+def lower_tick(k, n, rate):
+    """Greatest passing grid tick for binary inference and selective audits."""
+    if k == 0:
+        return 0
+    safe, unsafe = 0, GRID
+    while unsafe - safe > 1:
+        tick = (safe + unsafe) // 2
+        if tail_ok(k, n, tick, rate):
+            safe = tick
+        else:
+            unsafe = tick
+    return safe
+
+
+def binary_band(k, n, rate):
+    return lower_tick(k, n, rate), GRID - lower_tick(n - k, n, rate)
+
+
 def binary_project(q, a, b, target):
     """Sharp projection of three row-zero grid bands. No division by a fixed contrast."""
     left, right = Fraction(0), Fraction(1)
