@@ -1,0 +1,357 @@
+{
+  "alpha": "1/20",
+  "cells": 50,
+  "counts_near_threshold": 43,
+  "counts_near_truth": 0,
+  "freeze_sha256": "c25dd0176b736e568c3b46c8c1d184ec6077adbd3873ff4f3d42d4f358a90dbd",
+  "grid": 10000000000,
+  "mc": {
+    "estimates": 1150,
+    "event_rates": 1000,
+    "tail": "1/230000",
+    "width_means": 150
+  },
+  "numpy": "2.3.5",
+  "paired_runs": 204800,
+  "passed": {
+    "coverage": true,
+    "nesting": true,
+    "production_audit": true,
+    "singular_abstention": true,
+    "strong_direction": true
+  },
+  "production_audit": {
+    "edge_certified": 8,
+    "edge_declined": 2,
+    "sampled_certified": 200,
+    "sampled_declined": 0
+  },
+  "replicates_per_cell": 4096,
+  "scipy": "1.17.0",
+  "seed": 1820369443,
+  "selected": {
+    "asymmetric/balanced/50/axiom_uniform_projection": {
+      "abstain": 4096,
+      "correct": 0,
+      "covered": 4096,
+      "unavailable": 0,
+      "width": 4562154916,
+      "wrong": 0
+    },
+    "asymmetric/balanced/50/binary_reference": {
+      "abstain": 4095,
+      "correct": 1,
+      "covered": 4095,
+      "unavailable": 0,
+      "width": 4138052358,
+      "wrong": 0
+    },
+    "asymmetric/balanced/75/axiom_uniform_projection": {
+      "abstain": 926,
+      "correct": 3170,
+      "covered": 4096,
+      "unavailable": 0,
+      "width": 4086958586,
+      "wrong": 0
+    },
+    "asymmetric/balanced/75/binary_reference": {
+      "abstain": 498,
+      "correct": 3598,
+      "covered": 4096,
+      "unavailable": 0,
+      "width": 3729079695,
+      "wrong": 0
+    },
+    "asymmetric/thin/50/axiom_uniform_projection": {
+      "abstain": 4096,
+      "correct": 0,
+      "covered": 4096,
+      "unavailable": 0,
+      "width": 8998087203,
+      "wrong": 0
+    },
+    "asymmetric/thin/50/binary_reference": {
+      "abstain": 4095,
+      "correct": 1,
+      "covered": 4095,
+      "unavailable": 0,
+      "width": 8505481469,
+      "wrong": 0
+    },
+    "asymmetric/thin/75/axiom_uniform_projection": {
+      "abstain": 3935,
+      "correct": 161,
+      "covered": 4096,
+      "unavailable": 0,
+      "width": 7258215584,
+      "wrong": 0
+    },
+    "asymmetric/thin/75/binary_reference": {
+      "abstain": 3753,
+      "correct": 343,
+      "covered": 4096,
+      "unavailable": 0,
+      "width": 6752373950,
+      "wrong": 0
+    },
+    "reversed/balanced/50/axiom_uniform_projection": {
+      "abstain": 4096,
+      "correct": 0,
+      "covered": 4096,
+      "unavailable": 0,
+      "width": 2819488514,
+      "wrong": 0
+    },
+    "reversed/balanced/50/binary_reference": {
+      "abstain": 4096,
+      "correct": 0,
+      "covered": 4096,
+      "unavailable": 0,
+      "width": 2558071329,
+      "wrong": 0
+    },
+    "reversed/balanced/75/axiom_uniform_projection": {
+      "abstain": 0,
+      "correct": 4096,
+      "covered": 4096,
+      "unavailable": 0,
+      "width": 2693335666,
+      "wrong": 0
+    },
+    "reversed/balanced/75/binary_reference": {
+      "abstain": 0,
+      "correct": 4096,
+      "covered": 4096,
+      "unavailable": 0,
+      "width": 2443870550,
+      "wrong": 0
+    },
+    "reversed/thin/50/axiom_uniform_projection": {
+      "abstain": 4096,
+      "correct": 0,
+      "covered": 4096,
+      "unavailable": 0,
+      "width": 6276523567,
+      "wrong": 0
+    },
+    "reversed/thin/50/binary_reference": {
+      "abstain": 4096,
+      "correct": 0,
+      "covered": 4096,
+      "unavailable": 0,
+      "width": 5619804730,
+      "wrong": 0
+    },
+    "reversed/thin/75/axiom_uniform_projection": {
+      "abstain": 2187,
+      "correct": 1909,
+      "covered": 4096,
+      "unavailable": 0,
+      "width": 5009830729,
+      "wrong": 0
+    },
+    "reversed/thin/75/binary_reference": {
+      "abstain": 1482,
+      "correct": 2614,
+      "covered": 4096,
+      "unavailable": 0,
+      "width": 4669515800,
+      "wrong": 0
+    },
+    "singular/balanced/50/axiom_uniform_projection": {
+      "abstain": 4096,
+      "correct": 0,
+      "covered": 4096,
+      "unavailable": 0,
+      "width": 9997284159,
+      "wrong": 0
+    },
+    "singular/balanced/50/binary_reference": {
+      "abstain": 4096,
+      "correct": 0,
+      "covered": 4096,
+      "unavailable": 0,
+      "width": 9993955602,
+      "wrong": 0
+    },
+    "singular/balanced/75/axiom_uniform_projection": {
+      "abstain": 4096,
+      "correct": 0,
+      "covered": 4096,
+      "unavailable": 0,
+      "width": 9999798461,
+      "wrong": 0
+    },
+    "singular/balanced/75/binary_reference": {
+      "abstain": 4096,
+      "correct": 0,
+      "covered": 4096,
+      "unavailable": 0,
+      "width": 9999036333,
+      "wrong": 0
+    },
+    "singular/thin/50/axiom_uniform_projection": {
+      "abstain": 4096,
+      "correct": 0,
+      "covered": 4096,
+      "unavailable": 0,
+      "width": 9997991047,
+      "wrong": 0
+    },
+    "singular/thin/50/binary_reference": {
+      "abstain": 4095,
+      "correct": 0,
+      "covered": 4095,
+      "unavailable": 0,
+      "width": 9994275002,
+      "wrong": 1
+    },
+    "singular/thin/75/axiom_uniform_projection": {
+      "abstain": 4096,
+      "correct": 0,
+      "covered": 4096,
+      "unavailable": 0,
+      "width": 9999368332,
+      "wrong": 0
+    },
+    "singular/thin/75/binary_reference": {
+      "abstain": 4096,
+      "correct": 0,
+      "covered": 4096,
+      "unavailable": 0,
+      "width": 9997314044,
+      "wrong": 0
+    },
+    "strong/balanced/50/axiom_uniform_projection": {
+      "abstain": 4096,
+      "correct": 0,
+      "covered": 4096,
+      "unavailable": 0,
+      "width": 2813840241,
+      "wrong": 0
+    },
+    "strong/balanced/50/binary_reference": {
+      "abstain": 4095,
+      "correct": 1,
+      "covered": 4095,
+      "unavailable": 0,
+      "width": 2552947469,
+      "wrong": 0
+    },
+    "strong/balanced/75/axiom_uniform_projection": {
+      "abstain": 0,
+      "correct": 4096,
+      "covered": 4096,
+      "unavailable": 0,
+      "width": 2691502126,
+      "wrong": 0
+    },
+    "strong/balanced/75/binary_reference": {
+      "abstain": 0,
+      "correct": 4096,
+      "covered": 4095,
+      "unavailable": 0,
+      "width": 2442321999,
+      "wrong": 0
+    },
+    "strong/thin/50/axiom_uniform_projection": {
+      "abstain": 4096,
+      "correct": 0,
+      "covered": 4096,
+      "unavailable": 0,
+      "width": 6300267776,
+      "wrong": 0
+    },
+    "strong/thin/50/binary_reference": {
+      "abstain": 4096,
+      "correct": 0,
+      "covered": 4096,
+      "unavailable": 0,
+      "width": 5643811191,
+      "wrong": 0
+    },
+    "strong/thin/75/axiom_uniform_projection": {
+      "abstain": 2222,
+      "correct": 1874,
+      "covered": 4096,
+      "unavailable": 0,
+      "width": 5033952266,
+      "wrong": 0
+    },
+    "strong/thin/75/binary_reference": {
+      "abstain": 1539,
+      "correct": 2557,
+      "covered": 4096,
+      "unavailable": 0,
+      "width": 4692578504,
+      "wrong": 0
+    },
+    "weak/balanced/50/axiom_uniform_projection": {
+      "abstain": 4096,
+      "correct": 0,
+      "covered": 4096,
+      "unavailable": 0,
+      "width": 9958582723,
+      "wrong": 0
+    },
+    "weak/balanced/50/binary_reference": {
+      "abstain": 4096,
+      "correct": 0,
+      "covered": 4096,
+      "unavailable": 0,
+      "width": 9901492563,
+      "wrong": 0
+    },
+    "weak/balanced/75/axiom_uniform_projection": {
+      "abstain": 4096,
+      "correct": 0,
+      "covered": 4096,
+      "unavailable": 0,
+      "width": 9823812263,
+      "wrong": 0
+    },
+    "weak/balanced/75/binary_reference": {
+      "abstain": 4093,
+      "correct": 3,
+      "covered": 4096,
+      "unavailable": 0,
+      "width": 9663795796,
+      "wrong": 0
+    },
+    "weak/thin/50/axiom_uniform_projection": {
+      "abstain": 4096,
+      "correct": 0,
+      "covered": 4096,
+      "unavailable": 0,
+      "width": 9993649700,
+      "wrong": 0
+    },
+    "weak/thin/50/binary_reference": {
+      "abstain": 4096,
+      "correct": 0,
+      "covered": 4096,
+      "unavailable": 0,
+      "width": 9982576005,
+      "wrong": 0
+    },
+    "weak/thin/75/axiom_uniform_projection": {
+      "abstain": 4096,
+      "correct": 0,
+      "covered": 4096,
+      "unavailable": 0,
+      "width": 9983687544,
+      "wrong": 0
+    },
+    "weak/thin/75/binary_reference": {
+      "abstain": 4096,
+      "correct": 0,
+      "covered": 4095,
+      "unavailable": 0,
+      "width": 9961974444,
+      "wrong": 0
+    }
+  },
+  "smallest_coverage_lower": 9957380265,
+  "smallest_singular_abstention_lower": 9963134203,
+  "smallest_strong_direction_lower": 9969904180
+}
