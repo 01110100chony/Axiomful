@@ -299,8 +299,76 @@ def _verify(data, external=None, *, prefix=False, frozen=None):
     return lower, upper
 
 
+BINARY = "axiom/binary"
+
+
+def binary_project(q, a, b, target):
+    """Sharp projection of three row-zero grid bands. No division by a fixed contrast."""
+    left, right = Fraction(0), Fraction(1)
+    # The possible mixture at x must overlap q. Keep both inequalities even
+    # if the calibration bands overlap or the instrument reverses the labels.
+    for slope, rhs in ((a[0] - b[0], q[1] - b[0]), (b[1] - a[1], b[1] - q[0])):
+        if slope == 0:
+            if rhs < 0:
+                return None
+        elif slope > 0:
+            right = min(right, Fraction(rhs, slope))
+        else:
+            left = max(left, Fraction(rhs, slope))
+    if right < left:
+        return None
+    return (1 - right, 1 - left) if target else (left, right)
+
+
+def binary_bands(data):
+    """Validate all shapes and both rows before using integer arithmetic."""
+    lo, hi = vector(data["q"], 2, "q")
+    low, high = vector(data["R"], 2, "R")
+    for row in (lo, hi, *vector(low, 2, "R lower"), *vector(high, 2, "R upper")):
+        for tick in vector(row, 2, "binary row"):
+            integer(tick, GRID, "binary endpoint")
+    bands = []
+    for lower, upper in [(lo, hi), *zip(zip(*low), zip(*high))]:
+        require(lower[1] == GRID - upper[0] and upper[1] == GRID - lower[0], "wrong complement")
+        bands.append((lower[0], upper[0]))
+    return bands
+
+
+def verify_binary(data, external=None):
+    fields(data, "version counts sha256 target alpha grid design R q")
+    require(data["version"] == BINARY and data["design"] == "fixed_multinomial", "binary design")
+    integer(data["grid"], GRID, "grid", GRID)
+    target = integer(data["target"], 1, "target")
+    counts = data["counts"]
+    require(dimensions(counts) == (2, 2), "expected two outcomes and two states")
+    require(data["sha256"] == digest(counts), "counts hash mismatch")
+    if external is not None:
+        dimensions(external)
+        require(counts == external, "external counts mismatch")
+    alpha = ratio(data["alpha"])
+    require(Fraction(1, 10**9) <= alpha < 1, "invalid alpha")
+    bands = binary_bands(data)
+    rate = alpha / 6
+    for (k, other), (lower, upper) in zip([counts["y"], *zip(*counts["cal"])], bands, strict=True):
+        n = k + other
+        check_box(k, n, lower, upper, rate)
+        # Pin the canonical grid so the same counts cannot silently get wider bands.
+        require(
+            lower < GRID
+            and upper > 0
+            and not tail_ok(k, n, lower + 1, rate)
+            and not tail_ok(other, n, GRID - upper + 1, rate),
+            "noncanonical binary band",
+        )
+    interval = binary_project(*bands, target)
+    require(interval is not None, "infeasible binary projection")
+    return interval
+
+
 def verify(data, external=None):
     """Fixed or fresh-pilot proof. Adaptive prefixes require their full envelope."""
+    if type(data) is dict and data.get("version") == BINARY:
+        return verify_binary(data, external)
     return _verify(data, external)
 
 
@@ -928,6 +996,8 @@ def inspect_proof(data, *, counts=None, threshold=None, pinned=None, initial=Non
         upper=str(upper),
         outward=[display(lower), display(upper, True)],
     )
+    if version == BINARY:
+        output["method"] = "binary"
     if "region" in proof:
         output.update(
             region=proof["region"], independent_streams_required=proof["region"]["mode"] == "cross"

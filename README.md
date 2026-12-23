@@ -8,6 +8,16 @@ In the included synthetic example the raw frequency is 6,342 / 16,384. After acc
 
 **[Research scope](docs/release-readiness.md).** The statistical guarantees depend on the assumptions in each design. Hardware behavior, preparation fidelity and transfer between experiments require independent evidence. The repository includes simulated studies and a [labelled optical example](docs/optical.md).
 
+## Fixed binary inference
+
+With two measured categories and two true states, `infer` and `analyze` use the complement relation to spend the error budget once per stream. The [replication and exact model calculation](docs/binary.md) found that in a well-separated channel with 32 calibration observations per state and 75% true prevalence, the probability of a correct answer at the 50% threshold rose from **46.58% to 62.78%**. Coverage also decreased slightly. A singular response still gives almost no information.
+
+~~~sh
+python -I -S standalone/verify.py examples/binary/certificate.json --counts examples/binary/counts.json --threshold 0.5
+~~~
+
+This example gives `above`. [Explore all 50 scenarios offline](docs/binary.md#explore-all-50-cells) to inspect the gains, errors and abstentions. Use `--region uniform` before sampling to retain the previous construction. Adaptive policies keep their previous methods.
+
 ## Analyze an event log
 
 A readout counted **179 zeros among 713 handwritten digits**. The labels gave **178**. That single difference moves the observed fraction across 25%. Accounting for finite calibration, AXIOM returned `inconclusive`. Try the full example with Python 3.12 in a fresh environment. No external data download is required.
@@ -36,14 +46,14 @@ The JSON output identifies the target, alpha, design, input digest, exact limits
 
 AXIOM 0.22 derives the binomial marginals and priority independence needed for [adaptive decision risk](docs/adaptive-verification.md) from [independent stationary categorical streams](docs/generator-drift.md). It uses the [binomial tail proofs](docs/binomial-tails.md) and [certificate proofs](docs/formal-verification.md). With a fixed two-prefix menu and checked reports, the unconditional probability of issuing a false decisive answer is at most the precommitted family allowance. This covers stopping, same-box refinement, measurement and recalibration. Conditioning on the action or on deciding can change the risk.
 
-For the Python-only comparison with twelve saved reports and sixteen threshold cases, run `python -I -S scripts/formal.py`. To check the proofs themselves, install the [pinned toolchain](formal/lean-toolchain) and obtain the Mathlib cache as described in the guide. Then run the following from the repository root.
+For the Python-only comparison with twelve saved reports, sixteen threshold cases and the binary example, run `python -I -S scripts/formal.py`. To check the proofs themselves, install the [pinned toolchain](formal/lean-toolchain) and obtain the Mathlib cache as described in the guide. Then run the following from the repository root.
 
 ```sh
 python -I -S scripts/check_formal.py
 python -I -S scripts/check_tails.py examples/certificate.json --counts examples/counts.json --threshold 0.44
 ```
 
-The first command builds the [Lean project](formal), audits proof dependencies and repeats the [tail comparisons](results/formal/tails.json), [adaptive budget checks](results/formal/adaptive.json), [paired-control checks](results/formal/paired.json), [temporal comparisons](results/formal/temporal.json), [sequential replays](results/formal/sequential.json), [blinded audits](results/formal/blind.json), [recognition checks](results/formal/recognition.json) and [calibrated tag checks](results/formal/challenge.json). The second checks all 40 tail inequalities in the pilot. The [bridge](scripts/formal.py) can also export new enclosure proofs, including stopped plans and completed same-box refinements. Python remains responsible for parsing, input checks and the translation from JSON. The original portable verifier and acquisition policy are unchanged.
+The first command builds the [Lean project](formal), audits proof dependencies and repeats the [tail comparisons](results/formal/tails.json), [adaptive budget checks](results/formal/adaptive.json), [paired-control checks](results/formal/paired.json), [temporal comparisons](results/formal/temporal.json), [sequential replays](results/formal/sequential.json), [blinded audits](results/formal/blind.json), [recognition checks](results/formal/recognition.json) and [calibrated tag checks](results/formal/challenge.json). The second checks all 40 tail inequalities in the pilot. The [bridge](scripts/formal.py) can also export new enclosure proofs, including stopped plans and completed same-box refinements. Python remains responsible for parsing, input checks and the translation from JSON. The portable verifier also checks [binary projection](docs/binary.md). The acquisition policy is unchanged.
 
 ## What changes when probes are hidden among ordinary controls?
 
@@ -328,7 +338,7 @@ The request is `measure`. The final interval rounds outward to [0.250361, 0.3101
 
 In the [v0.7 study](docs/regions-study.md), cross allocation reduced inconclusive answers from 547 to 309 in 3,600 paired synthetic subjects. It avoided 483 additional blocks. Prioritizing one fixed row lost decisions overall when measured labels could change. See the [six paired comparisons](results/regions/effects.svg) and [coverage proof](docs/regions-method.md).
 
-Choose the method **before collecting observations**. The default `--region uniform` retains equal tail budgets. The option `--region focus --focus-row 3` gives a predeclared measured row 75% of the error budget within each stream. The option `--region cross` selects each priority row using only the other streams. **Cross requires independent measurement and calibration streams**, including independent calibration columns. Both new options work for fixed `infer` and for `plan --policy triage`. Their assignments stay fixed throughout acquisition. Do not run several methods and keep the most favorable verdict.
+Choose the method **before collecting observations**. The option `--region uniform` retains equal tail budgets for all cells and remains the default outside fixed 2 × 2 inference. The option `--region focus --focus-row 3` gives a predeclared measured row 75% of the error budget within each stream. The option `--region cross` selects each priority row using only the other streams. **Cross requires independent measurement and calibration streams**, including independent calibration columns. Both new options work for fixed `infer` and for `plan --policy triage`. Their assignments stay fixed throughout acquisition. Do not run several methods and keep the most favorable verdict.
 
 The [paired examples](examples/regions/index.json) include a win and a loss. Reproduce the win from counts in a fresh output directory with
 

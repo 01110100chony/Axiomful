@@ -102,6 +102,8 @@ def main():
             ROOT / k
             for k in [
                 "standalone/verify.py",
+                "examples/binary/counts.json",
+                "examples/binary/certificate.json",
                 "standalone/temporal.py",
                 "standalone/sequential.py",
                 "standalone/blind.py",

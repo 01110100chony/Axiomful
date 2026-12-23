@@ -17,3 +17,5 @@ public import Axiom.RecognitionRisk
 
 public import Axiom.ChallengeRisk
 public import Axiom.Interleaved
+public import Axiom.BinaryGrid
+public import Axiom.BinaryExample

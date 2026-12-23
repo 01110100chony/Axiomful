@@ -44,6 +44,12 @@ def endpoints(cert):
     """Recover the per-entry tests directly from the terminal certificate."""
     y, cal = cert["counts"]["y"], cert["counts"]["cal"]
     m, d = len(y), len(cal[0])
+    if cert["version"] == V["BINARY"]:
+        rate = Fraction(*cert["alpha"]) / 6
+        for counts, (lo, hi) in zip([y, *zip(*cal)], V["binary_bands"](cert), strict=True):
+            yield sum(counts), counts[0], lo, rate
+            yield sum(counts), counts[1], D - hi, rate
+        return
     rate = Fraction(*cert["alpha"]) / (2 * m * (d + 1))
     rows = cert.get("region", {}).get("rows")
     for stream, counts in enumerate([y, *zip(*cal)]):
@@ -90,6 +96,14 @@ def cases():
             raise ValueError(f"unmatched input {name}")
         for n, k, a, rate in endpoints(cert):
             yield name, n, k, a, rate, SCALE, CUT
+    bridge = runpy.run_path(str(ROOT / "scripts/formal.py"))
+    binary, _ = bridge["checked"](
+        ROOT / "examples/binary/certificate.json",
+        counts=ROOT / "examples/binary/counts.json",
+        threshold="0.5",
+    )
+    for n, k, a, rate in endpoints(binary):
+        yield "binary", n, k, a, rate, SCALE, CUT
     # Largest supported sample, both sides of the mode and a remote tail.
     for k in (1, 16384, 17000, 32768):
         yield "large", V["MAX_COUNT"], k, D // 2, Fraction(1, 800), SCALE, CUT

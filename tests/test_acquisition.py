@@ -117,7 +117,9 @@ def test_nested_and_reproducible():
 )
 def test_certified_numerical_gap(counts, target):
     proof, limits, points = infer_with_witnesses(counts, target)
-    assert limits == verify(proof, counts) == infer(counts, target, precision=64)[1]
+    assert (
+        limits == verify(proof, counts) == infer(counts, target, precision=64, region="uniform")[1]
+    )
     a, b = audit.inner(proof, points, limits)
     assert limits[0] <= a < b <= limits[1]
     assert (limits[1] - limits[0]) - (b - a) < F(1, 100000)

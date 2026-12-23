@@ -116,14 +116,26 @@ def test_solver_failure(monkeypatch):
 
 def test_empty_set():
     with pytest.raises(lp.InferenceError, match="status 2"):
-        infer({"cal": [[1000, 1000], [0, 0]], "y": [0, 1000]}, 1)
+        infer({"cal": [[1000, 1000], [0, 0]], "y": [0, 1000]}, 1, region="uniform")
 
 
 def test_empty_cli_has_no_scientific_output(tmp_path):
     src, out = tmp_path / "bad.json", tmp_path / "certificate.json"
     src.write_text('{"cal":[[1000,1000],[0,0]],"y":[0,1000]}')
     result = subprocess.run(
-        [sys.executable, "-m", "axiom", "infer", str(src), "--target", "1", "--out", str(out)],
+        [
+            sys.executable,
+            "-m",
+            "axiom",
+            "infer",
+            str(src),
+            "--target",
+            "1",
+            "--region",
+            "uniform",
+            "--out",
+            str(out),
+        ],
         capture_output=True,
     )
     assert result.returncode == 3 and b"HiGHS" in result.stderr

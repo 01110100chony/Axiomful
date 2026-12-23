@@ -48,7 +48,10 @@ def run():
     outcomes = {}
     for name in ("full", "pooled"):
         folder = DATA / name
-        outputs = analyze(folder / "plan.json", folder / "events.csv", "0", "0.25")
+        # Both arms were frozen as uniform before the binary method was introduced.
+        outputs = analyze(
+            folder / "plan.json", folder / "events.csv", "0", "0.25", region="uniform"
+        )
         outcomes[name] = outputs["counts.json"], outputs["report.json"]
     held = json.loads((DATA / "holdout.json").read_bytes())
     if pool(outcomes["full"][0]["cal"]) != outcomes["pooled"][0]["cal"]:

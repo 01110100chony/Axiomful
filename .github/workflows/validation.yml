@@ -45,3 +45,5 @@ jobs:
       - run: python -m experiments.interleaved.run
       - run: python -m experiments.optical.run
       - run: python -m experiments.comparison.run
+      - run: python -m experiments.binary.run
+      - run: python -m experiments.binary.exact

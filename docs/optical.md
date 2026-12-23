@@ -9,6 +9,8 @@ In a held-out set of **713 handwritten digits**, the optical readout assigned **
 
 The first analysis preserves the possible differences in response among digits 6, 8 and 9. Pooling them reduces the number of uncertain parameters and requires the effective response of the pooled class to transfer to the test set. Its narrower interval in this example does not establish that assumption. Both analyses use the uniform construction and a nominal 5% allowance each. No joint claim is made.
 
+The archived study explicitly selects `--region uniform`. On the pooled 2 × 2 data the new [binary default](binary.md) gives [0.207304, 0.302412] rounded outward, still inconclusive at 0.25. This retrospective comparison reuses the same records. It adds no independent evidence of transfer or coverage. The full analysis is unchanged.
+
 ## Run the complete path
 
 From the repository root, install the package in a Python 3.12 environment. Reserve an unused output directory. The first command after installation reads the event stream, constructs counts, infers a bound and writes a checked result. The second command rebuilds the counts and verifies the saved certificate and report without solving the optimization again.

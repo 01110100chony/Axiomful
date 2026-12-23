@@ -6,7 +6,11 @@ Let x be an n-state probability vector, R an m by n column-stochastic matrix and
 
 For fixed sampling the sizes are fixed in advance. For fresh sampling a plan may depend on the pilot and Y. Conditional on those planning data, each **new** column must follow its stated multinomial law with its planned size. Discard the pilot in this branch. The main sample still has its unconditional guarantee. There is no claim of conditional coverage for Y given the plan. Repeated looks, post-selection across policies and stopping on the reported decision require separate error control.
 
-## Simultaneous boxes
+## Fixed two-state, two-outcome designs
+
+For this shape `infer` and `analyze` default to the [binary construction](binary.md). Use three row-zero intervals with δ = α/6 and obtain row one by exact reflection. Intersect two linear inequalities on [0,1] to obtain the sharp projection of those intervals. The `axiom/binary` certificate has the fields below except `dual` and `witness`, uses `fixed_multinomial` only, and requires the tightest admissible grid endpoints. The checker derives feasibility and both endpoints directly. The following uniform construction remains available via `--region uniform`.
+
+## Simultaneous boxes for the uniform construction
 
 Put δ = α / [2(mn + m)]. Each entry marginally has binomial counts. Given k successes in N trials, the lower endpoint is 0 for k = 0 and otherwise solves P_p(X ≥ k) = δ. The upper endpoint is 1 for k = N and otherwise uses the same equation at N−k failures with parameter 1−p. These are the Clopper–Pearson beta quantiles used as numerical proposals.
 

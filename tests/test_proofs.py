@@ -11,7 +11,7 @@ from axiom_portable.verify import GRID, MAX_BYTES, digest, load, tail_ok, verify
 
 @pytest.fixture
 def cert():
-    return infer({"y": [80, 20], "cal": [[99, 1], [1, 99]]}, 1)[0]
+    return infer({"y": [80, 20], "cal": [[99, 1], [1, 99]]}, 1, region="uniform")[0]
 
 
 def test_tail_oracle():
@@ -41,7 +41,7 @@ def test_widen_then_resolve(monkeypatch):
 
     monkeypatch.setattr(boxes.beta, "ppf", lambda *a: 0.65)
     monkeypatch.setattr(boxes.beta, "isf", lambda *a: 0.35)
-    cert, limits = infer({"y": [10, 10], "cal": [[20, 0], [0, 20]]}, 0)
+    cert, limits = infer({"y": [10, 10], "cal": [[20, 0], [0, 20]]}, 0, region="uniform")
     assert verify(cert) == limits
     assert limits[0] < F(1, 2) < limits[1]
 
@@ -91,7 +91,7 @@ def test_conservative_dual(cert):
 
 def test_vacuous_proof_rejected():
     # Disjoint q and all possible responses, but zero duals would still yield [0,1].
-    cert, _ = infer({"y": [1000, 0], "cal": [[1000, 1000], [0, 0]]}, 0)
+    cert, _ = infer({"y": [1000, 0], "cal": [[1000, 1000], [0, 0]]}, 0, region="uniform")
     cert["dual"] = [[[0, 1] for _ in row] for row in cert["dual"]]
     cert["counts"]["y"].reverse()
     cert["sha256"] = digest(cert["counts"])

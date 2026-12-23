@@ -2,6 +2,8 @@
 
 [Frozen protocol](../experiments/comparison/PROTOCOL.md) · [Parameters](../experiments/comparison/protocol.json) · [Summary](../results/comparison/summary.json) · [Arm rates](../results/comparison/rates.csv) · [Paired differences](../results/comparison/paired.csv) · [Replay fingerprints](../results/comparison/replay.json)
 
+This report preserves the original uniform benchmark. The [production correction and replication](binary.md) now implement the reference construction for fixed 2 × 2 samples. Use `--region uniform` to request the historical comparator.
+
 In a well-separated synthetic channel with 32 calibration draws per state
 and a true state-0 probability of 75%, the binary reference gave 2,557 correct
 decisions in 4,096 runs. The uniform AXIOM projection gave 1,874 on the same
@@ -81,7 +83,7 @@ LF-normalized protocol hash is
 `c25dd0176b736e568c3b46c8c1d184ec6077adbd3873ff4f3d42d4f358a90dbd`.
 
 The bulk AXIOM arm uses the exact binary projection of canonical uniform
-grid boxes. Production `axiom infer` emits certificate-checked outer bounds
+grid boxes. The original `axiom infer` (now `--region uniform`) emitted certified bounds
 with 32-bit dual quantization. Its inference function was called on 200
 fixed sampled rows and 10 fixed edge cases. It certified 208 and declined
 the two deliberately empty cases. Every certified interval contained the
@@ -104,9 +106,7 @@ It compares the four saved outputs byte for byte. Add `--write` to
 regenerate them. The replay hashes exact counts and rational projected
 endpoints, using little-endian integer encodings. Exact binomial tail
 checks resolve platform-dependent quantile rounding, and platform-sensitive
-LP values are checked against tolerances. In CI, add `python -m
-experiments.comparison.run` after installation in the existing Windows and
-Ubuntu matrix. The existing pytest step discovers the focused tests.
+LP values are checked against tolerances. The Windows and Ubuntu validation jobs replay this study after installation.
 
 The 99% Monte Carlo family covers 1,000 event rates and 150 mean widths
 with probability $1/230000$ per tail. Clopper–Pearson intervals check rate

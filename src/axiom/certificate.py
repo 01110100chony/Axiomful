@@ -5,6 +5,7 @@ from fractions import Fraction
 import numpy as np
 
 from axiom_portable.verify import GRID, check_primal, digest, _verify, region_definition
+from . import binary
 from .boxes import boxes
 from .lp import InferenceError, solve, witness
 from .model import Sample
@@ -41,10 +42,23 @@ def infer(
     *,
     precision=32,
     design="fixed_multinomial",
-    region="uniform",
+    region=None,
     focus_row=None,
 ):
+    """Default to the complement rule only for a fixed two-by-two sample."""
     sample = Sample.parse(counts, target, alpha)
+    if region is None:
+        region = (
+            "binary" if sample.cal.shape == (2, 2) and design == "fixed_multinomial" else "uniform"
+        )
+    if region == "binary":
+        if sample.cal.shape != (2, 2) or design != "fixed_multinomial":
+            raise ValueError("binary inference requires a fixed two-by-two design")
+        if focus_row is not None:
+            raise ValueError("focus row requires focus region")
+        if type(precision) is not int or precision not in (32, 64):
+            raise ValueError("invalid precision")
+        return binary.issue(sample)
     spec = region_definition(counts, target, region, focus_row)
     cert, limits, _ = _solve_sample(sample, precision, design, spec)
     return cert, limits

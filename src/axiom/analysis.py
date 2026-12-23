@@ -4,7 +4,7 @@ from fractions import Fraction
 import json
 from pathlib import Path
 
-from axiom_portable.verify import decimal, digest, inspect_proof, load
+from axiom_portable.verify import BINARY, decimal, digest, inspect_proof, load
 from .certificate import infer
 from .events import read_events
 
@@ -19,6 +19,11 @@ def add_commands(subs):
         sub.add_argument("--events", required=True, type=Path)
         sub.add_argument("--state", required=True, help="true state label in the plan")
         sub.add_argument("--threshold", required=True, help="strict probability threshold")
+        sub.add_argument(
+            "--region",
+            choices=("uniform", "binary"),
+            help="predeclare a method or pin it on replay",
+        )
         sub.add_argument("--alpha", default="0.05", help="predeclared risk allowance")
         if name == "analyze":
             sub.add_argument("--out", type=Path, required=True, help="new output directory")
@@ -28,8 +33,10 @@ def add_commands(subs):
             )
 
 
-def analyze(plan, events, state, threshold, alpha="0.05", *, saved=None):
+def analyze(plan, events, state, threshold, alpha="0.05", *, saved=None, region=None):
     """Return verified artifacts. In replay mode the optimizer is never called."""
+    if region not in (None, "binary", "uniform"):
+        raise ValueError("unsupported analysis region")
     decimal(threshold)
     a = decimal(alpha)
     if not Fraction(1, 10**9) <= a < 1 or a.denominator > 2**128:
@@ -39,13 +46,16 @@ def analyze(plan, events, state, threshold, alpha="0.05", *, saved=None):
         raise ValueError("unknown state label")
     target = source["states"].index(state)
     if saved is None:
-        cert, _ = infer(counts, target, alpha)
+        cert, _ = infer(counts, target, alpha, region=region)
     else:
         if digest(load(saved / "counts.json")) != digest(counts):
             raise ValueError("saved counts differ from events")
         cert = load(saved / "certificate.json")
-        if type(cert) is not dict or cert.get("version") != "axiom/1":
-            raise ValueError("expected a uniform fixed-sample certificate")
+        if type(cert) is not dict or cert.get("version") not in ("axiom/1", BINARY):
+            raise ValueError("expected a uniform or binary fixed-sample certificate")
+    method = "binary" if cert["version"] == BINARY else "uniform"
+    if region is not None and method != region:
+        raise ValueError("certificate method differs from the specified region")
     report = inspect_proof(cert, counts=counts, threshold=threshold)
     if (
         report["design"] != "fixed_multinomial"
@@ -77,6 +87,7 @@ def execute(args):
         args.threshold,
         args.alpha,
         saved=getattr(args, "saved", None),
+        region=args.region,
     )
     if args.action == "analyze":
         args.out.mkdir(parents=True, exist_ok=False)

@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AXIOM · Binary benchmark</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      background: #f5f6f5;
+      color: #12293b;
+      font:
+        15px/1.48 system-ui,
+        sans-serif;
+      margin: 0;
+    }
+    main {
+      max-width: 1170px;
+      margin: auto;
+      padding: 32px 26px;
+    }
+    header,
+    nav,
+    .line {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    header {
+      border-bottom: 1px solid #bbc9cf;
+      padding-bottom: 14px;
+    }
+    b {
+      letter-spacing: 0.1em;
+    }
+    small,
+    .muted {
+      color: #496174;
+    }
+    h1,
+    h2,
+    p {
+      margin: 0;
+    }
+    h1 {
+      font-size: clamp(26px, 4vw, 39px);
+      letter-spacing: -0.04em;
+      margin: 22px 0 4px;
+    }
+    h2 {
+      font-size: 18px;
+      letter-spacing: -0.02em;
+    }
+    nav {
+      margin: 22px 0 16px;
+    }
+    button,
+    select {
+      cursor: pointer;
+      font: inherit;
+      color: inherit;
+      background: white;
+      border: 1px solid #b8c7ce;
+      border-radius: 5px;
+      padding: 7px 12px;
+    }
+    button:focus-visible,
+    select:focus-visible {
+      outline: 3px solid #195eb9;
+      outline-offset: 2px;
+    }
+    button[aria-pressed="true"] {
+      background: #173449;
+      color: white;
+      border-color: #173449;
+    }
+    label {
+      font-size: 14px;
+      font-weight: 600;
+    }
+    select {
+      margin-left: 6px;
+    }
+    .pair {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .layout {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 16px;
+    }
+    section {
+      background: white;
+      border: 1px solid #d6e0e3;
+      padding: 20px;
+      border-radius: 9px;
+      min-width: 0;
+    }
+    table {
+      border-spacing: 0;
+      width: 100%;
+      margin: 15px 0 10px;
+      font-variant-numeric: tabular-nums;
+      font-size: 14px;
+    }
+    td,
+    th {
+      padding: 9px 3px;
+      text-align: right;
+      border-bottom: 1px solid #e2e8ea;
+    }
+    th {
+      font-weight: 550;
+    }
+    thead th {
+      color: #496174;
+      font-size: 13px;
+    }
+    th:first-child {
+      text-align: left;
+    }
+    #heat {
+      border-spacing: 4px;
+      margin-top: 8px;
+    }
+    #heat td,
+    #heat th {
+      border: none;
+      text-align: center;
+      padding: 0;
+    }
+    #heat th:first-child {
+      text-align: left;
+    }
+    #heat th small {
+      font-weight: 400;
+      display: block;
+    }
+    #heat td {
+      width: 16%;
+    }
+    #heat button {
+      width: 100%;
+      padding: 14px 0;
+      font:
+        600 14px/1.4 ui-monospace,
+        monospace;
+      border: 0;
+    }
+    #heat button[aria-pressed="true"] {
+      outline: 2px solid #102b3d;
+      outline-offset: 1px;
+    }
+    #heat button:hover {
+      box-shadow: inset 0 0 0 2px #395668;
+    }
+    .pick {
+      background: #edf4f7;
+    }
+    .mini {
+      font-size: 13px;
+      color: #496174;
+    }
+    #big {
+      font-size: 32px;
+      letter-spacing: -0.035em;
+      font-weight: 620;
+      font-variant-numeric: tabular-nums;
+    }
+    .dot {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      border-radius: 2px;
+      margin-right: 5px;
+    }
+    #rep {
+      margin-top: 16px;
+    }
+    footer {
+      padding: 16px 2px 0;
+      font-size: 13px;
+      color: #496174;
+    }
+    #scenario {
+      font-weight: 600;
+    }
+    #warning {
+      color: #794307;
+      font-size: 14px;
+    }
+    @media (max-width: 920px) {
+      .layout {
+        grid-template-columns: 1fr;
+      }
+      main {
+        max-width: 700px;
+        padding: 15px;
+      }
+      section {
+        padding: 14px;
+      }
+    }
+    @media (max-width: 590px) {
+      main {
+        padding: 10px;
+      }
+      section {
+        padding: 10px;
+      }
+      #heat {
+        border-spacing: 3px;
+      }
+      #heat button {
+        font-size: 10px;
+      }
+      th,
+      td,
+      thead th,
+      #heat th small {
+        font-size: 11px;
+      }
+      #heat th small {
+        font-size: 10px;
+      }
+      .pair {
+        font-size: 13px;
+      }
+      nav {
+        margin: 14px 0;
+      }
+      #rep table {
+        font-size: 12px;
+      }
+      .scroll {
+        overflow-x: auto;
+      }
+      #rep table {
+        min-width: 470px;
+      }
+    }
+  </style>
+  <main>
+    <header><b>AXIOM</b><small>Finite calibration &nbsp; / &nbsp; Binary benchmark</small></header>
+    <h1>When does the correction help?</h1>
+    <p class="muted">
+      512 measurements · Threshold 50% · Risk allowance 5% · Independent binomial model
+    </p>
+    <nav>
+      <label
+        >Outcome
+        <select id="metric">
+          <option>Correct decision</option>
+          <option>Abstention</option>
+          <option>Wrong decision</option>
+          <option>Coverage</option>
+          <option>Empty set</option>
+        </select></label
+      >
+      <div class="pair" role="group" aria-label="Calibration draws per state">
+        <span>Calibration draws per state</span><button id="thin">32</button
+        ><button id="balanced">256</button>
+      </div>
+    </nav>
+    <div class="layout">
+      <section>
+        <h2>Binary minus uniform</h2>
+        <p class="mini">Change in percentage points by response and true state-0 probability</p>
+        <table id="heat" aria-label="Select a model cell"></table>
+        <div class="line mini">
+          <span><i class="dot" style="background: #117365"></i>Higher rate</span
+          ><span><i class="dot" style="background: #a74c25"></i>Lower rate</span
+          ><span id="scale"></span>
+        </div>
+        <p class="mini" style="margin-top: 12px">
+          Rows give the probabilities of reading zero in states 0 and 1. Small changes use
+          scientific notation. Select a cell to inspect all outcomes. Colors show the sign and
+          relative size of the change for this view.
+        </p>
+      </section>
+      <section aria-live="polite">
+        <p id="scenario"></p>
+        <p id="big"></p>
+        <p id="which" class="mini"></p>
+        <table id="detail">
+          <thead>
+            <tr>
+              <th>Model probability</th>
+              <th>Uniform</th>
+              <th>Binary</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+        <p id="warning"></p>
+      </section>
+    </div>
+    <section id="rep">
+      <div class="line">
+        <h2>Paired simulations</h2>
+        <span class="mini">4,096 shared count triples per seed in this cell</span>
+      </div>
+      <div class="scroll">
+        <table id="mc">
+          <thead>
+            <tr>
+              <th>Seed</th>
+              <th>Uniform</th>
+              <th>Binary</th>
+              <th>Change (pp)</th>
+              <th>99% bounds (pp)</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p class="mini">
+        Counts refer to the selected outcome. Simultaneous bounds cover 1,150 estimates per seed.
+        The first seed replays the original comparison. The second supplies new draws from the same
+        model.
+      </p>
+    </section>
+    <footer>
+      Model probabilities come from finite sums. The display uses midpoints of outward bounds at
+      10⁻¹⁰ resolution. Changes below resolution are shown as ≈0. Empty sets count as abstentions
+      and misses. Error is measured per planned run. The model assumes transferable calibration and
+      complete recording. These are synthetic results.
+    </footer>
+  </main>
+  <script>
+    "use strict";
+    const data = "__AXIOM_BENCHMARK__";
+    const el = (id) => document.getElementById(id);
+    const labels = Array.from(el("metric").options, (o) => o.text);
+    let budget = 32,
+      profile = "strong",
+      x = 75;
+    const pct = (k) => (100 * k) / data.grid;
+    const mid = ([a, b]) => pct((a + b) / 2);
+    const signed = (v, n) =>
+      Math.abs(v) < 1.01e-8 ? "≈0" : (v > 0 ? "+" : "−") + Math.abs(v).toFixed(n);
+    function probability([a, b]) {
+      if (a === 0 && b > 0) return "&lt;0.00000001%";
+      if (b === data.grid && a < b) return "&gt;99.99999999%";
+      const p = mid([a, b]);
+      return p.toFixed(p < 0.1 || p > 99.9 ? 8 : 5) + "%";
+    }
+    function draw() {
+      const m = el("metric").selectedIndex;
+      const cells = data.cells.filter((r) => r.budget === budget);
+      const at = (p, v) => cells.find((r) => r.profile === p && r.x === v);
+      const delta = (r) => mid(r.limits[1][m]) - mid(r.limits[0][m]);
+      const peak = Math.max(...cells.map((r) => Math.abs(delta(r))));
+      const digits = peak < 0.01 ? 8 : peak < 1 ? 5 : 3;
+      const tile = (v) =>
+        Math.abs(v) < 1.01e-8
+          ? "≈0"
+          : Math.abs(v) < 0.001
+            ? (v > 0 ? "+" : "−") + Math.abs(v).toExponential(0)
+            : signed(v, 3);
+      el("scale").textContent = "Max |change| " + peak.toFixed(digits) + " pp";
+      el("thin").setAttribute("aria-pressed", budget === 32);
+      el("balanced").setAttribute("aria-pressed", budget === 256);
+      const heat = el("heat");
+      heat.innerHTML =
+        "<thead><tr><th>Response</th>" +
+        data.xs.map((v) => "<th>" + v + "%</th>").join("") +
+        "</tr></thead>";
+      const body = heat.createTBody();
+      for (const p of data.profiles) {
+        const row = body.insertRow();
+        const head = document.createElement("th");
+        head.scope = "row";
+        head.textContent = p.id[0].toUpperCase() + p.id.slice(1);
+        const percent = document.createElement("small");
+        percent.textContent = p.response_percent.join("% / ") + "%";
+        head.append(percent);
+        row.append(head);
+        for (const v of data.xs) {
+          const value = delta(at(p.id, v)),
+            btn = document.createElement("button");
+          const intensity = Math.sqrt(Math.abs(value) / (peak || 1));
+          btn.style.background =
+            intensity > 0.68
+              ? value > 0
+                ? "#117365"
+                : "#a74c25"
+              : (value > 0 ? "rgba(17,115,101," : "rgba(167,76,37,") +
+                (intensity * 0.43 + 0.03) +
+                ")";
+          btn.style.color = intensity > 0.68 ? "white" : "#12293b";
+          btn.textContent = tile(value);
+          btn.title = p.id + ", x = " + v + "%, " + signed(value, 8) + " pp";
+          btn.setAttribute("aria-label", btn.title);
+          btn.setAttribute("aria-pressed", p.id === profile && v === x);
+          btn.onclick = () => {
+            profile = p.id;
+            x = v;
+            draw();
+            heat.querySelector("[aria-pressed=true]").focus({ preventScroll: true });
+          };
+          row.insertCell().append(btn);
+        }
+      }
+      const r = at(profile, x);
+      el("scenario").textContent =
+        profile[0].toUpperCase() + profile.slice(1) + " response · x = " + x + "%";
+      el("big").textContent = signed(delta(r), 8) + " pp";
+      el("which").textContent = labels[m] + " · model change";
+      el("detail").tBodies[0].innerHTML = labels
+        .map(
+          (name, i) =>
+            "<tr class='" +
+            (i === m ? "pick" : "") +
+            "'><th>" +
+            name +
+            "</th>" +
+            r.limits.map((arm) => "<td>" + probability(arm[i]) + "</td>").join("") +
+            "</tr>",
+        )
+        .join("");
+      el("warning").textContent =
+        profile === "singular"
+          ? "Identical columns cannot identify x. Among the rare decisions, about half are wrong."
+          : "";
+      el("mc").tBodies[0].innerHTML = r.observed
+        .map((s, i) => {
+          const [a, b, l, h] = s[m];
+          const low = Math.floor(l / 1e6) / 100,
+            high = Math.ceil(h / 1e6) / 100;
+          return (
+            "<tr><th>" +
+            (i ? "New" : "Replay") +
+            " · " +
+            data.seeds[i] +
+            "</th><td>" +
+            a +
+            "</td><td>" +
+            b +
+            "</td><td>" +
+            (((b - a) * 100) / data.n).toFixed(2) +
+            "</td><td>[" +
+            low.toFixed(2) +
+            ", " +
+            high.toFixed(2) +
+            "]</td></tr>"
+          );
+        })
+        .join("");
+    }
+    el("metric").onchange = draw;
+    el("thin").onclick = () => {
+      budget = 32;
+      draw();
+    };
+    el("balanced").onclick = () => {
+      budget = 256;
+      draw();
+    };
+    draw();
+  </script>
+</html>

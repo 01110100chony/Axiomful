@@ -139,7 +139,7 @@ def plan(
             counts, target, min(rates.values()), region=region, focus_row=focus_row
         )
     else:
-        proof, limits = infer(counts, target, min(rates.values()), precision=64)
+        proof, limits = infer(counts, target, min(rates.values()), precision=64, region="uniform")
     initial = _prefix(proof)
     if policy in ("resolution", "triage", "adjusted"):
         result = _resolution(

@@ -10,6 +10,14 @@ python -I -S standalone/verify.py examples/certificate.json --counts examples/co
 
 The verified interval, rounded outward, is [0.442579, 0.507053]. At 0.44 the answer is `above`. At 0.45 it is `inconclusive`. At 0.51 it is `at_or_below`.
 
+## Check the binary complement calculation
+
+~~~sh
+python -I -S standalone/verify.py examples/binary/certificate.json --counts examples/binary/counts.json --threshold 0.5
+~~~
+
+The interval is [0.507033, 0.885483] rounded outward. The method is `binary` and the answer is `above`. The checker verifies the six binomial tails, the grid boundaries and their reflected complements before deriving the exact projection. The 5% risk allowance presumes fixed multinomial sampling and a transferable calibration.
+
 ## Inspect the same interleaved record twice
 
 ~~~sh

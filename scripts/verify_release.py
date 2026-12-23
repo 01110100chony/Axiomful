@@ -43,6 +43,11 @@ def metadata():
     require("formal/Axiom/Interleaved.lean" in audit["sha256_lf"], "missing proof fingerprint")
     require("Axiom.Interleaved.joint" in deps, "no joint theorem")
     require(
+        {"Axiom.Binary.simultaneous", "Axiom.Binary.band_nested", "Axiom.BinaryExample.correct"}
+        <= deps.keys(),
+        "missing binary proof",
+    )
+    require(
         all(set(v) <= {"propext", "Classical.choice", "Quot.sound"} for v in deps.values()),
         "unexpected Lean dependency",
     )
@@ -75,6 +80,26 @@ def check(root):
             and pilot["upper"] == "8506922757415531/16777216000000000",
             "pilot endpoints or configuration",
         )
+    binary = run(
+        root,
+        "verify",
+        "examples/binary/certificate.json",
+        "--counts",
+        "examples/binary/counts.json",
+        "--threshold",
+        "0.5",
+    )
+    require(
+        binary["verified"]
+        and binary["counts_matched"]
+        and binary["method"] == "binary"
+        and binary["target"] == 0
+        and binary["alpha"] == [1, 20]
+        and binary["lower"] == "1136420202/2241310291"
+        and binary["upper"] == "2466883070/2785920313"
+        and binary["decision"] == "above",
+        "binary projection",
+    )
     tables = json.loads((ROOT / "results/challenge/bands.json").read_bytes())
     checked = []
     for case in sorted((root / "examples/interleaved").glob("*/proof.json")):
@@ -139,6 +164,8 @@ def kit(path):
         "CITATION.cff",
         "examples/counts.json",
         "examples/certificate.json",
+        "examples/binary/counts.json",
+        "examples/binary/certificate.json",
         "docs/interleaved.md",
         "docs/calibrated-challenge.md",
         "docs/interleaved-proof.md",

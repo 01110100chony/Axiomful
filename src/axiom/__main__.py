@@ -47,9 +47,15 @@ def main():
         sub.add_argument("--alpha", default="0.05")
         sub.add_argument(
             "--region",
-            choices=("uniform", "focus", "cross"),
-            default="uniform",
-            help="precommit before sampling. Cross requires independent streams. Use triage or adjusted for adaptive plans",
+            choices=("uniform", "focus", "cross", "binary")
+            if sub is p
+            else ("uniform", "focus", "cross"),
+            default=None if sub is p else "uniform",
+            help=(
+                "fixed 2x2 defaults to exact binary, other shapes to uniform. Precommit before sampling"
+                if sub is p
+                else "precommit before sampling. Cross requires independent streams. Use triage or adjusted for adaptive plans"
+            ),
         )
         sub.add_argument(
             "--focus-row", type=int, help="predeclared measured row for the focus region"

@@ -48,7 +48,7 @@ def checked(path, *, counts=None, threshold=None, plan=None, initial=None, incre
         )
         V["require"](
             isinstance(data, dict)
-            and data.get("version") in ("axiom/1", "axiom/region-1", *V["ALL_PLANS"]),
+            and data.get("version") in ("axiom/1", "axiom/region-1", V["BINARY"], *V["ALL_PLANS"]),
             "expected a fixed or completed certificate",
         )
     info = V["inspect_proof"](
@@ -190,6 +190,69 @@ theorem correct{j} {{R : Table {z["m"]} {z["n"]} ℝ}} {{x : Fin {z["n"]} → �
     )
 
 
+def binary_text(cert, report):
+    """Concrete sharp projection, with tail probabilities checked by check_tails.py."""
+
+    def real(value):
+        value = Fraction(value)
+        return f"({value.numerator}/{value.denominator} : ℝ)"
+
+    bands = V["binary_bands"](cert)
+    constants = "\n".join(
+        f"noncomputable def {name} : Recognition.Box := ⟨{lo}/{cert['grid']}, {hi}/{cert['grid']}⟩"
+        for name, (lo, hi) in zip(("q", "a", "b"), bands, strict=True)
+    )
+    lo, hi = real(report["lower"]), real(report["upper"])
+    t = real(report["threshold"])
+    verdict = VERDICTS[report["decision"]]
+    second = "true" if cert["target"] else "false"
+    return f"""-- Generated from verified binary bands by scripts/formal.py.
+module
+
+public import Axiom.Binary
+
+@[expose] public section
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+namespace Axiom.BinaryExample
+open Axiom.Recognition Axiom.Paired
+
+{constants}
+noncomputable def answer := Binary.select (project q a b) {second}
+
+theorem endpoints : answer.lo = {lo} ∧ answer.hi = {hi} := by
+  norm_num [answer, Binary.select, Binary.flip, project, intersect, cut, q, a, b, max_def, min_def]
+
+theorem nonempty : answer.lo ≤ answer.hi := by
+  rw [endpoints.1,endpoints.2]
+  norm_num
+
+theorem exact_set (x : ℝ) :
+    answer.Has (Binary.target x {second}) ↔
+    UnitRate x ∧ ∃ u v, a.Has u ∧ b.Has v ∧ q.Has (readout x u v) := by
+  apply Binary.exact_projection
+  all_goals norm_num [Recognition.Box.Valid, q, a, b]
+
+theorem decision : Binary.decide answer {t} = .{verdict} := by
+  norm_num [Binary.decide, endpoints.1, endpoints.2]
+
+theorem correct {{x u v : ℝ}} (hx : UnitRate x)
+    (ha : a.Has u) (hb : b.Has v) (hq : q.Has (readout x u v)) :
+    Certificate.Consistent .{verdict} (Binary.target x {second}) {t} := by
+  rw [← decision]
+  exact Binary.decision_sound ((exact_set x).mpr ⟨hx,u,v,ha,hb,hq⟩) _
+
+end Axiom.BinaryExample
+"""
+
+
+def binary_fixture():
+    cert, report = checked(
+        EX / "binary/certificate.json", counts=EX / "binary/counts.json", threshold="0.5"
+    )
+    return binary_text(cert, report)
+
+
 def fixtures():
     text = HEADER
     index = {}
@@ -269,9 +332,13 @@ def main():
                 initial=args.initial,
                 increment=args.increment,
             )
-            block, index = term("Input", cert, info)
+            if cert["version"] == V["BINARY"]:
+                text, index = binary_text(cert, info), info
+            else:
+                block, index = term("Input", cert, info)
+                text = HEADER + block + "\nend Axiom.Examples\n"
             with args.out.open("x", encoding="utf8", newline="\n") as f:
-                f.write(HEADER + block + "\nend Axiom.Examples\n")
+                f.write(text)
             print(json.dumps(index))
             return
         if any((args.threshold, args.counts, args.initial, args.plan, args.increment, args.out)):
@@ -279,6 +346,7 @@ def main():
         text, index = fixtures()
         for path, value in (
             (ROOT / "formal/Axiom/Examples.lean", text),
+            (ROOT / "formal/Axiom/BinaryExample.lean", binary_fixture()),
             (ROOT / "results/formal/fixtures.json", json.dumps(index, indent=2) + "\n"),
         ):
             if args.regenerate:
@@ -289,7 +357,7 @@ def main():
             len(index),
             "verified inputs,",
             sum(len(v["cases"]) for v in index.values()),
-            "threshold cases",
+            "threshold cases plus one binary certificate",
         )
     except (ValueError, KeyError, IndexError, OSError, TypeError) as exc:
         parser.error(str(exc))

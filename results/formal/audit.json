@@ -1932,6 +1932,91 @@
       "Quot.sound",
       "propext"
     ],
+    "Axiom.Binary.complement": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binary.select_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binary.exact_projection": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binary.monotone": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binary.decision_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binary.spending": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binary.one_stream": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binary.on_cover": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binary.simultaneous": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binary.grid_test": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binary.tightest": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Binary.band_nested": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.BinaryExample.endpoints": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.BinaryExample.nonempty": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.BinaryExample.exact_set": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.BinaryExample.decision": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.BinaryExample.correct": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
     "Axiom.Binomial.downhill_next": [],
     "Axiom.Adaptive.baseline_charge": [],
     "Axiom.Adaptive.ticks_bounds": [],
@@ -1943,12 +2028,15 @@
     "Axiom.Paired.equal_cost": []
   },
   "sha256_lf": {
-    "formal/Audit.lean": "b7efef7b7ce902d659d7422634b36792ceebe4010b0f9dc0f29aed6e72381439",
+    "formal/Audit.lean": "fc7b2604fa62422b3c9bc5899cde2699e76682b193043b114e5f51433b50ecbe",
     "formal/Axiom/AdaptiveControls.lean": "5179199f46ac882cc43a09b27af7c79ae9f9e06a0590cc44e2929cf9ac37369f",
     "formal/Axiom/AdaptiveRisk.lean": "73f186edc05aacccd21b09efce56f09cbe04a238ecefc9d96a187e5908534f18",
     "formal/Axiom/Adversarial.lean": "fc4db69ca2ea5b50a82bdd782a686bee54cfbbf247ccac3603ea3e328f5bcdf6",
     "formal/Axiom/Ambiguity.lean": "03d6d4176a1af917c634c56c7a5416c38f0e676e07fc8ea1490aca13493ab262",
     "formal/Axiom/Anticipation.lean": "7454fb436a8b5bacea929df9fc9939afa5cf3223d1e1989b2aa747a69eb09b96",
+    "formal/Axiom/Binary.lean": "1becad28758525c6a0a3e7c133f0d7dd6090d1c4a68faa771bfbe3abd03bd43f",
+    "formal/Axiom/BinaryExample.lean": "80813456c968f0752d7750544b32cb94d8e1761843100049c3ddeca1abc02c7a",
+    "formal/Axiom/BinaryGrid.lean": "7d2c9de297086311ae85bb40ceda2978983547a5aa88cb9bdbfcae7a598769a3",
     "formal/Axiom/Binomial.lean": "0e1cbec200d8749bf1087ac57e7311d2b7b64390722d58d52411bf741bef80be",
     "formal/Axiom/BinomialLaw.lean": "d0a1ee3b3db91e3fefc5c2dd7fca726a0ac8ecee618785a5645b37c28f1e4ca2",
     "formal/Axiom/BlindAlarm.lean": "4b68a74d384ccb3f2b2aa74a1ad3c62d88a5662f6b86e72b0172df7cedd29bfb",
@@ -1993,7 +2081,7 @@
     "formal/Axiom/TemporalRisk.lean": "582d47930a7499f53b6be1ba25d8262c6de74a15cde6757c0b77358df24c8972",
     "formal/Axiom/TrialLaw.lean": "772039ef674d96f323fb419bc5f920181954280e5486a8ab39fe55f7f6271063",
     "formal/Axiom/TwoPrefix.lean": "407d429caa7bc14f09d5f83b14d3899d0b04e12acd8728e7a9be3148a628bf7b",
-    "formal/Axiom.lean": "1d733d098760ca9ae71ac8a696f1edb2132e50bc3714348e1c0cbda3cb6600ca",
+    "formal/Axiom.lean": "b2a5309aed6b807b9c2673d6a3fa5b5310bee087a526a4380731eb974701e46d",
     "formal/CheckAdaptive.lean": "0e4211897bc8a52bb1aa8cfd122ba1f10eae98e57e839cc442e12f76d36013e2",
     "formal/CheckBlind.lean": "4f31dffc4a389cb0173febd236b0e0e7c6507d93d12452f504aae9a733038661",
     "formal/CheckChallenge.lean": "c23172f1c6baf54180a8e059a50d1363fc3701cdae5affdf70200044ab2f43db",
@@ -2004,7 +2092,9 @@
     "formal/lean-toolchain": "8fb7c58358b1b6d48fcc33c9b1346e0b3e1e0fca517e1e3c0f8d36860b75c205",
     "formal/lakefile.toml": "d1af8ef253ba1d40bc2878f31e3ead9ce7fefd337160599435f73262937fc127",
     "formal/lake-manifest.json": "e2a149730c615e6ef7a08f7820138cf7fd42df958b26aff015b4ab0ab6585f7e",
-    "standalone/verify.py": "13c8ebf1a1c6372ae8de6f207abfd04e7718791656970c21f56e81a216610982",
+    "standalone/verify.py": "506cc64c2373a05a63ff9a44e6b6c6fdaff2f3b18c6222c9c707fe36eb4a51c4",
+    "examples/binary/counts.json": "5950b8db30e8484ea02bfb5d58b5fad859d95041ea0951046216f40277082808",
+    "examples/binary/certificate.json": "5d08a12debd9efdf92da5d87cbd02cf4b5337d9cfe205fdefabdfa461b332c72",
     "standalone/temporal.py": "d9512840ddf5af17876c267b3174a0439bb83243876e02a10f40ec97bb33921d",
     "standalone/sequential.py": "60d649444863e0b6afcec34cc048b5ff9ff4a12471e52a3fc0b2d3ed1ef02ab3",
     "standalone/blind.py": "d052ad599915054b611ed20a1bc5cf95285a9644512ff582a05fec3b67d51d08",
@@ -2032,12 +2122,12 @@
     "scripts/check_paired.py": "4217021891f9d0f4ca0128ec7f0dd03cb3c4a40c66963b568dfed1f91b992624",
     "experiments/controls/evaluate.py": "7090fe899e8bac130f444f5fbe0c8e67446005a0cb3f23d8d4b938a721a40855",
     "results/formal/paired.json": "d6d68b78f328685c1269dbadf13678f56ae943099d65755def1f8a55019c162b",
-    "scripts/formal.py": "8071b01dd63b6f3a4229c7e48208c083efc9617d14bb3b53b0837c879f92feb6",
-    "scripts/check_formal.py": "f75585a93180055933b5cb87553a3a702fe1186a76b481cdfd7a77ef9f9aadf7",
-    "scripts/check_tails.py": "4793bf389b5766dea53e9a5afca066d0928a0941bc41aa5242b1aa5dd659925f",
+    "scripts/formal.py": "d4a7a0362ccd0a98fb5e18534891e0f7f008dbab959a08cc33bdc79cbb454b6c",
+    "scripts/check_formal.py": "790c20d3c25bb2902e0f440d6679d8814750754386cb52b863e4c7b15d408c9f",
+    "scripts/check_tails.py": "a766412e72198689f7308c3e1afe47e375f2de3b1f20aa34895c584d39e1db7a",
     "scripts/check_adaptive.py": "34320922d9907745bb9712d333684bbdbb6deb5b8712021352dcc3fb3edf0ec0",
     "results/formal/fixtures.json": "465f72dfab22adcac74b65d743b2b4dfb55e3649fe1183be8a9541f37dd7b853",
-    "results/formal/tails.json": "1808dcc24ce6ecd594f0fed8b1ee4e06ab7a16a963d9c64d7309dcf3d18cc6dc",
+    "results/formal/tails.json": "980623eb2a1f3cd700d23d68a1506d84c685741c58767b86e34d929f15731c16",
     "results/formal/adaptive.json": "8ca59b88ba1b4f010fe1815eaae6fc2d0c2921b9b3435decc55ca15ddb76ae0d"
   }
 }
