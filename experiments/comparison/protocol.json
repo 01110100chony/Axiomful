@@ -1,0 +1,37 @@
+{
+  "seed": 1820369443,
+  "replicates": 4096,
+  "x_percent": [25, 45, 50, 55, 75],
+  "profiles": [
+    {"id": "strong", "response_percent": [90, 10]},
+    {"id": "reversed", "response_percent": [10, 90]},
+    {"id": "asymmetric", "response_percent": [88, 32]},
+    {"id": "weak", "response_percent": [57, 43]},
+    {"id": "singular", "response_percent": [50, 50]}
+  ],
+  "allocations": [
+    {"id": "balanced", "main": 512, "per_state": 256},
+    {"id": "thin", "main": 512, "per_state": 32}
+  ],
+  "alpha": "1/20",
+  "target": 0,
+  "threshold": "1/2",
+  "axiom_region": "uniform",
+  "axiom_precision": 32,
+  "grid": 10000000000,
+  "family_alpha": "1/100",
+  "audit_rows": [0, 1, 137, 4095],
+  "audit_rounding_tolerance_ticks": 1,
+  "audit_endpoint_tolerance": "1/50000",
+  "audit_edge_totals": [32, 32, 32],
+  "audit_edge_counts": [
+    [0, 32, 0], [32, 32, 0], [16, 32, 0], [16, 0, 32],
+    [0, 32, 32], [32, 0, 0], [16, 16, 16], [0, 0, 0],
+    [32, 32, 32], [14, 13, 17]
+  ],
+  "criteria": {
+    "each_method_coverage_lower_gt": "19/20",
+    "strong_balanced_75_correct_lower_gt": "4/5",
+    "singular_abstain_lower_gt": "9/10"
+  }
+}
