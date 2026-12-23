@@ -1,4 +1,4 @@
-# AXIOM 0.29.0rc1 · finite-calibration inference
+# AXIOM · finite-calibration inference
 
 Given measured counts and a finite calibration of the response, does the probability of a specified true state strictly exceed a threshold? AXIOM returns a portable proof of an interval under a stationary multinomial model. Any Python 3.12 installation can check that proof without a solver.
 
@@ -6,7 +6,21 @@ In the included synthetic example the raw frequency is 6,342 / 16,384. After acc
 
 [Verify a result](#check-an-existing-result) · [Install and test](#recompute-from-counts) · [Formal proofs](#verify-the-certificate-mathematics-in-lean-4) · [Research reports](docs/) · [Apache 2.0](LICENSE) · [Cite AXIOM](CITATION.cff)
 
-**[Research release candidate](docs/release-readiness.md).** The studies use synthetic data. The statistical guarantees depend on the assumptions in each design. Hardware behavior, preparation fidelity and transfer between experiments require independent evidence.
+**[Research scope](docs/release-readiness.md).** The statistical guarantees depend on the assumptions in each design. Hardware behavior, preparation fidelity and transfer between experiments require independent evidence. The repository includes simulated studies and a [labelled optical example](docs/optical.md).
+
+## Analyze an event log
+
+A readout counted **179 zeros among 713 handwritten digits**. The labels gave **178**. That single difference moves the observed fraction across 25%. Accounting for finite calibration, AXIOM returned `inconclusive`. Try the full example with Python 3.12 in a fresh environment. No external data download is required.
+
+~~~sh
+python -m pip install .
+python -m axiom analyze examples/optical/full/plan.json --events examples/optical/full/events.csv --state 0 --threshold 0.25 --out run/optical
+python -m axiom check examples/optical/full/plan.json --events examples/optical/full/events.csv --state 0 --threshold 0.25 --from run/optical
+~~~
+
+The first command writes counts, a portable certificate and a report into a **new directory**. The second verifies them against the original records and question without solving again. For your own data, follow the [event format and acquisition checklist](docs/events.md). For aggregate counts, start with [recomputation](#recompute-from-counts).
+
+[Optical evidence and source](docs/optical.md) · [Independent binary comparison](docs/comparison.md) · [Adaptive acquisition](#autonomous-acquisition)
 
 ## Check an existing result
 
@@ -500,5 +514,7 @@ python -I -S standalone/verify.py examples/certificate.json --counts examples/co
 Run `git sparse-checkout disable` before installing, testing or reproducing the full study.
 
 ## License and citation
+
+The [derived optical records](examples/optical/) are credited to E. Alpaydin and C. Kaynak, [UCI Machine Learning Repository](https://doi.org/10.24432/C50P49), under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Transformations and provenance](docs/optical.md#source-and-reproduction).
 
 AXIOM is distributed under the [Apache License, Version 2.0](LICENSE). See the [attribution notice](NOTICE) and [citation metadata](CITATION.cff). Cite the exact commit and experimental protocol when reporting results. External dependencies retain their own licenses. The original pilot software, archive and project brief are outside this distribution.

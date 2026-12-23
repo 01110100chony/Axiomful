@@ -11,6 +11,7 @@ permissions:
 
 jobs:
   package:
+    name: Installed package on ${{ matrix.os }}
     runs-on: ${{ matrix.os }}
     timeout-minutes: 35
     strategy:
@@ -32,8 +33,15 @@ jobs:
       - run: python -m pip check
       - run: ruff check .
       - run: ruff format --check .
-      - run: python -m pytest -q -W error --tb=short
+      - name: Exercise the installed event workflow
+        run: |
+          python -m axiom analyze examples/optical/full/plan.json --events examples/optical/full/events.csv --state 0 --threshold 0.25 --out run/optical
+          python -m axiom check examples/optical/full/plan.json --events examples/optical/full/events.csv --state 0 --threshold 0.25 --from run/optical
+          python -I -S standalone/verify.py run/optical/certificate.json --counts run/optical/counts.json --threshold 0.25
+      - run: python -m pytest -q -rs -W error --tb=short
       - run: python -I -S scripts/formal.py
       - run: python -I -S scripts/verify_release.py --zip portable.zip
       - run: python examples/interleaved/reproduce.py
       - run: python -m experiments.interleaved.run
+      - run: python -m experiments.optical.run
+      - run: python -m experiments.comparison.run

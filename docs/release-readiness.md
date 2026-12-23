@@ -1,8 +1,8 @@
-# Research release criteria · 0.29.0rc1
+# Research readiness
 
 ## Intended users and scope
 
-The target is a reproducible research candidate that another numerical researcher can install, inspect and falsify without access to our development tree. The supported demonstration uses Python 3.12, fixed synthetic data, the packaged inference CLI, an isolated standard-library verifier and a pinned Lean project. The archived adaptive policies and earlier studies remain experimental. The claim for interleaved controls concerns one fixed run of 5,120 events under explicit physical assumptions.
+The target is a reproducible analysis that another numerical researcher can install, inspect and falsify without access to our development tree. Supported demonstrations use Python 3.12, simulated experiments, held-out optical records, the packaged inference CLI, an isolated standard-library verifier and a pinned Lean project. The archived adaptive policies and earlier studies remain experimental. The claim for interleaved controls concerns one fixed run of 5,120 events under explicit physical assumptions.
 
 ## Acceptance checks
 
@@ -51,6 +51,8 @@ python -m pytest -q -W error tests/test_interleaved_integration.py
 
 The software branch owns the controller, log schema, portable verifier and synthetic fixtures. The study branch owns the prespecified design, simulator and replay evidence. Integration owns the formal statements, tests across both branches, release metadata and packaged builds. Agree on the count order, observation charge, semantics of withholding, assumptions and target before collecting results. Integrate by commit, review each other's work against the same revision, then advance clean branches to the accepted revision before starting the next experiment. Preserve the frozen protocol when adding follow-up analyses.
 
-## Beyond the candidate
+## Evidence and remaining checks
 
-A stable research release needs an independent reproduction on a second machine, passing hosted checks on the supported platforms, comparison with an external method on a predeclared task, and a documented procedure for supplying real data. Hardware use would additionally require prospective validation of the controller and the route commitment, timing and detection of missing events. The 5% per-run risk statement does not certify a device or a sequence of repeated analyses. Publishing a release or enabling a device is a separate decision.
+The [binary benchmark](comparison.md) compares the uniform projection with an independent construction using SciPy on prespecified simulated inputs. The [event guide](events.md) and [optical records](optical.md) cover acquisition, reconstruction from raw labels and end-to-end replay. The [validation workflow](../.github/workflows/validation.yml) runs the installed package and experiments on Windows and Ubuntu. Verify both jobs on the commit in use. An independent researcher should reproduce the inputs, calculations and conclusions on a separate machine before a stable scientific release. Hosted jobs exercise the code on separate machines but do not supply independent scientific review.
+
+Hardware use would additionally require prospective validation of the controller and the route commitment, timing and detection of missing events. The 5% per-run risk statement does not certify a device or a sequence of repeated analyses. Publishing a release or enabling a device is a separate decision.
