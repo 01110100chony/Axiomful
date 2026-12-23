@@ -23,6 +23,19 @@ Export a UTF-8 CSV with the header `event,prepared,observed` and one row per obs
 
 The importer reads one bounded row at a time and enforces the planned source and calibration totals. It rejects malformed rows, unknown labels, repeated or missing IDs, and extra rows. Keep the event IDs assigned at acquisition. Renumbering a filtered file removes evidence of gaps. Use only the three declared columns and record every observation.
 
+## Analyze and check an experiment
+
+Before collecting outcomes, record the planned totals, label order, true state of interest, strict threshold and alpha with the acquisition protocol. Preserve that original record independently. For a fixed study, the following commands run the complete path. Use a fresh directory for each independent study.
+
+~~~sh
+python -m axiom analyze examples/events/plan.json --events examples/events/events.csv --state reference_a --threshold 0.5 --alpha 0.05 --out run/example
+python -m axiom check examples/events/plan.json --events examples/events/events.csv --state reference_a --threshold 0.5 --alpha 0.05 --from run/example
+~~~
+
+`--state` is a true-state label. Supply the same threshold text on replay. Keep `counts.json`, `certificate.json` and `report.json` together. Treat an interrupted export as incomplete. The check reconstructs the counts from the original files, verifies the uniform fixed-sample certificate and compares the complete report with the recomputed answer. The plan and CSV hashes use raw bytes. Even a line-ending conversion changes that binding. The certificate hash covers canonical JSON. Keep external trusted copies of the original files. Hashes cannot authenticate a party that supplies all inputs.
+
+Use one observation per event and the entire prespecified sample. Establish stable response probabilities, representative calibration columns and the [sampling assumptions](mathematics.md) independently. A passing check leaves `model_verified` false. Avoid pooling changing subgroups, stopping early, repeatedly adjusting the threshold or choosing which results to report after seeing the data. Those actions can change the statistical guarantee.
+
 ## Import and infer
 
 This example has three measured categories, two calibration states and 21 observations. Its eight source observations give `y = [4, 3, 1]`. The two calibration columns contain six and seven observations. Run from the repository root with AXIOM installed.

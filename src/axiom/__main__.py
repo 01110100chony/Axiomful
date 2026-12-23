@@ -5,6 +5,7 @@ import sys
 
 from axiom_portable.verify import POLICIES, inspect_proof, load
 from .adaptive import finish, plan
+from . import analysis
 from .certificate import infer
 from .legacy import adapt
 from .lp import InferenceError
@@ -13,6 +14,7 @@ from .lp import InferenceError
 def main():
     parser = argparse.ArgumentParser(prog="axiom")
     subs = parser.add_subparsers(dest="action", required=True)
+    analysis.add_commands(subs)
     p = subs.add_parser("infer")
     planner = subs.add_parser("plan", help="stop, refine locally or choose one additional block")
     planner.add_argument("--threshold", required=True)
@@ -60,6 +62,9 @@ def main():
     terminal.add_argument("increment", type=Path)
     args = parser.parse_args()
     try:
+        if args.action in ("analyze", "check"):
+            analysis.execute(args)
+            return 0
         data = load(args.input)
         if args.action == "infer":
             cert, _ = infer(
