@@ -1,0 +1,6 @@
+{
+  "measured": ["high", "low", "unresolved"],
+  "states": ["reference_a", "reference_b"],
+  "source_total": 8,
+  "calibration_totals": [6, 7]
+}
