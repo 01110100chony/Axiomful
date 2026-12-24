@@ -20,3 +20,4 @@ public import Axiom.Interleaved
 public import Axiom.BinaryGrid
 public import Axiom.BinaryExample
 public import Axiom.SelectiveBoundary
+public import Axiom.CalibrationGuard

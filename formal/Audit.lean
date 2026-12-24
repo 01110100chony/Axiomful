@@ -497,3 +497,12 @@ import Axiom
 #print axioms Axiom.Selective.regular_sum
 #print axioms Axiom.Selective.regular_mass
 #print axioms Axiom.Selective.impossible
+#print axioms Axiom.Guard.at_look
+#print axioms Axiom.Guard.shift
+#print axioms Axiom.Guard.maximum
+#print axioms Axiom.Guard.tolerance
+#print axioms Axiom.Guard.gap
+#print axioms Axiom.Guard.covered
+#print axioms Axiom.Guard.one
+#print axioms Axiom.Guard.allocation
+#print axioms Axiom.Guard.simultaneous

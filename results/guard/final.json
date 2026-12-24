@@ -1,0 +1,87 @@
+{
+  "action": "withhold",
+  "additional_per_state": 0,
+  "assumptions_verified": false,
+  "bands_ticks": {
+    "cumulative": [
+      [
+        9986252647,
+        10000000000
+      ],
+      [
+        1890752198,
+        2232937169
+      ]
+    ],
+    "history": [
+      [
+        9913735869,
+        9975483539
+      ],
+      [
+        220375219,
+        363060031
+      ]
+    ],
+    "pilot": [
+      [
+        9569331020,
+        10000000000
+      ],
+      [
+        1550277753,
+        3657215444
+      ]
+    ],
+    "source": [
+      5615749027,
+      6032547588
+    ]
+  },
+  "conditional_looks": [
+    {
+      "difference_detected": true,
+      "drift_ticks": [
+        1187217722,
+        3436840225
+      ],
+      "interval": [
+        "1958533583/6342784556",
+        "4482269835/8019053267"
+      ],
+      "result": "inconclusive",
+      "tolerance_status": "exceeded"
+    },
+    {
+      "difference_detected": true,
+      "drift_ticks": [
+        1527692167,
+        2012561950
+      ],
+      "interval": [
+        "3382811858/7767062831",
+        "4141795390/8095500449"
+      ],
+      "result": "inconclusive",
+      "tolerance_status": "exceeded"
+    }
+  ],
+  "controls_used": 8192,
+  "decision": "inconclusive",
+  "grid": 10000000000,
+  "history_action": "retire",
+  "increment_sha256": "e55fac0e6ecef763ab9b681be9ff3f7803ead1faea14080dd03ba7b3b11f0cf1",
+  "input_sha256": "f26aef907a64285b18e871f18c8919a449077b876fb29ae99e21cadeffdf8f1e",
+  "interval": [
+    "3382811858/7767062831",
+    "4141795390/8095500449"
+  ],
+  "model_asserted": true,
+  "plan_sha256": "48e5d08871ba850d89cecfaffdcd7d53dfb136b02c6beb79cce4793d48e822d9",
+  "tail": [
+    1,
+    280
+  ],
+  "target": 0,
+  "version": "axiom/calibration-guard"
+}

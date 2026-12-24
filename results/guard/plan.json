@@ -1,0 +1,9 @@
+{
+  "history": 4096,
+  "max_gap": "0",
+  "pilot": 128,
+  "source": 4096,
+  "threshold": "0.5",
+  "tolerance": "0.05",
+  "total": 4096
+}

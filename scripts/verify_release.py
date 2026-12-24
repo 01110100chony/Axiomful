@@ -13,7 +13,16 @@ import tomllib
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCES = ("verify", "temporal", "blind", "recognition", "challenge", "interleaved", "selective")
+SOURCES = (
+    "verify",
+    "temporal",
+    "blind",
+    "recognition",
+    "challenge",
+    "interleaved",
+    "selective",
+    "guard",
+)
 
 
 def require(ok, message):
@@ -42,6 +51,10 @@ def metadata():
     require(len(expected) == len(deps) and set(expected) == set(deps), "stale audit inventory")
     require("formal/Axiom/Interleaved.lean" in audit["sha256_lf"], "missing proof fingerprint")
     require("Axiom.Interleaved.joint" in deps, "no joint theorem")
+    require(
+        "Axiom.Guard.simultaneous" in deps and "standalone/guard.py" in audit["sha256_lf"],
+        "missing calibration guard audit",
+    )
     require(
         {"Axiom.Selective.impossible", "Axiom.Selective.validation", "Axiom.Selective.separated"}
         <= deps.keys()
@@ -129,6 +142,29 @@ def check(root):
             and not issued["assumptions_verified"],
             "selective risk gate",
         )
+    folder = Path("results/guard")
+    args = [folder / "plan.json", folder / "counts.json"]
+    default = run(root, "guard", *args)
+    first = run(root, "guard", *args, "--assume-model", "--check", folder / "pilot.json")
+    final = run(
+        root,
+        "guard",
+        *args,
+        "--assume-model",
+        "--increment",
+        folder / "increment.json",
+        "--check",
+        folder / "final.json",
+    )
+    require(
+        default["action"] == "assumptions_required"
+        and default["interval"] is None
+        and first["additional_per_state"] == 3968
+        and first["history_action"] == "retire"
+        and final["action"] == "withhold"
+        and final["controls_used"] == 8192,
+        "guarded calibration replay",
+    )
     tables = json.loads((ROOT / "results/challenge/bands.json").read_bytes())
     checked = []
     for case in sorted((root / "examples/interleaved").glob("*/proof.json")):
@@ -200,6 +236,9 @@ def kit(path):
         "docs/interleaved-proof.md",
     ]
     names.extend("standalone/" + name + ".py" for name in SOURCES)
+    names.extend(
+        f"results/guard/{name}.json" for name in ("plan", "counts", "pilot", "increment", "final")
+    )
     for mode in ("validation", "separated"):
         for name in ("plan.json", "certificate.json", "counts.json"):
             names.append(f"examples/selective/{mode}/{name}")

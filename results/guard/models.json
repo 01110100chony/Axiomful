@@ -1,0 +1,2001 @@
+{
+  "failed_stress_criteria": [],
+  "grid": 10000000000,
+  "mc_family": 168,
+  "profiles": [
+    {
+      "action_hash": "8b8653fa7a986d1c56356e9f20be29e52c70a0090a9f6ad2f8c315847b67868e",
+      "drift": "0",
+      "gap_ticks": 0,
+      "input_hash": "6a139c7f526c1b0a26945e6687581c8744bd4c2788ef5805208aacda94266a5b",
+      "name": "stable",
+      "seed": 835097,
+      "simultaneous_ticks": {
+        "full_wrong": [
+          0,
+          25412678
+        ],
+        "guard_issued": [
+          9974587322,
+          10000000000
+        ],
+        "guard_wrong": [
+          0,
+          25412678
+        ],
+        "joint_failure": [
+          72,
+          31852583
+        ],
+        "no_alarm_wrong": [
+          0,
+          25412678
+        ],
+        "old_wrong": [
+          0,
+          25412678
+        ],
+        "topup": [
+          0,
+          25412678
+        ]
+      },
+      "stats": {
+        "blocked": 0,
+        "cases": 4096,
+        "final_conflict": 0,
+        "final_difference": 1,
+        "final_exceeded": 0,
+        "final_unresolved": 4096,
+        "final_within": 0,
+        "full_controls": 8388608,
+        "full_incompatible": 0,
+        "full_issued": 4096,
+        "full_miss": 4,
+        "full_withheld": 0,
+        "full_wrong": 0,
+        "full_wrong_given_issued": "0",
+        "guard_controls": 1048576,
+        "guard_incompatible": 0,
+        "guard_issued": 4096,
+        "guard_miss": 0,
+        "guard_withheld": 0,
+        "guard_wrong": 0,
+        "guard_wrong_given_issued": "0",
+        "joint_failure": 1,
+        "no_alarm_controls": 1048576,
+        "no_alarm_incompatible": 0,
+        "no_alarm_issued": 4096,
+        "no_alarm_miss": 5,
+        "no_alarm_withheld": 0,
+        "no_alarm_wrong": 0,
+        "no_alarm_wrong_given_issued": "0",
+        "old_controls": 0,
+        "old_incompatible": 0,
+        "old_issued": 4096,
+        "old_miss": 5,
+        "old_withheld": 0,
+        "old_wrong": 0,
+        "old_wrong_given_issued": "0",
+        "pilot_conflict": 0,
+        "pilot_difference": 1,
+        "pilot_exceeded": 0,
+        "pilot_unresolved": 4096,
+        "pilot_within": 0,
+        "topup": 0
+      },
+      "x": "3/4"
+    },
+    {
+      "action_hash": "02020c5f4edef2729020be7f97c76b20a23a22de159ff4bcf2e01a7e00655140",
+      "drift": "0",
+      "gap_ticks": 0,
+      "input_hash": "d1faa4c6f3f54e6995032f18265a905e678a42c25cc393f0845f5955d29d5c48",
+      "name": "tie",
+      "seed": 835097,
+      "simultaneous_ticks": {
+        "full_wrong": [
+          0,
+          25412678
+        ],
+        "guard_issued": [
+          0,
+          25412678
+        ],
+        "guard_wrong": [
+          0,
+          25412678
+        ],
+        "joint_failure": [
+          72,
+          31852583
+        ],
+        "no_alarm_wrong": [
+          72,
+          31852583
+        ],
+        "old_wrong": [
+          72,
+          31852583
+        ],
+        "topup": [
+          9974587322,
+          10000000000
+        ]
+      },
+      "stats": {
+        "blocked": 0,
+        "cases": 4096,
+        "final_conflict": 0,
+        "final_difference": 1,
+        "final_exceeded": 0,
+        "final_unresolved": 522,
+        "final_within": 3574,
+        "full_controls": 8388608,
+        "full_incompatible": 0,
+        "full_issued": 3,
+        "full_miss": 3,
+        "full_withheld": 4093,
+        "full_wrong": 0,
+        "full_wrong_given_issued": "0",
+        "guard_controls": 8388608,
+        "guard_incompatible": 0,
+        "guard_issued": 0,
+        "guard_miss": 0,
+        "guard_withheld": 4096,
+        "guard_wrong": 0,
+        "guard_wrong_given_issued": null,
+        "joint_failure": 1,
+        "no_alarm_controls": 1048576,
+        "no_alarm_incompatible": 0,
+        "no_alarm_issued": 2,
+        "no_alarm_miss": 2,
+        "no_alarm_withheld": 4094,
+        "no_alarm_wrong": 1,
+        "no_alarm_wrong_given_issued": "1/2",
+        "old_controls": 0,
+        "old_incompatible": 0,
+        "old_issued": 2,
+        "old_miss": 2,
+        "old_withheld": 4094,
+        "old_wrong": 1,
+        "old_wrong_given_issued": "1/2",
+        "pilot_conflict": 0,
+        "pilot_difference": 0,
+        "pilot_exceeded": 0,
+        "pilot_unresolved": 4096,
+        "pilot_within": 0,
+        "topup": 4096
+      },
+      "x": "1/2"
+    },
+    {
+      "action_hash": "050bfe710951624f0511f89747594f623fc09c926755d8f03d739ee90df2d712",
+      "drift": "1/20",
+      "gap_ticks": 0,
+      "input_hash": "702a714701f075de47f95f3724e4ca9bcbffe97f215b2a090755a282655e1aec",
+      "name": "tolerance",
+      "seed": 835097,
+      "simultaneous_ticks": {
+        "full_wrong": [
+          18886,
+          37335115
+        ],
+        "guard_issued": [
+          0,
+          25412678
+        ],
+        "guard_wrong": [
+          0,
+          25412678
+        ],
+        "joint_failure": [
+          0,
+          25412678
+        ],
+        "no_alarm_wrong": [
+          269938399,
+          512206159
+        ],
+        "old_wrong": [
+          269938399,
+          512206159
+        ],
+        "topup": [
+          9974587322,
+          10000000000
+        ]
+      },
+      "stats": {
+        "blocked": 0,
+        "cases": 4096,
+        "final_conflict": 0,
+        "final_difference": 3206,
+        "final_exceeded": 0,
+        "final_unresolved": 4096,
+        "final_within": 0,
+        "full_controls": 8388608,
+        "full_incompatible": 0,
+        "full_issued": 3,
+        "full_miss": 3,
+        "full_withheld": 4093,
+        "full_wrong": 2,
+        "full_wrong_given_issued": "2/3",
+        "guard_controls": 8388608,
+        "guard_incompatible": 0,
+        "guard_issued": 0,
+        "guard_miss": 0,
+        "guard_withheld": 4096,
+        "guard_wrong": 0,
+        "guard_wrong_given_issued": null,
+        "joint_failure": 0,
+        "no_alarm_controls": 1048576,
+        "no_alarm_incompatible": 0,
+        "no_alarm_issued": 155,
+        "no_alarm_miss": 155,
+        "no_alarm_withheld": 3941,
+        "no_alarm_wrong": 155,
+        "no_alarm_wrong_given_issued": "1",
+        "old_controls": 0,
+        "old_incompatible": 0,
+        "old_issued": 155,
+        "old_miss": 155,
+        "old_withheld": 3941,
+        "old_wrong": 155,
+        "old_wrong_given_issued": "1",
+        "pilot_conflict": 0,
+        "pilot_difference": 437,
+        "pilot_exceeded": 0,
+        "pilot_unresolved": 4096,
+        "pilot_within": 0,
+        "topup": 4096
+      },
+      "x": "1/2"
+    },
+    {
+      "action_hash": "b75b3b005305052f5d1e12408e340f83fd986f368a11398a0fd85931ced6bfff",
+      "drift": "2/25",
+      "gap_ticks": 0,
+      "input_hash": "0342b1a194ac22d55835f4696ae9dc67dce9ac5f7161d23e5ee70f652fb53497",
+      "name": "small",
+      "seed": 835097,
+      "simultaneous_ticks": {
+        "full_wrong": [
+          72,
+          31852583
+        ],
+        "guard_issued": [
+          0,
+          25412678
+        ],
+        "guard_wrong": [
+          0,
+          25412678
+        ],
+        "joint_failure": [
+          412955,
+          47037755
+        ],
+        "no_alarm_wrong": [
+          1746473659,
+          2249394404
+        ],
+        "old_wrong": [
+          1774318527,
+          2279983340
+        ],
+        "topup": [
+          9974587322,
+          10000000000
+        ]
+      },
+      "stats": {
+        "blocked": 40,
+        "cases": 4096,
+        "final_conflict": 0,
+        "final_difference": 4089,
+        "final_exceeded": 427,
+        "final_unresolved": 3669,
+        "final_within": 0,
+        "full_controls": 8388608,
+        "full_incompatible": 0,
+        "full_issued": 1,
+        "full_miss": 1,
+        "full_withheld": 4095,
+        "full_wrong": 1,
+        "full_wrong_given_issued": "1",
+        "guard_controls": 8388608,
+        "guard_incompatible": 0,
+        "guard_issued": 0,
+        "guard_miss": 0,
+        "guard_withheld": 4096,
+        "guard_wrong": 0,
+        "guard_wrong_given_issued": null,
+        "joint_failure": 4,
+        "no_alarm_controls": 1048576,
+        "no_alarm_incompatible": 0,
+        "no_alarm_issued": 815,
+        "no_alarm_miss": 855,
+        "no_alarm_withheld": 3281,
+        "no_alarm_wrong": 815,
+        "no_alarm_wrong_given_issued": "1",
+        "old_controls": 0,
+        "old_incompatible": 0,
+        "old_issued": 827,
+        "old_miss": 827,
+        "old_withheld": 3269,
+        "old_wrong": 827,
+        "old_wrong_given_issued": "1",
+        "pilot_conflict": 0,
+        "pilot_difference": 1704,
+        "pilot_exceeded": 40,
+        "pilot_unresolved": 4056,
+        "pilot_within": 0,
+        "topup": 4096
+      },
+      "x": "1/2"
+    },
+    {
+      "action_hash": "a5834b523f4d723addc36f0421a2e29a6a8d1521fc0c23f7820d8d340798c053",
+      "drift": "1/5",
+      "gap_ticks": 0,
+      "input_hash": "19f25a674c94fe06b24ee491db31e5c94989c06d0f27d8572b046422468106eb",
+      "name": "up",
+      "seed": 835097,
+      "simultaneous_ticks": {
+        "full_wrong": [
+          0,
+          25412678
+        ],
+        "guard_issued": [
+          204615266,
+          421742798
+        ],
+        "guard_wrong": [
+          0,
+          25412678
+        ],
+        "joint_failure": [
+          2841792,
+          64121077
+        ],
+        "no_alarm_wrong": [
+          658342370,
+          1005085289
+        ],
+        "old_wrong": [
+          7253406680,
+          7796303731
+        ],
+        "topup": [
+          9962664885,
+          9999981114
+        ]
+      },
+      "stats": {
+        "blocked": 3622,
+        "cases": 4096,
+        "final_conflict": 0,
+        "final_difference": 4096,
+        "final_exceeded": 4096,
+        "final_unresolved": 0,
+        "final_within": 0,
+        "full_controls": 8388608,
+        "full_incompatible": 0,
+        "full_issued": 270,
+        "full_miss": 0,
+        "full_withheld": 3826,
+        "full_wrong": 0,
+        "full_wrong_given_issued": "0",
+        "guard_controls": 8385024,
+        "guard_incompatible": 0,
+        "guard_issued": 123,
+        "guard_miss": 0,
+        "guard_withheld": 3973,
+        "guard_wrong": 0,
+        "guard_wrong_given_issued": "0",
+        "joint_failure": 8,
+        "no_alarm_controls": 1048576,
+        "no_alarm_incompatible": 0,
+        "no_alarm_issued": 336,
+        "no_alarm_miss": 4096,
+        "no_alarm_withheld": 3760,
+        "no_alarm_wrong": 336,
+        "no_alarm_wrong_given_issued": "1",
+        "old_controls": 0,
+        "old_incompatible": 0,
+        "old_issued": 3085,
+        "old_miss": 4095,
+        "old_withheld": 1011,
+        "old_wrong": 3085,
+        "old_wrong_given_issued": "1",
+        "pilot_conflict": 0,
+        "pilot_difference": 4088,
+        "pilot_exceeded": 3622,
+        "pilot_unresolved": 474,
+        "pilot_within": 0,
+        "topup": 4094
+      },
+      "x": "9/20"
+    },
+    {
+      "action_hash": "87402a717872d95beb1ba64e33a1c7c357c2487705ee8100b1f5bdaf8d95697f",
+      "drift": "1/5",
+      "gap_ticks": 0,
+      "input_hash": "7a4bd03503edbfe9e7ad748212dd2bc7666eed54be942d4982c08cfd58954c0e",
+      "name": "down",
+      "seed": 835097,
+      "simultaneous_ticks": {
+        "full_wrong": [
+          0,
+          25412678
+        ],
+        "guard_issued": [
+          178589459,
+          384484628
+        ],
+        "guard_wrong": [
+          0,
+          25412678
+        ],
+        "joint_failure": [
+          412955,
+          47037755
+        ],
+        "no_alarm_wrong": [
+          612200977,
+          948973466
+        ],
+        "old_wrong": [
+          7278657354,
+          7819748152
+        ],
+        "topup": [
+          9974587322,
+          10000000000
+        ]
+      },
+      "stats": {
+        "blocked": 3634,
+        "cases": 4096,
+        "final_conflict": 0,
+        "final_difference": 4096,
+        "final_exceeded": 4096,
+        "final_unresolved": 0,
+        "final_within": 0,
+        "full_controls": 8388608,
+        "full_incompatible": 0,
+        "full_issued": 259,
+        "full_miss": 0,
+        "full_withheld": 3837,
+        "full_wrong": 0,
+        "full_wrong_given_issued": "0",
+        "guard_controls": 8388608,
+        "guard_incompatible": 0,
+        "guard_issued": 110,
+        "guard_miss": 0,
+        "guard_withheld": 3986,
+        "guard_wrong": 0,
+        "guard_wrong_given_issued": "0",
+        "joint_failure": 4,
+        "no_alarm_controls": 1048576,
+        "no_alarm_incompatible": 0,
+        "no_alarm_issued": 315,
+        "no_alarm_miss": 4096,
+        "no_alarm_withheld": 3781,
+        "no_alarm_wrong": 315,
+        "no_alarm_wrong_given_issued": "1",
+        "old_controls": 0,
+        "old_incompatible": 0,
+        "old_issued": 3095,
+        "old_miss": 4096,
+        "old_withheld": 1001,
+        "old_wrong": 3095,
+        "old_wrong_given_issued": "1",
+        "pilot_conflict": 0,
+        "pilot_difference": 4093,
+        "pilot_exceeded": 3634,
+        "pilot_unresolved": 462,
+        "pilot_within": 0,
+        "topup": 4096
+      },
+      "x": "11/20"
+    },
+    {
+      "action_hash": "186bbacc850be5ec7e36914d89d66caed2124d4488770e04e4518d4bbcbffe33",
+      "drift": "23/25",
+      "gap_ticks": 0,
+      "input_hash": "90df5aaa9da00e17e5d13ac494792451deb7dba7784e641e17dc77450ce1d127",
+      "name": "reversed",
+      "seed": 835097,
+      "simultaneous_ticks": {
+        "full_wrong": [
+          0,
+          25412678
+        ],
+        "guard_issued": [
+          9974587322,
+          10000000000
+        ],
+        "guard_wrong": [
+          0,
+          25412678
+        ],
+        "joint_failure": [
+          0,
+          25412678
+        ],
+        "no_alarm_wrong": [
+          0,
+          25412678
+        ],
+        "old_wrong": [
+          9974587322,
+          10000000000
+        ],
+        "topup": [
+          0,
+          25412678
+        ]
+      },
+      "stats": {
+        "blocked": 4096,
+        "cases": 4096,
+        "final_conflict": 0,
+        "final_difference": 4096,
+        "final_exceeded": 4096,
+        "final_unresolved": 0,
+        "final_within": 0,
+        "full_controls": 8388608,
+        "full_incompatible": 0,
+        "full_issued": 4096,
+        "full_miss": 6,
+        "full_withheld": 0,
+        "full_wrong": 0,
+        "full_wrong_given_issued": "0",
+        "guard_controls": 1048576,
+        "guard_incompatible": 0,
+        "guard_issued": 4096,
+        "guard_miss": 0,
+        "guard_withheld": 0,
+        "guard_wrong": 0,
+        "guard_wrong_given_issued": "0",
+        "joint_failure": 0,
+        "no_alarm_controls": 1048576,
+        "no_alarm_incompatible": 0,
+        "no_alarm_issued": 0,
+        "no_alarm_miss": 4096,
+        "no_alarm_withheld": 4096,
+        "no_alarm_wrong": 0,
+        "no_alarm_wrong_given_issued": null,
+        "old_controls": 0,
+        "old_incompatible": 0,
+        "old_issued": 4096,
+        "old_miss": 4096,
+        "old_withheld": 0,
+        "old_wrong": 4096,
+        "old_wrong_given_issued": "1",
+        "pilot_conflict": 0,
+        "pilot_difference": 4096,
+        "pilot_exceeded": 4096,
+        "pilot_unresolved": 0,
+        "pilot_within": 0,
+        "topup": 0
+      },
+      "x": "3/4"
+    },
+    {
+      "action_hash": "edd0ca65a67cabd19d0ddc2b566a870abf70b64e08fcbb25f651d76533138332",
+      "drift": "23/50",
+      "gap_ticks": 0,
+      "input_hash": "5d6320ac3c963eef6166f387537ca7ca149095d00d4a8b06a46a21dc7f69ebdb",
+      "name": "singular",
+      "seed": 835097,
+      "simultaneous_ticks": {
+        "full_wrong": [
+          0,
+          25412678
+        ],
+        "guard_issued": [
+          0,
+          25412678
+        ],
+        "guard_wrong": [
+          0,
+          25412678
+        ],
+        "joint_failure": [
+          2069779,
+          60034985
+        ],
+        "no_alarm_wrong": [
+          0,
+          25412678
+        ],
+        "old_wrong": [
+          0,
+          25412678
+        ],
+        "topup": [
+          9974587322,
+          10000000000
+        ]
+      },
+      "stats": {
+        "blocked": 4096,
+        "cases": 4096,
+        "final_conflict": 0,
+        "final_difference": 4096,
+        "final_exceeded": 4096,
+        "final_unresolved": 0,
+        "final_within": 0,
+        "full_controls": 8388608,
+        "full_incompatible": 0,
+        "full_issued": 0,
+        "full_miss": 1,
+        "full_withheld": 4096,
+        "full_wrong": 0,
+        "full_wrong_given_issued": null,
+        "guard_controls": 8388608,
+        "guard_incompatible": 0,
+        "guard_issued": 0,
+        "guard_miss": 0,
+        "guard_withheld": 4096,
+        "guard_wrong": 0,
+        "guard_wrong_given_issued": null,
+        "joint_failure": 7,
+        "no_alarm_controls": 1048576,
+        "no_alarm_incompatible": 0,
+        "no_alarm_issued": 0,
+        "no_alarm_miss": 4096,
+        "no_alarm_withheld": 4096,
+        "no_alarm_wrong": 0,
+        "no_alarm_wrong_given_issued": null,
+        "old_controls": 0,
+        "old_incompatible": 0,
+        "old_issued": 3,
+        "old_miss": 4096,
+        "old_withheld": 4093,
+        "old_wrong": 0,
+        "old_wrong_given_issued": "0",
+        "pilot_conflict": 0,
+        "pilot_difference": 4096,
+        "pilot_exceeded": 4096,
+        "pilot_unresolved": 0,
+        "pilot_within": 0,
+        "topup": 4096
+      },
+      "x": "3/4"
+    },
+    {
+      "action_hash": "51cefe3bfdd0ef3db95212c8082bbfa9af09b291aca597b5c53410caff87a0c2",
+      "drift": "0",
+      "gap_ticks": 0,
+      "input_hash": "6768b28ac2683c771b4e132e63c18fc6fa7ab86fadc2ad44e214e580e742e000",
+      "name": "clean",
+      "seed": 835097,
+      "simultaneous_ticks": {
+        "full_wrong": [
+          15260822,
+          105092770
+        ],
+        "guard_issued": [
+          4630062,
+          72040113
+        ],
+        "guard_wrong": [
+          3698881,
+          68118484
+        ],
+        "joint_failure": [
+          4630062,
+          72040113
+        ],
+        "no_alarm_wrong": [
+          12631732,
+          98010507
+        ],
+        "old_wrong": [
+          12631732,
+          98010507
+        ],
+        "topup": [
+          9968147417,
+          9999999928
+        ]
+      },
+      "stats": {
+        "blocked": 0,
+        "cases": 4096,
+        "final_conflict": 0,
+        "final_difference": 0,
+        "final_exceeded": 0,
+        "final_unresolved": 0,
+        "final_within": 4096,
+        "full_controls": 8388608,
+        "full_incompatible": 0,
+        "full_issued": 33,
+        "full_miss": 33,
+        "full_withheld": 4063,
+        "full_wrong": 19,
+        "full_wrong_given_issued": "19/33",
+        "guard_controls": 8386816,
+        "guard_incompatible": 0,
+        "guard_issued": 10,
+        "guard_miss": 10,
+        "guard_withheld": 4086,
+        "guard_wrong": 9,
+        "guard_wrong_given_issued": "9/10",
+        "joint_failure": 10,
+        "no_alarm_controls": 1048576,
+        "no_alarm_incompatible": 0,
+        "no_alarm_issued": 31,
+        "no_alarm_miss": 31,
+        "no_alarm_withheld": 4065,
+        "no_alarm_wrong": 17,
+        "no_alarm_wrong_given_issued": "17/31",
+        "old_controls": 0,
+        "old_incompatible": 0,
+        "old_issued": 31,
+        "old_miss": 31,
+        "old_withheld": 4065,
+        "old_wrong": 17,
+        "old_wrong_given_issued": "17/31",
+        "pilot_conflict": 0,
+        "pilot_difference": 0,
+        "pilot_exceeded": 0,
+        "pilot_unresolved": 915,
+        "pilot_within": 3181,
+        "topup": 4095
+      },
+      "x": "1/2"
+    },
+    {
+      "action_hash": "9bddd41e34078f8c993ae50ba67b3ab964444e659f8614c96658ce62d644ae39",
+      "drift": "0",
+      "gap_ticks": 0,
+      "input_hash": "31640a79c78ec2d6dacf5f3b650cf082da4c1f48b29f26566da9f50d64c4ec7b",
+      "name": "twin",
+      "seed": 835097,
+      "simultaneous_ticks": {
+        "full_wrong": [
+          0,
+          25412678
+        ],
+        "guard_issued": [
+          5929635281,
+          6539224705
+        ],
+        "guard_wrong": [
+          0,
+          25412678
+        ],
+        "joint_failure": [
+          412955,
+          47037755
+        ],
+        "no_alarm_wrong": [
+          0,
+          25412678
+        ],
+        "old_wrong": [
+          0,
+          25412678
+        ],
+        "topup": [
+          9002918151,
+          9348261837
+        ]
+      },
+      "stats": {
+        "blocked": 0,
+        "cases": 4096,
+        "final_conflict": 0,
+        "final_difference": 2,
+        "final_exceeded": 0,
+        "final_unresolved": 816,
+        "final_within": 3280,
+        "full_controls": 8388608,
+        "full_incompatible": 0,
+        "full_issued": 3115,
+        "full_miss": 7,
+        "full_withheld": 981,
+        "full_wrong": 0,
+        "full_wrong_given_issued": "0",
+        "guard_controls": 7791872,
+        "guard_incompatible": 0,
+        "guard_issued": 2555,
+        "guard_miss": 2,
+        "guard_withheld": 1541,
+        "guard_wrong": 0,
+        "guard_wrong_given_issued": "0",
+        "joint_failure": 4,
+        "no_alarm_controls": 1048576,
+        "no_alarm_incompatible": 0,
+        "no_alarm_issued": 3112,
+        "no_alarm_miss": 8,
+        "no_alarm_withheld": 984,
+        "no_alarm_wrong": 0,
+        "no_alarm_wrong_given_issued": "0",
+        "old_controls": 0,
+        "old_incompatible": 0,
+        "old_issued": 3112,
+        "old_miss": 8,
+        "old_withheld": 984,
+        "old_wrong": 0,
+        "old_wrong_given_issued": "0",
+        "pilot_conflict": 0,
+        "pilot_difference": 2,
+        "pilot_exceeded": 0,
+        "pilot_unresolved": 4096,
+        "pilot_within": 0,
+        "topup": 3763
+      },
+      "x": "131/230"
+    },
+    {
+      "action_hash": "9bddd41e34078f8c993ae50ba67b3ab964444e659f8614c96658ce62d644ae39",
+      "drift": "0",
+      "gap_ticks": 0,
+      "input_hash": "31640a79c78ec2d6dacf5f3b650cf082da4c1f48b29f26566da9f50d64c4ec7b",
+      "name": "hidden",
+      "seed": 835097,
+      "simultaneous_ticks": {
+        "full_wrong": [
+          7329194056,
+          7866601608
+        ],
+        "guard_issued": [
+          5929635281,
+          6539224705
+        ],
+        "guard_wrong": [
+          5929635281,
+          6539224705
+        ],
+        "joint_failure": [
+          9924104003,
+          9994373643
+        ],
+        "no_alarm_wrong": [
+          7321610518,
+          7859576625
+        ],
+        "old_wrong": [
+          7321610518,
+          7859576625
+        ],
+        "topup": [
+          9002918151,
+          9348261837
+        ]
+      },
+      "stats": {
+        "blocked": 0,
+        "cases": 4096,
+        "final_conflict": 0,
+        "final_difference": 2,
+        "final_exceeded": 0,
+        "final_unresolved": 816,
+        "final_within": 3280,
+        "full_controls": 8388608,
+        "full_incompatible": 0,
+        "full_issued": 3115,
+        "full_miss": 4093,
+        "full_withheld": 981,
+        "full_wrong": 3115,
+        "full_wrong_given_issued": "1",
+        "guard_controls": 7791872,
+        "guard_incompatible": 0,
+        "guard_issued": 2555,
+        "guard_miss": 4085,
+        "guard_withheld": 1541,
+        "guard_wrong": 2555,
+        "guard_wrong_given_issued": "1",
+        "joint_failure": 4085,
+        "no_alarm_controls": 1048576,
+        "no_alarm_incompatible": 0,
+        "no_alarm_issued": 3112,
+        "no_alarm_miss": 4092,
+        "no_alarm_withheld": 984,
+        "no_alarm_wrong": 3112,
+        "no_alarm_wrong_given_issued": "1",
+        "old_controls": 0,
+        "old_incompatible": 0,
+        "old_issued": 3112,
+        "old_miss": 4092,
+        "old_withheld": 984,
+        "old_wrong": 3112,
+        "old_wrong_given_issued": "1",
+        "pilot_conflict": 0,
+        "pilot_difference": 2,
+        "pilot_exceeded": 0,
+        "pilot_unresolved": 4096,
+        "pilot_within": 0,
+        "topup": 3763
+      },
+      "x": "9/20"
+    },
+    {
+      "action_hash": "2865571ccb13854f1fbf37d1a4fa48856af017cfab0360b4581e5445c4626922",
+      "drift": "0",
+      "gap_ticks": 2000000000,
+      "input_hash": "31640a79c78ec2d6dacf5f3b650cf082da4c1f48b29f26566da9f50d64c4ec7b",
+      "name": "protected",
+      "seed": 835097,
+      "simultaneous_ticks": {
+        "full_wrong": [
+          7329194056,
+          7866601608
+        ],
+        "guard_issued": [
+          0,
+          25412678
+        ],
+        "guard_wrong": [
+          0,
+          25412678
+        ],
+        "joint_failure": [
+          18886,
+          37335115
+        ],
+        "no_alarm_wrong": [
+          7321610518,
+          7859576625
+        ],
+        "old_wrong": [
+          7321610518,
+          7859576625
+        ],
+        "topup": [
+          9974587322,
+          10000000000
+        ]
+      },
+      "stats": {
+        "blocked": 0,
+        "cases": 4096,
+        "final_conflict": 0,
+        "final_difference": 2,
+        "final_exceeded": 0,
+        "final_unresolved": 529,
+        "final_within": 3567,
+        "full_controls": 8388608,
+        "full_incompatible": 0,
+        "full_issued": 3115,
+        "full_miss": 4093,
+        "full_withheld": 981,
+        "full_wrong": 3115,
+        "full_wrong_given_issued": "1",
+        "guard_controls": 8388608,
+        "guard_incompatible": 0,
+        "guard_issued": 0,
+        "guard_miss": 0,
+        "guard_withheld": 4096,
+        "guard_wrong": 0,
+        "guard_wrong_given_issued": null,
+        "joint_failure": 2,
+        "no_alarm_controls": 1048576,
+        "no_alarm_incompatible": 0,
+        "no_alarm_issued": 3112,
+        "no_alarm_miss": 4092,
+        "no_alarm_withheld": 984,
+        "no_alarm_wrong": 3112,
+        "no_alarm_wrong_given_issued": "1",
+        "old_controls": 0,
+        "old_incompatible": 0,
+        "old_issued": 3112,
+        "old_miss": 4092,
+        "old_withheld": 984,
+        "old_wrong": 3112,
+        "old_wrong_given_issued": "1",
+        "pilot_conflict": 0,
+        "pilot_difference": 2,
+        "pilot_exceeded": 0,
+        "pilot_unresolved": 4096,
+        "pilot_within": 0,
+        "topup": 4096
+      },
+      "x": "9/20"
+    },
+    {
+      "action_hash": "8b8653fa7a986d1c56356e9f20be29e52c70a0090a9f6ad2f8c315847b67868e",
+      "drift": "0",
+      "gap_ticks": 0,
+      "input_hash": "111af0a99a40aa4fee5e5c16c96b968e1970d7b835dd6b6ffade17ba830cc0a9",
+      "name": "stable",
+      "seed": 219421,
+      "simultaneous_ticks": {
+        "full_wrong": [
+          0,
+          25412678
+        ],
+        "guard_issued": [
+          9974587322,
+          10000000000
+        ],
+        "guard_wrong": [
+          0,
+          25412678
+        ],
+        "joint_failure": [
+          72,
+          31852583
+        ],
+        "no_alarm_wrong": [
+          0,
+          25412678
+        ],
+        "old_wrong": [
+          0,
+          25412678
+        ],
+        "topup": [
+          0,
+          25412678
+        ]
+      },
+      "stats": {
+        "blocked": 0,
+        "cases": 4096,
+        "final_conflict": 0,
+        "final_difference": 1,
+        "final_exceeded": 0,
+        "final_unresolved": 4096,
+        "final_within": 0,
+        "full_controls": 8388608,
+        "full_incompatible": 0,
+        "full_issued": 4096,
+        "full_miss": 0,
+        "full_withheld": 0,
+        "full_wrong": 0,
+        "full_wrong_given_issued": "0",
+        "guard_controls": 1048576,
+        "guard_incompatible": 0,
+        "guard_issued": 4096,
+        "guard_miss": 0,
+        "guard_withheld": 0,
+        "guard_wrong": 0,
+        "guard_wrong_given_issued": "0",
+        "joint_failure": 1,
+        "no_alarm_controls": 1048576,
+        "no_alarm_incompatible": 0,
+        "no_alarm_issued": 4096,
+        "no_alarm_miss": 2,
+        "no_alarm_withheld": 0,
+        "no_alarm_wrong": 0,
+        "no_alarm_wrong_given_issued": "0",
+        "old_controls": 0,
+        "old_incompatible": 0,
+        "old_issued": 4096,
+        "old_miss": 2,
+        "old_withheld": 0,
+        "old_wrong": 0,
+        "old_wrong_given_issued": "0",
+        "pilot_conflict": 0,
+        "pilot_difference": 1,
+        "pilot_exceeded": 0,
+        "pilot_unresolved": 4096,
+        "pilot_within": 0,
+        "topup": 0
+      },
+      "x": "3/4"
+    },
+    {
+      "action_hash": "b339fbca8ca58f33c90e6949b11b51e278ca0ffd86051d74eb8968f6fee29871",
+      "drift": "0",
+      "gap_ticks": 0,
+      "input_hash": "b53ce215e1393ca8136a9a84faaa02c105152db7ec41653a56eaf419c7c73cc9",
+      "name": "tie",
+      "seed": 219421,
+      "simultaneous_ticks": {
+        "full_wrong": [
+          837772,
+          51521989
+        ],
+        "guard_issued": [
+          18886,
+          37335115
+        ],
+        "guard_wrong": [
+          72,
+          31852583
+        ],
+        "joint_failure": [
+          1396320,
+          55843116
+        ],
+        "no_alarm_wrong": [
+          72,
+          31852583
+        ],
+        "old_wrong": [
+          72,
+          31852583
+        ],
+        "topup": [
+          9974587322,
+          10000000000
+        ]
+      },
+      "stats": {
+        "blocked": 0,
+        "cases": 4096,
+        "final_conflict": 0,
+        "final_difference": 4,
+        "final_exceeded": 0,
+        "final_unresolved": 496,
+        "final_within": 3600,
+        "full_controls": 8388608,
+        "full_incompatible": 0,
+        "full_issued": 7,
+        "full_miss": 7,
+        "full_withheld": 4089,
+        "full_wrong": 5,
+        "full_wrong_given_issued": "5/7",
+        "guard_controls": 8388608,
+        "guard_incompatible": 0,
+        "guard_issued": 2,
+        "guard_miss": 2,
+        "guard_withheld": 4094,
+        "guard_wrong": 1,
+        "guard_wrong_given_issued": "1/2",
+        "joint_failure": 6,
+        "no_alarm_controls": 1048576,
+        "no_alarm_incompatible": 0,
+        "no_alarm_issued": 2,
+        "no_alarm_miss": 2,
+        "no_alarm_withheld": 4094,
+        "no_alarm_wrong": 1,
+        "no_alarm_wrong_given_issued": "1/2",
+        "old_controls": 0,
+        "old_incompatible": 0,
+        "old_issued": 2,
+        "old_miss": 2,
+        "old_withheld": 4094,
+        "old_wrong": 1,
+        "old_wrong_given_issued": "1/2",
+        "pilot_conflict": 0,
+        "pilot_difference": 3,
+        "pilot_exceeded": 0,
+        "pilot_unresolved": 4096,
+        "pilot_within": 0,
+        "topup": 4096
+      },
+      "x": "1/2"
+    },
+    {
+      "action_hash": "38863b0ce4c306adb5be8f97ca4a57f6366f74b32589a491548832717686fd72",
+      "drift": "1/20",
+      "gap_ticks": 0,
+      "input_hash": "d58f80558fcc937860b0453aeb69e2b82bd0b6fdb04dc28a068d37c0e4f54505",
+      "name": "tolerance",
+      "seed": 219421,
+      "simultaneous_ticks": {
+        "full_wrong": [
+          18886,
+          37335115
+        ],
+        "guard_issued": [
+          72,
+          31852583
+        ],
+        "guard_wrong": [
+          72,
+          31852583
+        ],
+        "joint_failure": [
+          412955,
+          47037755
+        ],
+        "no_alarm_wrong": [
+          269938399,
+          512206159
+        ],
+        "old_wrong": [
+          269938399,
+          512206159
+        ],
+        "topup": [
+          9974587322,
+          10000000000
+        ]
+      },
+      "stats": {
+        "blocked": 1,
+        "cases": 4096,
+        "final_conflict": 0,
+        "final_difference": 3185,
+        "final_exceeded": 1,
+        "final_unresolved": 4093,
+        "final_within": 2,
+        "full_controls": 8388608,
+        "full_incompatible": 0,
+        "full_issued": 4,
+        "full_miss": 4,
+        "full_withheld": 4092,
+        "full_wrong": 2,
+        "full_wrong_given_issued": "1/2",
+        "guard_controls": 8388608,
+        "guard_incompatible": 0,
+        "guard_issued": 1,
+        "guard_miss": 1,
+        "guard_withheld": 4095,
+        "guard_wrong": 1,
+        "guard_wrong_given_issued": "1",
+        "joint_failure": 4,
+        "no_alarm_controls": 1048576,
+        "no_alarm_incompatible": 0,
+        "no_alarm_issued": 155,
+        "no_alarm_miss": 156,
+        "no_alarm_withheld": 3941,
+        "no_alarm_wrong": 155,
+        "no_alarm_wrong_given_issued": "1",
+        "old_controls": 0,
+        "old_incompatible": 0,
+        "old_issued": 155,
+        "old_miss": 155,
+        "old_withheld": 3941,
+        "old_wrong": 155,
+        "old_wrong_given_issued": "1",
+        "pilot_conflict": 0,
+        "pilot_difference": 430,
+        "pilot_exceeded": 1,
+        "pilot_unresolved": 4095,
+        "pilot_within": 0,
+        "topup": 4096
+      },
+      "x": "1/2"
+    },
+    {
+      "action_hash": "aaaf40fae9f9f7b6c8540a2a79e656ada18bb25383cc628027f99b5cff4879c1",
+      "drift": "2/25",
+      "gap_ticks": 0,
+      "input_hash": "4c73ce5f09b502de085092cae31b0092b1754f8d438faceb05aeaf565e376158",
+      "name": "small",
+      "seed": 219421,
+      "simultaneous_ticks": {
+        "full_wrong": [
+          139489,
+          42338280
+        ],
+        "guard_issued": [
+          0,
+          25412678
+        ],
+        "guard_wrong": [
+          0,
+          25412678
+        ],
+        "joint_failure": [
+          412955,
+          47037755
+        ],
+        "no_alarm_wrong": [
+          1871936937,
+          2386883440
+        ],
+        "old_wrong": [
+          1899872711,
+          2417381579
+        ],
+        "topup": [
+          9974587322,
+          10000000000
+        ]
+      },
+      "stats": {
+        "blocked": 52,
+        "cases": 4096,
+        "final_conflict": 1,
+        "final_difference": 4088,
+        "final_exceeded": 448,
+        "final_unresolved": 3647,
+        "final_within": 0,
+        "full_controls": 8388608,
+        "full_incompatible": 0,
+        "full_issued": 4,
+        "full_miss": 4,
+        "full_withheld": 4092,
+        "full_wrong": 3,
+        "full_wrong_given_issued": "3/4",
+        "guard_controls": 8388608,
+        "guard_incompatible": 1,
+        "guard_issued": 0,
+        "guard_miss": 1,
+        "guard_withheld": 4096,
+        "guard_wrong": 0,
+        "guard_wrong_given_issued": null,
+        "joint_failure": 4,
+        "no_alarm_controls": 1048576,
+        "no_alarm_incompatible": 0,
+        "no_alarm_issued": 869,
+        "no_alarm_miss": 921,
+        "no_alarm_withheld": 3227,
+        "no_alarm_wrong": 869,
+        "no_alarm_wrong_given_issued": "1",
+        "old_controls": 0,
+        "old_incompatible": 0,
+        "old_issued": 881,
+        "old_miss": 881,
+        "old_withheld": 3215,
+        "old_wrong": 881,
+        "old_wrong_given_issued": "1",
+        "pilot_conflict": 0,
+        "pilot_difference": 1698,
+        "pilot_exceeded": 52,
+        "pilot_unresolved": 4044,
+        "pilot_within": 0,
+        "topup": 4096
+      },
+      "x": "1/2"
+    },
+    {
+      "action_hash": "0590757040c3bb4e61afec127e96e923cc79662e67435c69c86cf674d88cf44d",
+      "drift": "1/5",
+      "gap_ticks": 0,
+      "input_hash": "716297dd70402ecb6417ae5dfc2fcedf4e4c2a6debf07b06be3a367d1b67a2dd",
+      "name": "up",
+      "seed": 219421,
+      "simultaneous_ticks": {
+        "full_wrong": [
+          0,
+          25412678
+        ],
+        "guard_issued": [
+          150979361,
+          343946741
+        ],
+        "guard_wrong": [
+          0,
+          25412678
+        ],
+        "joint_failure": [
+          3698881,
+          68118484
+        ],
+        "no_alarm_wrong": [
+          636344404,
+          978391156
+        ],
+        "old_wrong": [
+          7291287088,
+          7831465962
+        ],
+        "topup": [
+          9974587322,
+          10000000000
+        ]
+      },
+      "stats": {
+        "blocked": 3649,
+        "cases": 4096,
+        "final_conflict": 0,
+        "final_difference": 4096,
+        "final_exceeded": 4096,
+        "final_unresolved": 0,
+        "final_within": 0,
+        "full_controls": 8388608,
+        "full_incompatible": 0,
+        "full_issued": 277,
+        "full_miss": 1,
+        "full_withheld": 3819,
+        "full_wrong": 0,
+        "full_wrong_given_issued": "0",
+        "guard_controls": 8388608,
+        "guard_incompatible": 0,
+        "guard_issued": 96,
+        "guard_miss": 1,
+        "guard_withheld": 4000,
+        "guard_wrong": 0,
+        "guard_wrong_given_issued": "0",
+        "joint_failure": 9,
+        "no_alarm_controls": 1048576,
+        "no_alarm_incompatible": 0,
+        "no_alarm_issued": 326,
+        "no_alarm_miss": 4096,
+        "no_alarm_withheld": 3770,
+        "no_alarm_wrong": 326,
+        "no_alarm_wrong_given_issued": "1",
+        "old_controls": 0,
+        "old_incompatible": 0,
+        "old_issued": 3100,
+        "old_miss": 4095,
+        "old_withheld": 996,
+        "old_wrong": 3100,
+        "old_wrong_given_issued": "1",
+        "pilot_conflict": 0,
+        "pilot_difference": 4089,
+        "pilot_exceeded": 3649,
+        "pilot_unresolved": 447,
+        "pilot_within": 0,
+        "topup": 4096
+      },
+      "x": "9/20"
+    },
+    {
+      "action_hash": "20c0f940807bc47dea8262e521a474351c3fbf82dd802f25ef40799aa70d8160",
+      "drift": "1/5",
+      "gap_ticks": 0,
+      "input_hash": "ee505e08df6527a0a05a802799a85e6dd7b276348de42c56c5aacd7b6b40fb4e",
+      "name": "down",
+      "seed": 219421,
+      "simultaneous_ticks": {
+        "full_wrong": [
+          0,
+          25412678
+        ],
+        "guard_issued": [
+          176602053,
+          381604170
+        ],
+        "guard_wrong": [
+          0,
+          25412678
+        ],
+        "joint_failure": [
+          3698881,
+          68118484
+        ],
+        "no_alarm_wrong": [
+          651738163,
+          997081849
+        ],
+        "old_wrong": [
+          7253406680,
+          7796303731
+        ],
+        "topup": [
+          9974587322,
+          10000000000
+        ]
+      },
+      "stats": {
+        "blocked": 3650,
+        "cases": 4096,
+        "final_conflict": 0,
+        "final_difference": 4096,
+        "final_exceeded": 4096,
+        "final_unresolved": 0,
+        "final_within": 0,
+        "full_controls": 8388608,
+        "full_incompatible": 0,
+        "full_issued": 272,
+        "full_miss": 2,
+        "full_withheld": 3824,
+        "full_wrong": 0,
+        "full_wrong_given_issued": "0",
+        "guard_controls": 8388608,
+        "guard_incompatible": 0,
+        "guard_issued": 109,
+        "guard_miss": 0,
+        "guard_withheld": 3987,
+        "guard_wrong": 0,
+        "guard_wrong_given_issued": "0",
+        "joint_failure": 9,
+        "no_alarm_controls": 1048576,
+        "no_alarm_incompatible": 0,
+        "no_alarm_issued": 333,
+        "no_alarm_miss": 4096,
+        "no_alarm_withheld": 3763,
+        "no_alarm_wrong": 333,
+        "no_alarm_wrong_given_issued": "1",
+        "old_controls": 0,
+        "old_incompatible": 0,
+        "old_issued": 3085,
+        "old_miss": 4096,
+        "old_withheld": 1011,
+        "old_wrong": 3085,
+        "old_wrong_given_issued": "1",
+        "pilot_conflict": 0,
+        "pilot_difference": 4087,
+        "pilot_exceeded": 3650,
+        "pilot_unresolved": 446,
+        "pilot_within": 0,
+        "topup": 4096
+      },
+      "x": "11/20"
+    },
+    {
+      "action_hash": "186bbacc850be5ec7e36914d89d66caed2124d4488770e04e4518d4bbcbffe33",
+      "drift": "23/25",
+      "gap_ticks": 0,
+      "input_hash": "78d1d20c254b836914133d33a5bf5874f0fa2be83ae999ffebd92eb8f323fdc3",
+      "name": "reversed",
+      "seed": 219421,
+      "simultaneous_ticks": {
+        "full_wrong": [
+          0,
+          25412678
+        ],
+        "guard_issued": [
+          9974587322,
+          10000000000
+        ],
+        "guard_wrong": [
+          0,
+          25412678
+        ],
+        "joint_failure": [
+          0,
+          25412678
+        ],
+        "no_alarm_wrong": [
+          0,
+          25412678
+        ],
+        "old_wrong": [
+          9974587322,
+          10000000000
+        ],
+        "topup": [
+          0,
+          25412678
+        ]
+      },
+      "stats": {
+        "blocked": 4096,
+        "cases": 4096,
+        "final_conflict": 0,
+        "final_difference": 4096,
+        "final_exceeded": 4096,
+        "final_unresolved": 0,
+        "final_within": 0,
+        "full_controls": 8388608,
+        "full_incompatible": 0,
+        "full_issued": 4096,
+        "full_miss": 2,
+        "full_withheld": 0,
+        "full_wrong": 0,
+        "full_wrong_given_issued": "0",
+        "guard_controls": 1048576,
+        "guard_incompatible": 0,
+        "guard_issued": 4096,
+        "guard_miss": 0,
+        "guard_withheld": 0,
+        "guard_wrong": 0,
+        "guard_wrong_given_issued": "0",
+        "joint_failure": 0,
+        "no_alarm_controls": 1048576,
+        "no_alarm_incompatible": 0,
+        "no_alarm_issued": 0,
+        "no_alarm_miss": 4096,
+        "no_alarm_withheld": 4096,
+        "no_alarm_wrong": 0,
+        "no_alarm_wrong_given_issued": null,
+        "old_controls": 0,
+        "old_incompatible": 0,
+        "old_issued": 4096,
+        "old_miss": 4096,
+        "old_withheld": 0,
+        "old_wrong": 4096,
+        "old_wrong_given_issued": "1",
+        "pilot_conflict": 0,
+        "pilot_difference": 4096,
+        "pilot_exceeded": 4096,
+        "pilot_unresolved": 0,
+        "pilot_within": 0,
+        "topup": 0
+      },
+      "x": "3/4"
+    },
+    {
+      "action_hash": "d5e4d5e7d9c4f9ad6ffa9b51bb5f84f23dc8534a7cf77a25466e450162098fd7",
+      "drift": "23/50",
+      "gap_ticks": 0,
+      "input_hash": "6770804fb47accecc6879754819bc3f7bfb5b8dc5d8e0774cfcada85b97e5109",
+      "name": "singular",
+      "seed": 219421,
+      "simultaneous_ticks": {
+        "full_wrong": [
+          0,
+          25412678
+        ],
+        "guard_issued": [
+          0,
+          25412678
+        ],
+        "guard_wrong": [
+          0,
+          25412678
+        ],
+        "joint_failure": [
+          2841792,
+          64121077
+        ],
+        "no_alarm_wrong": [
+          0,
+          25412678
+        ],
+        "old_wrong": [
+          139489,
+          42338280
+        ],
+        "topup": [
+          9974587322,
+          10000000000
+        ]
+      },
+      "stats": {
+        "blocked": 4096,
+        "cases": 4096,
+        "final_conflict": 1,
+        "final_difference": 4095,
+        "final_exceeded": 4095,
+        "final_unresolved": 0,
+        "final_within": 0,
+        "full_controls": 8388608,
+        "full_incompatible": 1,
+        "full_issued": 0,
+        "full_miss": 1,
+        "full_withheld": 4096,
+        "full_wrong": 0,
+        "full_wrong_given_issued": null,
+        "guard_controls": 8388608,
+        "guard_incompatible": 1,
+        "guard_issued": 0,
+        "guard_miss": 1,
+        "guard_withheld": 4096,
+        "guard_wrong": 0,
+        "guard_wrong_given_issued": null,
+        "joint_failure": 8,
+        "no_alarm_controls": 1048576,
+        "no_alarm_incompatible": 0,
+        "no_alarm_issued": 0,
+        "no_alarm_miss": 4096,
+        "no_alarm_withheld": 4096,
+        "no_alarm_wrong": 0,
+        "no_alarm_wrong_given_issued": null,
+        "old_controls": 0,
+        "old_incompatible": 0,
+        "old_issued": 6,
+        "old_miss": 4096,
+        "old_withheld": 4090,
+        "old_wrong": 3,
+        "old_wrong_given_issued": "1/2",
+        "pilot_conflict": 0,
+        "pilot_difference": 4096,
+        "pilot_exceeded": 4096,
+        "pilot_unresolved": 0,
+        "pilot_within": 0,
+        "topup": 4096
+      },
+      "x": "3/4"
+    },
+    {
+      "action_hash": "b34ec1d42e67e99ee87c68c7f17783986837037434f8b61f093bdce5375b51f7",
+      "drift": "0",
+      "gap_ticks": 0,
+      "input_hash": "161eb414fac67ed45b533bd65fee3ec2f64641db2626aa7a437d7096d8db2909",
+      "name": "clean",
+      "seed": 219421,
+      "simultaneous_ticks": {
+        "full_wrong": [
+          15260822,
+          105092770
+        ],
+        "guard_issued": [
+          13931377,
+          101566236
+        ],
+        "guard_wrong": [
+          3698881,
+          68118484
+        ],
+        "joint_failure": [
+          13931377,
+          101566236
+        ],
+        "no_alarm_wrong": [
+          19407535,
+          115517363
+        ],
+        "old_wrong": [
+          19407535,
+          115517363
+        ],
+        "topup": [
+          9974587322,
+          10000000000
+        ]
+      },
+      "stats": {
+        "blocked": 0,
+        "cases": 4096,
+        "final_conflict": 0,
+        "final_difference": 0,
+        "final_exceeded": 0,
+        "final_unresolved": 0,
+        "final_within": 4096,
+        "full_controls": 8388608,
+        "full_incompatible": 0,
+        "full_issued": 34,
+        "full_miss": 34,
+        "full_withheld": 4062,
+        "full_wrong": 19,
+        "full_wrong_given_issued": "19/34",
+        "guard_controls": 8388608,
+        "guard_incompatible": 0,
+        "guard_issued": 18,
+        "guard_miss": 18,
+        "guard_withheld": 4078,
+        "guard_wrong": 9,
+        "guard_wrong_given_issued": "1/2",
+        "joint_failure": 18,
+        "no_alarm_controls": 1048576,
+        "no_alarm_incompatible": 0,
+        "no_alarm_issued": 36,
+        "no_alarm_miss": 36,
+        "no_alarm_withheld": 4060,
+        "no_alarm_wrong": 22,
+        "no_alarm_wrong_given_issued": "11/18",
+        "old_controls": 0,
+        "old_incompatible": 0,
+        "old_issued": 36,
+        "old_miss": 36,
+        "old_withheld": 4060,
+        "old_wrong": 22,
+        "old_wrong_given_issued": "11/18",
+        "pilot_conflict": 0,
+        "pilot_difference": 0,
+        "pilot_exceeded": 0,
+        "pilot_unresolved": 874,
+        "pilot_within": 3222,
+        "topup": 4096
+      },
+      "x": "1/2"
+    },
+    {
+      "action_hash": "7399853780f174d73d99a5b4f58c50fc5469b4a141c782187bb43c3e4432bd6a",
+      "drift": "0",
+      "gap_ticks": 0,
+      "input_hash": "8953b757b02ae550d276673e7adb2e5f2a295b477f54c6f6de67015cb52876cd",
+      "name": "twin",
+      "seed": 219421,
+      "simultaneous_ticks": {
+        "full_wrong": [
+          0,
+          25412678
+        ],
+        "guard_issued": [
+          5813455743,
+          6426535754
+        ],
+        "guard_wrong": [
+          0,
+          25412678
+        ],
+        "joint_failure": [
+          139489,
+          42338280
+        ],
+        "no_alarm_wrong": [
+          0,
+          25412678
+        ],
+        "old_wrong": [
+          0,
+          25412678
+        ],
+        "topup": [
+          9128874688,
+          9451156351
+        ]
+      },
+      "stats": {
+        "blocked": 0,
+        "cases": 4096,
+        "final_conflict": 0,
+        "final_difference": 3,
+        "final_exceeded": 0,
+        "final_unresolved": 802,
+        "final_within": 3294,
+        "full_controls": 8388608,
+        "full_incompatible": 0,
+        "full_issued": 3116,
+        "full_miss": 3,
+        "full_withheld": 980,
+        "full_wrong": 0,
+        "full_wrong_given_issued": "0",
+        "guard_controls": 7876096,
+        "guard_incompatible": 0,
+        "guard_issued": 2508,
+        "guard_miss": 0,
+        "guard_withheld": 1588,
+        "guard_wrong": 0,
+        "guard_wrong_given_issued": "0",
+        "joint_failure": 3,
+        "no_alarm_controls": 1048576,
+        "no_alarm_incompatible": 0,
+        "no_alarm_issued": 3100,
+        "no_alarm_miss": 3,
+        "no_alarm_withheld": 996,
+        "no_alarm_wrong": 0,
+        "no_alarm_wrong_given_issued": "0",
+        "old_controls": 0,
+        "old_incompatible": 0,
+        "old_issued": 3100,
+        "old_miss": 3,
+        "old_withheld": 996,
+        "old_wrong": 0,
+        "old_wrong_given_issued": "0",
+        "pilot_conflict": 0,
+        "pilot_difference": 1,
+        "pilot_exceeded": 0,
+        "pilot_unresolved": 4096,
+        "pilot_within": 0,
+        "topup": 3810
+      },
+      "x": "131/230"
+    },
+    {
+      "action_hash": "7399853780f174d73d99a5b4f58c50fc5469b4a141c782187bb43c3e4432bd6a",
+      "drift": "0",
+      "gap_ticks": 0,
+      "input_hash": "8953b757b02ae550d276673e7adb2e5f2a295b477f54c6f6de67015cb52876cd",
+      "name": "hidden",
+      "seed": 219421,
+      "simultaneous_ticks": {
+        "full_wrong": [
+          7331722141,
+          7868943029
+        ],
+        "guard_issued": [
+          5813455743,
+          6426535754
+        ],
+        "guard_wrong": [
+          5813455743,
+          6426535754
+        ],
+        "joint_failure": [
+          9952962245,
+          9999587045
+        ],
+        "no_alarm_wrong": [
+          7291287088,
+          7831465962
+        ],
+        "old_wrong": [
+          7291287088,
+          7831465962
+        ],
+        "topup": [
+          9128874688,
+          9451156351
+        ]
+      },
+      "stats": {
+        "blocked": 0,
+        "cases": 4096,
+        "final_conflict": 0,
+        "final_difference": 3,
+        "final_exceeded": 0,
+        "final_unresolved": 802,
+        "final_within": 3294,
+        "full_controls": 8388608,
+        "full_incompatible": 0,
+        "full_issued": 3116,
+        "full_miss": 4096,
+        "full_withheld": 980,
+        "full_wrong": 3116,
+        "full_wrong_given_issued": "1",
+        "guard_controls": 7876096,
+        "guard_incompatible": 0,
+        "guard_issued": 2508,
+        "guard_miss": 4092,
+        "guard_withheld": 1588,
+        "guard_wrong": 2508,
+        "guard_wrong_given_issued": "1",
+        "joint_failure": 4092,
+        "no_alarm_controls": 1048576,
+        "no_alarm_incompatible": 0,
+        "no_alarm_issued": 3100,
+        "no_alarm_miss": 4095,
+        "no_alarm_withheld": 996,
+        "no_alarm_wrong": 3100,
+        "no_alarm_wrong_given_issued": "1",
+        "old_controls": 0,
+        "old_incompatible": 0,
+        "old_issued": 3100,
+        "old_miss": 4095,
+        "old_withheld": 996,
+        "old_wrong": 3100,
+        "old_wrong_given_issued": "1",
+        "pilot_conflict": 0,
+        "pilot_difference": 1,
+        "pilot_exceeded": 0,
+        "pilot_unresolved": 4096,
+        "pilot_within": 0,
+        "topup": 3810
+      },
+      "x": "9/20"
+    },
+    {
+      "action_hash": "023ffe14323a8e1357bdbf4972e50f3851e91fd096ef04c0627dab1de7a1c439",
+      "drift": "0",
+      "gap_ticks": 2000000000,
+      "input_hash": "8953b757b02ae550d276673e7adb2e5f2a295b477f54c6f6de67015cb52876cd",
+      "name": "protected",
+      "seed": 219421,
+      "simultaneous_ticks": {
+        "full_wrong": [
+          7331722141,
+          7868943029
+        ],
+        "guard_issued": [
+          0,
+          25412678
+        ],
+        "guard_wrong": [
+          0,
+          25412678
+        ],
+        "joint_failure": [
+          139489,
+          42338280
+        ],
+        "no_alarm_wrong": [
+          7291287088,
+          7831465962
+        ],
+        "old_wrong": [
+          7291287088,
+          7831465962
+        ],
+        "topup": [
+          9974587322,
+          10000000000
+        ]
+      },
+      "stats": {
+        "blocked": 0,
+        "cases": 4096,
+        "final_conflict": 0,
+        "final_difference": 3,
+        "final_exceeded": 0,
+        "final_unresolved": 549,
+        "final_within": 3547,
+        "full_controls": 8388608,
+        "full_incompatible": 0,
+        "full_issued": 3116,
+        "full_miss": 4096,
+        "full_withheld": 980,
+        "full_wrong": 3116,
+        "full_wrong_given_issued": "1",
+        "guard_controls": 8388608,
+        "guard_incompatible": 0,
+        "guard_issued": 0,
+        "guard_miss": 0,
+        "guard_withheld": 4096,
+        "guard_wrong": 0,
+        "guard_wrong_given_issued": null,
+        "joint_failure": 3,
+        "no_alarm_controls": 1048576,
+        "no_alarm_incompatible": 0,
+        "no_alarm_issued": 3100,
+        "no_alarm_miss": 4095,
+        "no_alarm_withheld": 996,
+        "no_alarm_wrong": 3100,
+        "no_alarm_wrong_given_issued": "1",
+        "old_controls": 0,
+        "old_incompatible": 0,
+        "old_issued": 3100,
+        "old_miss": 4095,
+        "old_withheld": 996,
+        "old_wrong": 3100,
+        "old_wrong_given_issued": "1",
+        "pilot_conflict": 0,
+        "pilot_difference": 1,
+        "pilot_exceeded": 0,
+        "pilot_unresolved": 4096,
+        "pilot_within": 0,
+        "topup": 4096
+      },
+      "x": "9/20"
+    }
+  ],
+  "protocol": "6f33c3879c902f60e94d9afcc7651299bdae7364170f7bd0687ea54c7683539b",
+  "sample_size": 4096
+}

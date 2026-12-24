@@ -1,6 +1,18 @@
 # AXIOM 0.29.0rc1 · Portable verification
 
-Extract this directory and use Python 3.12 from its root. No package installation, network, solver or Lean toolchain is required. Keep the standalone modules together. The records are synthetic.
+Extract this directory and use Python 3.12 from its root. No package installation, network, solver or Lean toolchain is required. Keep the standalone modules together. The calibration guard uses an offline mixture of archived IBM records. The other examples are synthetic.
+
+## Check calibration before issuing a direction
+
+~~~sh
+python -I -S standalone/guard.py results/guard/plan.json results/guard/counts.json
+python -I -S standalone/guard.py results/guard/plan.json results/guard/counts.json --assume-model --check results/guard/pilot.json
+python -I -S standalone/guard.py results/guard/plan.json results/guard/counts.json --assume-model --increment results/guard/increment.json --check results/guard/final.json
+~~~
+
+The first command withholds the decision. The next two reproduce the conditional calculation for a constructed Kingston mixture. The pilot calls for 3,968 additional controls per state. The final interval crosses 50%. The flag assumes preplanned binomial marginals, common current rates across looks, trustworthy labels and the declared maximum response gap between controls and source. It cannot verify these assumptions. The 5% budget is per experiment. Risk among decisions can be much higher.
+
+The guard counts are derived from [Samuel Stein, Zenodo 20768087](https://doi.org/10.5281/zenodo.20768087), CC BY 4.0. See NOTICE.
 
 ## Verify a saved interval
 

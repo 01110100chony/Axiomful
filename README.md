@@ -8,6 +8,18 @@ In the included synthetic example the raw frequency is 6,342 / 16,384. After acc
 
 **[Research scope](docs/release-readiness.md).** The statistical guarantees depend on the assumptions in each design. Hardware behavior, preparation fidelity and transfer between experiments require independent evidence. The repository includes simulated studies and a [labelled optical example](docs/optical.md).
 
+## When calibration may have changed
+
+[The calibration guard](docs/guard.md) compares historical and current binary responses, then uses current controls to decide whether the data support a direction. It can request one predetermined increase in calibration. A silent alarm alone cannot validate the historical response.
+
+On 80 retrospective IBM mixtures, blocking only on a large detected change left two of four historical mistakes. The guard matched the 56 decisions and 24 abstentions from full recalibration with 52.63% fewer labelled observations counted per case. This comparison reuses hardware records. It does not establish a future device's reliability.
+
+~~~sh
+python -m axiom guard results/guard/plan.json results/guard/counts.json
+~~~
+
+Direction is withheld by default. The [assumptions and worked example](docs/guard.md#run-the-guard) explain how to interpret this output.
+
 ## Can the same counts support a wrong decision?
 
 In a [retrospective study of 3,779,584 shots on three IBM processors](docs/ibm.md), the known command endpoint was inside 31 of 32 intervals with local calibration and 24 of 32 after transferring calibration between matched physical layouts. An exploratory follow-up built 80 mixtures from these measured records. Four of 61 transferred decisions were wrong. Local calibration issued 56 decisions with zero observed errors. These repeated cases share data and cannot certify future hardware.

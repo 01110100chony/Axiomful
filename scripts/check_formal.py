@@ -103,6 +103,7 @@ def main():
             for k in [
                 "standalone/verify.py",
                 "standalone/selective.py",
+                "standalone/guard.py",
                 "examples/binary/counts.json",
                 "examples/binary/certificate.json",
                 "standalone/temporal.py",

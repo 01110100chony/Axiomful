@@ -1,0 +1,29 @@
+{
+  "paths_per_profile": 44800,
+  "probabilities": {
+    "protected": {
+      "issued": "0",
+      "joint_failure": "0",
+      "topup": "1",
+      "wrong": "0"
+    },
+    "reversed": {
+      "issued": "0",
+      "joint_failure": "1113032156915677003776/9094947017729282379150390625",
+      "topup": "1",
+      "wrong": "0"
+    },
+    "tie": {
+      "issued": "0",
+      "joint_failure": "0",
+      "topup": "1",
+      "wrong": "0"
+    },
+    "up": {
+      "issued": "0",
+      "joint_failure": "0",
+      "topup": "1",
+      "wrong": "0"
+    }
+  }
+}

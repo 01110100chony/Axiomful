@@ -2112,6 +2112,51 @@
       "Quot.sound",
       "propext"
     ],
+    "Axiom.Guard.at_look": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Guard.shift": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Guard.maximum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Guard.tolerance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Guard.gap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Guard.covered": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Guard.one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Guard.allocation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Axiom.Guard.simultaneous": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
     "Axiom.Binomial.downhill_next": [],
     "Axiom.Adaptive.baseline_charge": [],
     "Axiom.Adaptive.ticks_bounds": [],
@@ -2123,7 +2168,7 @@
     "Axiom.Paired.equal_cost": []
   },
   "sha256_lf": {
-    "formal/Audit.lean": "f4fe37747afdce0d7c3f1f3280610d51caefa94775c8224a50e3371787c540b6",
+    "formal/Audit.lean": "0fa92e99781a6763a4e981ef283478cc21badaf88e9dd50b9cfb1c3baa7ec439",
     "formal/Axiom/AdaptiveControls.lean": "5179199f46ac882cc43a09b27af7c79ae9f9e06a0590cc44e2929cf9ac37369f",
     "formal/Axiom/AdaptiveRisk.lean": "73f186edc05aacccd21b09efce56f09cbe04a238ecefc9d96a187e5908534f18",
     "formal/Axiom/Adversarial.lean": "fc4db69ca2ea5b50a82bdd782a686bee54cfbbf247ccac3603ea3e328f5bcdf6",
@@ -2138,6 +2183,7 @@
     "formal/Axiom/BlindIdentity.lean": "b82ff01399c2bec04d0b9257558a6d306e615c4a6ccc351772737a7676d99839",
     "formal/Axiom/BlindInteger.lean": "df60340a5dcfab44fb4eb10f701666d0166fda279d160b5816dea46e0a70fdaf",
     "formal/Axiom/BlindSignal.lean": "09e86c30a7a6bf5f16a49e92e067231576401c138f6617fc60b2155d5cefd40f",
+    "formal/Axiom/CalibrationGuard.lean": "9feb85e25a39bbb67a7d483f8c5c93f031278a91254adc496b6f7db488601616",
     "formal/Axiom/Certificate.lean": "c30396f4747e62375400b8483bb2fadeab29689674b74dd100411f1f3b6ca53b",
     "formal/Axiom/Challenge.lean": "109a8f28b91f51e0b4c4bceb21af99abc8836e34b328cb33a90449b4f4aebd59",
     "formal/Axiom/ChallengeRisk.lean": "306ad6bd47fa8b488e2cf28193b9f5b51c20a7e7fd28b142bb93dbcda2b4051b",
@@ -2178,7 +2224,7 @@
     "formal/Axiom/TemporalRisk.lean": "582d47930a7499f53b6be1ba25d8262c6de74a15cde6757c0b77358df24c8972",
     "formal/Axiom/TrialLaw.lean": "772039ef674d96f323fb419bc5f920181954280e5486a8ab39fe55f7f6271063",
     "formal/Axiom/TwoPrefix.lean": "407d429caa7bc14f09d5f83b14d3899d0b04e12acd8728e7a9be3148a628bf7b",
-    "formal/Axiom.lean": "3a313a8b14115a9a6db2808e29c0a3cacfda3315baa063daec78deadc761a2e6",
+    "formal/Axiom.lean": "9d58128f27600d839b4431f25577839d861cff138f3e7b126c639ea923f9a9b0",
     "formal/CheckAdaptive.lean": "0e4211897bc8a52bb1aa8cfd122ba1f10eae98e57e839cc442e12f76d36013e2",
     "formal/CheckBlind.lean": "4f31dffc4a389cb0173febd236b0e0e7c6507d93d12452f504aae9a733038661",
     "formal/CheckChallenge.lean": "c23172f1c6baf54180a8e059a50d1363fc3701cdae5affdf70200044ab2f43db",
@@ -2191,6 +2237,7 @@
     "formal/lake-manifest.json": "e2a149730c615e6ef7a08f7820138cf7fd42df958b26aff015b4ab0ab6585f7e",
     "standalone/verify.py": "761d885b92668e8e6b567b2963df71c3094b7d27f0516bfc8ed2ee06fe702fec",
     "standalone/selective.py": "a0f44846b6864ec6726a29c02c0e63e1bfddbffca2f807c39603ddfde3aaf2b7",
+    "standalone/guard.py": "6a120ff6edad543172ea461b2c1c6a06072f7818072d8f7d4486233afc0a4ff4",
     "examples/binary/counts.json": "5950b8db30e8484ea02bfb5d58b5fad859d95041ea0951046216f40277082808",
     "examples/binary/certificate.json": "5d08a12debd9efdf92da5d87cbd02cf4b5337d9cfe205fdefabdfa461b332c72",
     "standalone/temporal.py": "d9512840ddf5af17876c267b3174a0439bb83243876e02a10f40ec97bb33921d",
@@ -2221,7 +2268,7 @@
     "experiments/controls/evaluate.py": "7090fe899e8bac130f444f5fbe0c8e67446005a0cb3f23d8d4b938a721a40855",
     "results/formal/paired.json": "d6d68b78f328685c1269dbadf13678f56ae943099d65755def1f8a55019c162b",
     "scripts/formal.py": "d4a7a0362ccd0a98fb5e18534891e0f7f008dbab959a08cc33bdc79cbb454b6c",
-    "scripts/check_formal.py": "c77f591878a36acf041c4ff58027a640e6c769e708b3403ef19790fc83fc3e0f",
+    "scripts/check_formal.py": "207f06f5d24aa85c9022fcb14810ce54ef836d9afe4eb15288fb071034b65a3e",
     "scripts/check_tails.py": "a766412e72198689f7308c3e1afe47e375f2de3b1f20aa34895c584d39e1db7a",
     "scripts/check_adaptive.py": "34320922d9907745bb9712d333684bbdbb6deb5b8712021352dcc3fb3edf0ec0",
     "results/formal/fixtures.json": "465f72dfab22adcac74b65d743b2b4dfb55e3649fe1183be8a9541f37dd7b853",

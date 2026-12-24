@@ -6,6 +6,8 @@ The [0.20 extension](binomial-tails.md) proves the integer binomial test and dis
 
 ## What is proved
 
+The [calibration guard](guard.md) adds a [two-look theorem](../formal/Axiom/CalibrationGuard.lean) for seven marginal count laws. It bounds both the uncertainty in historical response changes and threshold errors under an externally justified source-to-control gap.
+
 The main result is `Axiom.Certificate.sound`. For arbitrary finite numbers of measured outcomes and prepared states, consider a certificate accepted by the Lean predicate `Valid`, a physical response and state distribution satisfying `Covered`, and any rational threshold p/q with q positive. An `above` conclusion implies that the true target fraction exceeds p/q. An `atOrBelow` conclusion implies that the true target fraction is at most p/q. An inconclusive report asserts neither inequality. The proof uses real unknowns and integer certificate data. There is no rationality assumption on the unknown population.
 
 There are three separate questions.

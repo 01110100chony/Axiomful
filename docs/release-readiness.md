@@ -50,6 +50,9 @@ python -m experiments.ibm.transfer
 python -m experiments.ibm.confirmed
 python -m experiments.ibm.crosscheck
 python -m experiments.ibm.figure
+python -m experiments.guard.run
+python -m experiments.guard.boundary
+python -m experiments.guard.crosscheck
 python -I -S scripts/check_early_cues.py
 python -I -S scripts/check_route_dependence.py
 python -m pytest -q -W error tests/test_interleaved_integration.py
