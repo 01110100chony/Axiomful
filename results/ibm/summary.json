@@ -1,0 +1,115 @@
+{
+  "hardware_shots": 3779584,
+  "paired": {
+    "randomized": {
+      "gained": 7,
+      "initial_covered": 1396,
+      "lost": 2,
+      "matched": 1408,
+      "reference": "ordered"
+    },
+    "transfer": {
+      "gained": 0,
+      "initial_covered": 35,
+      "lost": 7,
+      "matched": 36,
+      "reference": "pure",
+      "unmatched_snapshots": 334
+    }
+  },
+  "protocol_sha256": "aa8182d5585c7ee051bfc86f6cdd4c482f65fe67c156a80dc98f6c85452f3357",
+  "results": {
+    "ordered/binary": {
+      "cases": 1408,
+      "covered": 1396,
+      "inconclusive": 433,
+      "inverse_abstained": 0,
+      "inverse_wrong": 163,
+      "issued": 975,
+      "max_absolute_shift": null,
+      "mean_width": "0.0701063752938",
+      "raw_wrong": 265,
+      "refused": 0,
+      "rejections": null,
+      "wrong": 0,
+      "wrong_given_issued": "0"
+    },
+    "pure/binary": {
+      "cases": 704,
+      "covered": 684,
+      "inconclusive": 0,
+      "inverse_abstained": 0,
+      "inverse_wrong": 0,
+      "issued": 696,
+      "max_absolute_shift": "0.0595703125",
+      "mean_width": "0.0140417657017",
+      "raw_wrong": 0,
+      "refused": 8,
+      "rejections": 12,
+      "wrong": 0,
+      "wrong_given_issued": "0"
+    },
+    "randomized/archive_13": {
+      "cases": 1408,
+      "covered": 1408,
+      "inconclusive": 702,
+      "inverse_abstained": 0,
+      "inverse_wrong": 182,
+      "issued": 706,
+      "max_absolute_shift": null,
+      "mean_width": "0.214749961897",
+      "raw_wrong": 263,
+      "refused": 0,
+      "rejections": null,
+      "wrong": 0,
+      "wrong_given_issued": "0"
+    },
+    "randomized/archive_5": {
+      "cases": 1408,
+      "covered": 1408,
+      "inconclusive": 545,
+      "inverse_abstained": 0,
+      "inverse_wrong": 182,
+      "issued": 863,
+      "max_absolute_shift": null,
+      "mean_width": "0.132847110588",
+      "raw_wrong": 263,
+      "refused": 0,
+      "rejections": null,
+      "wrong": 0,
+      "wrong_given_issued": "0"
+    },
+    "randomized/binary": {
+      "cases": 1408,
+      "covered": 1401,
+      "inconclusive": 424,
+      "inverse_abstained": 0,
+      "inverse_wrong": 182,
+      "issued": 984,
+      "max_absolute_shift": null,
+      "mean_width": "0.0699511968183",
+      "raw_wrong": 263,
+      "refused": 0,
+      "rejections": null,
+      "wrong": 0,
+      "wrong_given_issued": "0"
+    },
+    "transfer/binary": {
+      "cases": 36,
+      "covered": 28,
+      "inconclusive": 0,
+      "inverse_abstained": 0,
+      "inverse_wrong": 0,
+      "issued": 32,
+      "max_absolute_shift": "0.21240234375",
+      "mean_width": "0.0118554316635",
+      "raw_wrong": 0,
+      "refused": 4,
+      "rejections": 8,
+      "wrong": 0,
+      "wrong_given_issued": "0"
+    }
+  },
+  "scope": "Command labels only. Constructed mixtures. No hardware risk certification.",
+  "shots_sha256": "b89e50a47ae2826928d54ceaf030e684339e1968b9f487ae379de98baf144fa9"
+}

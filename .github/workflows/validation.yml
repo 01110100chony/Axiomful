@@ -49,3 +49,9 @@ jobs:
       - run: python -m experiments.binary.exact
       - run: python -m experiments.selective.run
       - run: python -I -S experiments/selective/crosscheck.py
+      - run: python -m experiments.ibm.run
+      - run: python -m experiments.ibm.transfer
+      - run: python -m experiments.ibm.confirmed
+      - run: python -m experiments.ibm.crosscheck
+      - run: python -m experiments.ibm.figure
+      - run: python -I -S standalone/verify.py results/ibm/certificate.json --counts results/ibm/counts.json --threshold 0.5

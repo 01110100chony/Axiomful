@@ -4,3 +4,10 @@ Copyright 2026 AXIOM contributors
 This distribution includes the AXIOM implementation, mathematical proofs,
 experimental protocols and synthetic results. The original Unfold pilot
 archive, its source files and the local project brief are excluded.
+
+The IBM study in results/ibm uses Samuel Stein's IBM repetition-code
+dataset v0.1 (2026), https://doi.org/10.5281/zenodo.20768087, under
+Creative Commons Attribution 4.0, https://creativecommons.org/licenses/by/4.0/.
+AXIOM selects one chain per snapshot, decodes by majority, packs the
+resulting bit streams and derives split counts, mixtures and analyses.
+The derived data retain this attribution and CC BY 4.0 license.

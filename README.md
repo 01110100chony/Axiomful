@@ -8,6 +8,17 @@ In the included synthetic example the raw frequency is 6,342 / 16,384. After acc
 
 **[Research scope](docs/release-readiness.md).** The statistical guarantees depend on the assumptions in each design. Hardware behavior, preparation fidelity and transfer between experiments require independent evidence. The repository includes simulated studies and a [labelled optical example](docs/optical.md).
 
+## Can the same counts support a wrong decision?
+
+In a [retrospective study of 3,779,584 shots on three IBM processors](docs/ibm.md), the known command endpoint was inside 31 of 32 intervals with local calibration and 24 of 32 after transferring calibration between matched physical layouts. An exploratory follow-up built 80 mixtures from these measured records. Four of 61 transferred decisions were wrong. Local calibration issued 56 decisions with zero observed errors. These repeated cases share data and cannot certify future hardware.
+
+Try a known 45% mixing probability on IBM Kingston measurements. Both certificates check out. The first abstains. The second uses another snapshot's calibration and incorrectly declares a probability above 50%.
+
+~~~sh
+python -I -S standalone/verify.py results/ibm/same_proof.json --counts results/ibm/same_counts.json --threshold 0.5
+python -I -S standalone/verify.py results/ibm/other_proof.json --counts results/ibm/other_counts.json --threshold 0.5
+~~~
+
 ## How reliable are the decisions you keep?
 
 A 5% per-experiment error guarantee can coexist with **79.84% wrong among rare decisions** in a specific asymmetric model at the threshold. The [selective risk guide](docs/selective.md) explains the impossibility of a nontrivial uniform solution with finite binary counts and documents two supported routes.

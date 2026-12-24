@@ -1,0 +1,45 @@
+{
+  "plan_sha256": "51fc79a58c1187aee5c3b0b99cdfe910b2aad85337e9d14a3eb073b064b2734c",
+  "results": {
+    "other_0": {
+      "cases": 90,
+      "covered": 74,
+      "inconclusive": 22,
+      "issued": 68,
+      "mean_width": "0.0661687241407",
+      "refused": 0,
+      "wrong": 4,
+      "wrong_given_issued": "0.0588235294118"
+    },
+    "other_10": {
+      "cases": 90,
+      "covered": 84,
+      "inconclusive": 51,
+      "issued": 39,
+      "mean_width": "0.197723776360",
+      "refused": 0,
+      "wrong": 1,
+      "wrong_given_issued": "0.0256410256410"
+    },
+    "other_5": {
+      "cases": 90,
+      "covered": 81,
+      "inconclusive": 39,
+      "issued": 51,
+      "mean_width": "0.131911330875",
+      "refused": 0,
+      "wrong": 2,
+      "wrong_given_issued": "0.0392156862745"
+    },
+    "same_0": {
+      "cases": 90,
+      "covered": 90,
+      "inconclusive": 27,
+      "issued": 63,
+      "mean_width": "0.0659809708277",
+      "refused": 0,
+      "wrong": 0,
+      "wrong_given_issued": "0"
+    }
+  }
+}

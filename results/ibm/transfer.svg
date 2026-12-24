@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="504" viewBox="0 0 980 504" role="img">
+<title>All four wrong decisions after changing calibration</title>
+<desc>Intervals for the same readout counts using the local or a matched external calibration. Dots mark the known probability. All four transferred intervals exclude it on the wrong side of one half.</desc>
+<rect width="980" height="504" rx="12" fill="#f7f9fc"/>
+<g font-family="Arial, sans-serif" fill="#192e46" font-size="15">
+<text x="26" y="36" font-size="24" font-weight="bold">When the same counts give a wrong direction</text>
+<text x="26" y="62" >All four errors among 61 transferred decisions on 80 constructed mixtures. Selected after analysis.</text>
+<text x="26" y="96" font-weight="bold">Source / calibration</text>
+<text x="812" y="96" font-weight="bold">Decision</text>
+<text x="232.0" y="96" text-anchor="middle">35%</text>
+<path d="M232.0 108 V422" stroke="#dae0eb" stroke-width="1.4"/>
+<text x="319.5" y="96" text-anchor="middle">40%</text>
+<path d="M319.5 108 V422" stroke="#dae0eb" stroke-width="1.4"/>
+<text x="407.0" y="96" text-anchor="middle">45%</text>
+<path d="M407.0 108 V422" stroke="#dae0eb" stroke-width="1.4"/>
+<text x="494.5" y="96" text-anchor="middle">50%</text>
+<path d="M494.5 108 V422" stroke="#263c56" stroke-width="1.4"/>
+<text x="582.0" y="96" text-anchor="middle">55%</text>
+<path d="M582.0 108 V422" stroke="#dae0eb" stroke-width="1.4"/>
+<text x="669.5" y="96" text-anchor="middle">60%</text>
+<path d="M669.5 108 V422" stroke="#dae0eb" stroke-width="1.4"/>
+<text x="757.0" y="96" text-anchor="middle">65%</text>
+<path d="M757.0 108 V422" stroke="#dae0eb" stroke-width="1.4"/>
+<text x="26" y="136" font-weight="bold">Kingston   4 / 5</text>
+<text x="26" y="161" >Input 45%</text>
+<path d="M389.313 131 v10 m0 -5 H507.808 m0 -5 v10" stroke="#04776f" stroke-width="4" fill="none"/>
+<text x="812" y="141" fill="#04776f">inconclusive</text>
+<circle cx="407.0" cy="136" r="5" fill="#142335" stroke="white" stroke-width="1"/>
+<path d="M580.908 156 v10 m0 -5 H663.759 m0 -5 v10" stroke="#bd3f27" stroke-width="4" fill="none"/>
+<text x="812" y="166" fill="#bd3f27">above</text>
+<circle cx="407.0" cy="161" r="5" fill="#142335" stroke="white" stroke-width="1"/>
+<text x="26" y="215" font-weight="bold">Kingston   4 / 5</text>
+<text x="26" y="240" >Input 50%</text>
+<path d="M473.274 210 v10 m0 -5 H587.482 m0 -5 v10" stroke="#04776f" stroke-width="4" fill="none"/>
+<text x="812" y="220" fill="#04776f">inconclusive</text>
+<circle cx="494.5" cy="215" r="5" fill="#142335" stroke="white" stroke-width="1"/>
+<path d="M648.872 235 v10 m0 -5 H730.183 m0 -5 v10" stroke="#bd3f27" stroke-width="4" fill="none"/>
+<text x="812" y="245" fill="#bd3f27">above</text>
+<circle cx="494.5" cy="240" r="5" fill="#142335" stroke="white" stroke-width="1"/>
+<text x="26" y="294" font-weight="bold">Kingston   5 / 4</text>
+<text x="26" y="319" >Input 55%</text>
+<path d="M551.458 289 v10 m0 -5 H634.857 m0 -5 v10" stroke="#04776f" stroke-width="4" fill="none"/>
+<text x="812" y="299" fill="#04776f">above</text>
+<circle cx="582.0" cy="294" r="5" fill="#142335" stroke="white" stroke-width="1"/>
+<path d="M352.932 314 v10 m0 -5 H473.140 m0 -5 v10" stroke="#bd3f27" stroke-width="4" fill="none"/>
+<text x="812" y="324" fill="#bd3f27">at or below</text>
+<circle cx="582.0" cy="319" r="5" fill="#142335" stroke="white" stroke-width="1"/>
+<text x="26" y="373" font-weight="bold">Pittsburgh   6 / 5</text>
+<text x="26" y="398" >Input 50%</text>
+<path d="M439.806 368 v10 m0 -5 H526.867 m0 -5 v10" stroke="#04776f" stroke-width="4" fill="none"/>
+<text x="812" y="378" fill="#04776f">inconclusive</text>
+<circle cx="494.5" cy="373" r="5" fill="#142335" stroke="white" stroke-width="1"/>
+<path d="M499.729 393 v10 m0 -5 H574.110 m0 -5 v10" stroke="#bd3f27" stroke-width="4" fill="none"/>
+<text x="812" y="403" fill="#bd3f27">above</text>
+<circle cx="494.5" cy="398" r="5" fill="#142335" stroke="white" stroke-width="1"/>
+<text x="26" y="452" fill="#04776f" font-weight="bold">Upper interval     Same snapshot</text>
+<text x="337" y="452" fill="#bd3f27" font-weight="bold">Lower interval     Other snapshot</text>
+<text x="661" y="452" font-weight="bold">Dot     Known mixing probability</text>
+<text x="26" y="482" >IBM repetition-code records, d = 9, 9 rounds. Job numbers are local to each device and configuration.</text>
+</g></svg>

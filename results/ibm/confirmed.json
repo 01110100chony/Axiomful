@@ -1,0 +1,188 @@
+{
+  "different_command_layouts": [
+    "ibm_kingston/d11_r11/job_6",
+    "ibm_kingston/d7_r7/job_5",
+    "ibm_pittsburgh/d5_r1/job_4",
+    "ibm_pittsburgh/d5_r3/job_4",
+    "ibm_pittsburgh/d5_r5/job_4",
+    "ibm_pittsburgh/d5_r7/job_1",
+    "ibm_pittsburgh/d7_r1/job_5",
+    "ibm_pittsburgh/d7_r3/job_5",
+    "ibm_pittsburgh/d7_r5/job_5",
+    "ibm_pittsburgh/d7_r7/job_5",
+    "ibm_pittsburgh/d7_r7/job_6"
+  ],
+  "excluded": [
+    "ibm_kingston/d11_r11/job_6",
+    "ibm_kingston/d7_r7/job_5",
+    "ibm_pittsburgh/d5_r1/job_4",
+    "ibm_pittsburgh/d5_r3/job_4",
+    "ibm_pittsburgh/d5_r5/job_4",
+    "ibm_pittsburgh/d5_r7/job_1",
+    "ibm_pittsburgh/d7_r1/job_5",
+    "ibm_pittsburgh/d7_r3/job_5",
+    "ibm_pittsburgh/d7_r5/job_5",
+    "ibm_pittsburgh/d7_r7/job_5",
+    "ibm_pittsburgh/d7_r7/job_6"
+  ],
+  "exploratory": {
+    "plan_sha256": "51fc79a58c1187aee5c3b0b99cdfe910b2aad85337e9d14a3eb073b064b2734c",
+    "results": {
+      "other_0": {
+        "cases": 80,
+        "covered": 64,
+        "inconclusive": 19,
+        "issued": 61,
+        "mean_width": "0.0662936724546",
+        "refused": 0,
+        "wrong": 4,
+        "wrong_given_issued": "0.0655737704918"
+      },
+      "other_10": {
+        "cases": 80,
+        "covered": 74,
+        "inconclusive": 45,
+        "issued": 35,
+        "mean_width": "0.197032037689",
+        "refused": 0,
+        "wrong": 1,
+        "wrong_given_issued": "0.0285714285714"
+      },
+      "other_5": {
+        "cases": 80,
+        "covered": 71,
+        "inconclusive": 34,
+        "issued": 46,
+        "mean_width": "0.131145821686",
+        "refused": 0,
+        "wrong": 2,
+        "wrong_given_issued": "0.0434782608696"
+      },
+      "same_0": {
+        "cases": 80,
+        "covered": 80,
+        "inconclusive": 24,
+        "issued": 56,
+        "mean_width": "0.0660859881750",
+        "refused": 0,
+        "wrong": 0,
+        "wrong_given_issued": "0"
+      }
+    }
+  },
+  "hardware_shots": 3681280,
+  "layout_confirmed": 341,
+  "paired": {
+    "randomized": {
+      "gained": 7,
+      "initial_covered": 1352,
+      "lost": 2,
+      "matched": 1364,
+      "reference": "ordered"
+    },
+    "transfer": {
+      "gained": 0,
+      "initial_covered": 31,
+      "lost": 7,
+      "matched": 32,
+      "reference": "pure",
+      "unmatched_snapshots": 325
+    }
+  },
+  "protocol_sha256": "aa8182d5585c7ee051bfc86f6cdd4c482f65fe67c156a80dc98f6c85452f3357",
+  "results": {
+    "ordered/binary": {
+      "cases": 1364,
+      "covered": 1352,
+      "inconclusive": 420,
+      "inverse_abstained": 0,
+      "inverse_wrong": 158,
+      "issued": 944,
+      "max_absolute_shift": null,
+      "mean_width": "0.0704564969757",
+      "raw_wrong": 258,
+      "refused": 0,
+      "rejections": null,
+      "wrong": 0,
+      "wrong_given_issued": "0"
+    },
+    "pure/binary": {
+      "cases": 682,
+      "covered": 662,
+      "inconclusive": 0,
+      "inverse_abstained": 0,
+      "inverse_wrong": 0,
+      "issued": 674,
+      "max_absolute_shift": "0.0595703125",
+      "mean_width": "0.0141861001253",
+      "raw_wrong": 0,
+      "refused": 8,
+      "rejections": 12,
+      "wrong": 0,
+      "wrong_given_issued": "0"
+    },
+    "randomized/archive_13": {
+      "cases": 1364,
+      "covered": 1364,
+      "inconclusive": 680,
+      "inverse_abstained": 0,
+      "inverse_wrong": 176,
+      "issued": 684,
+      "max_absolute_shift": null,
+      "mean_width": "0.215540846318",
+      "raw_wrong": 256,
+      "refused": 0,
+      "rejections": null,
+      "wrong": 0,
+      "wrong_given_issued": "0"
+    },
+    "randomized/archive_5": {
+      "cases": 1364,
+      "covered": 1364,
+      "inconclusive": 528,
+      "inverse_abstained": 0,
+      "inverse_wrong": 176,
+      "issued": 836,
+      "max_absolute_shift": null,
+      "mean_width": "0.133322009345",
+      "raw_wrong": 256,
+      "refused": 0,
+      "rejections": null,
+      "wrong": 0,
+      "wrong_given_issued": "0"
+    },
+    "randomized/binary": {
+      "cases": 1364,
+      "covered": 1357,
+      "inconclusive": 412,
+      "inverse_abstained": 0,
+      "inverse_wrong": 176,
+      "issued": 952,
+      "max_absolute_shift": null,
+      "mean_width": "0.0702962807776",
+      "raw_wrong": 256,
+      "refused": 0,
+      "rejections": null,
+      "wrong": 0,
+      "wrong_given_issued": "0"
+    },
+    "transfer/binary": {
+      "cases": 32,
+      "covered": 24,
+      "inconclusive": 0,
+      "inverse_abstained": 0,
+      "inverse_wrong": 0,
+      "issued": 28,
+      "max_absolute_shift": "0.21240234375",
+      "mean_width": "0.0117727497732",
+      "raw_wrong": 0,
+      "refused": 4,
+      "rejections": 8,
+      "wrong": 0,
+      "wrong_given_issued": "0"
+    }
+  },
+  "scope": "Post hoc restriction to confirmed measurement maps. Original Fisher budgets retained.",
+  "shots_sha256": "b89e50a47ae2826928d54ceaf030e684339e1968b9f487ae379de98baf144fa9",
+  "wiring_sha256": "368064212eca68f87a335b5f09ba67118b7f0982dd27dd12d0e702ffa3bba342"
+}

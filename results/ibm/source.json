@@ -1,0 +1,30 @@
+{
+  "attribution": "Samuel Stein (2026), Zenodo 20768087 v0.1, CC BY 4.0. One chain per snapshot, final data majority, packed in file order.",
+  "sha256": "b89e50a47ae2826928d54ceaf030e684339e1968b9f487ae379de98baf144fa9",
+  "sources": {
+    "ibm_fez": {
+      "chain_samples": 1099776,
+      "md5": "27ce2827dde0713a436179121bfd7173",
+      "sha256": "61ce8e64d45efb1bb4fd8bd883a6bd9232fb0f3d577a3be6bb945e6fb422dfbe",
+      "shots": 164864,
+      "snapshots": 41,
+      "url": "https://zenodo.org/records/20768087/files/ibm_fez.tar.gz?download=1"
+    },
+    "ibm_kingston": {
+      "chain_samples": 10280960,
+      "md5": "7ed09b461e962c174cedb6c7ee44018b",
+      "sha256": "ab250580a37a83103266eeed88633948b1cf1c52d4c99054a112f921a9a38b1a",
+      "shots": 1902592,
+      "snapshots": 155,
+      "url": "https://zenodo.org/records/20768087/files/ibm_kingston.tar.gz?download=1"
+    },
+    "ibm_pittsburgh": {
+      "chain_samples": 9273344,
+      "md5": "be1614be0ab19664517b760a8b2bf5bd",
+      "sha256": "853c1ab11b12da30cd9bd83f7e637f75666c8b39370f6edd410f4b9ec05d8dd7",
+      "shots": 1712128,
+      "snapshots": 156,
+      "url": "https://zenodo.org/records/20768087/files/ibm_pittsburgh.tar.gz?download=1"
+    }
+  }
+}

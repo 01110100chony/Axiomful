@@ -6,6 +6,8 @@ The target is a reproducible analysis that another numerical researcher can inst
 
 ## Acceptance checks
 
+The [IBM study](ibm.md) adds retrospective hardware records and tests of calibration transfer. The source labels specify logical commands. Its offline mixtures and file-order splits cannot establish live preparation fidelity or qualify a new device. Independent replay from the Zenodo tarballs includes a QASM map check. CI uses the packed records and stored maps.
+
 | Area | Required evidence for the local candidate | Failure criterion |
 |---|---|---|
 | Inference | Recompute the original counts and verify the three threshold outcomes using the installed wheel | Changed exact endpoints or any verdict mismatch |
@@ -43,6 +45,11 @@ python -m experiments.interleaved.run
 python -m experiments.binary.run
 python -m experiments.binary.exact
 python -m experiments.selective.run
+python -m experiments.ibm.run
+python -m experiments.ibm.transfer
+python -m experiments.ibm.confirmed
+python -m experiments.ibm.crosscheck
+python -m experiments.ibm.figure
 python -I -S scripts/check_early_cues.py
 python -I -S scripts/check_route_dependence.py
 python -m pytest -q -W error tests/test_interleaved_integration.py
