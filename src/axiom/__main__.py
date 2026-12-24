@@ -3,7 +3,7 @@ import json
 from pathlib import Path
 import sys
 
-from axiom_portable import guard, selective
+from axiom_portable import guard, selective, verification
 from axiom_portable.verify import POLICIES, inspect_proof, load
 from .adaptive import finish, plan
 from . import analysis, sizing
@@ -17,6 +17,7 @@ def main():
     subs = parser.add_subparsers(dest="action", required=True)
     analysis.add_commands(subs)
     guard.commands(subs.add_parser("guard", help="audit drift and request fresh controls"))
+    verification.commands(subs.add_parser("verification", help="audit ordinary acquisition events"))
     selective.commands(subs.add_parser("selective", help="certify or apply a selective risk rule"))
     size = subs.add_parser("size-selective", help="compare selective designs before sampling")
     size.add_argument("plan", type=Path)
@@ -76,6 +77,9 @@ def main():
     terminal.add_argument("increment", type=Path)
     args = parser.parse_args()
     try:
+        if args.action == "verification":
+            verification.execute(args)
+            return 0
         if args.action == "guard":
             guard.execute(args)
             return 0

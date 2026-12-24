@@ -1,6 +1,28 @@
 # AXIOM 0.29.0rc1 · Portable verification
 
-Extract this directory and use Python 3.12 from its root. No package installation, network, solver or Lean toolchain is required. Keep the standalone modules together. The calibration guard uses an offline mixture of archived IBM records. The other examples are synthetic.
+Extract this directory and use Python 3.12 from its root. No package installation, network, solver or Lean toolchain is required. Keep the standalone modules together. The calibration guard and verification use an offline mixture of archived IBM records. The other examples are synthetic.
+
+## Verify ordinary acquisition events
+
+~~~sh
+python -I -S standalone/verification.py audit results/verification/record.json results/verification/request.json results/verification/labels.json --assume-random-audit --check results/verification/report.json
+~~~
+
+The audit assumes a locked record, a single uniform sample without replacement within each readout and correct supplied labels. Omit the assertion and saved report check to validate the input structure alone. This Kingston example uses 512 labels to bound the maximum difference between realized response columns and the transferred calibration. Its lower limit exceeds five percentage points. The reported prevalence concerns the realized fraction of zero commands. The process model is left off. The sample cannot certify subsequent acquisitions.
+
+For a new study use the example record schema with the ordered binary readouts, two [zero count, total] calibration pairs, per-readout budget, threshold and tolerance fixed before sampling. Retain a stable mapping from stream positions to original event identifiers.
+
+~~~sh
+python -I -S standalone/verification.py draw record.json --out request.json
+python -I -S scripts/verification_labels.py record.json request.json --out lookup.csv
+~~~
+
+Fill the command column in lookup.csv from the original reference only, preserving the one-based positions, order and request digest. Enter 0, 1 or ? for an unknown label. Keep a record of the original draw and do not resample.
+
+~~~sh
+python -I -S scripts/verification_labels.py record.json request.json --filled lookup.csv --out labels.json
+python -I -S standalone/verification.py audit record.json request.json labels.json --assume-random-audit --out report.json
+~~~
 
 ## Check calibration before issuing a direction
 

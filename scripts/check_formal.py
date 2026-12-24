@@ -104,6 +104,7 @@ def main():
                 "standalone/verify.py",
                 "standalone/selective.py",
                 "standalone/guard.py",
+                "standalone/verification.py",
                 "examples/binary/counts.json",
                 "examples/binary/certificate.json",
                 "standalone/temporal.py",

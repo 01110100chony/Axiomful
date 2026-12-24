@@ -506,3 +506,11 @@ import Axiom
 #print axioms Axiom.Guard.one
 #print axioms Axiom.Guard.allocation
 #print axioms Axiom.Guard.simultaneous
+#print axioms Axiom.Verification.endpoints
+#print axioms Axiom.Verification.prevalence
+#print axioms Axiom.Verification.monotone
+#print axioms Axiom.Verification.response
+#print axioms Axiom.Verification.signed
+#print axioms Axiom.Verification.gap
+#print axioms Axiom.Verification.incomplete
+#print axioms Axiom.Verification.simultaneous

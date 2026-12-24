@@ -1,0 +1,82 @@
+{
+  "assumptions_verified": false,
+  "finite": {
+    "acquisition": [
+      [
+        "1671/1705",
+        "1"
+      ],
+      [
+        "391/2101",
+        "715/2391"
+      ]
+    ],
+    "calibration": [
+      [
+        "1019/1024",
+        "1019/1024"
+      ],
+      [
+        "117/4096",
+        "117/4096"
+      ]
+    ],
+    "command_given_readout": [
+      [
+        "1671/2386",
+        "1995/2386"
+      ],
+      [
+        "0",
+        "17/855"
+      ]
+    ],
+    "decision": "at_or_below",
+    "max_gap": [
+      "1355719/8605696",
+      "2648893/9793536"
+    ],
+    "prevalence": [
+      "1671/4096",
+      "2029/4096"
+    ],
+    "readout": [
+      "1193/2048",
+      "1193/2048"
+    ],
+    "signed": [
+      [
+        "-26291/1745920",
+        "5/1024"
+      ],
+      [
+        "1355719/8605696",
+        "2648893/9793536"
+      ]
+    ],
+    "status": "exceeded"
+  },
+  "iid_asserted": false,
+  "labels_sha256": "dc62ae317e38baa9fc9a18324c6e5b63cac11879ead803c2026da2139276982b",
+  "process": null,
+  "random_audit_asserted": true,
+  "record_sha256": "79821559417c08489eadca66f59e5de524b05cdef3503f202422d305817baf62",
+  "request_sha256": "69285c3c36da3f0698d45e871c7c24b5b9daf1f36da5c30239f813970dba014e",
+  "sample": [
+    [
+      256,
+      198,
+      0
+    ],
+    [
+      256,
+      0,
+      0
+    ]
+  ],
+  "tail": [
+    1,
+    280
+  ],
+  "version": "axiom/verification-1"
+}

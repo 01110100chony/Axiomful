@@ -1,0 +1,1854 @@
+{
+  "cells": [
+    {
+      "arm": "twin",
+      "criterion": true,
+      "h": 64,
+      "limits": {
+        "exceeded": [
+          0,
+          51844754
+        ],
+        "issued": [
+          577916989,
+          1070738691
+        ],
+        "joint_failure": [
+          38289371,
+          232246437
+        ],
+        "within": [
+          0,
+          51844754
+        ],
+        "wrong": [
+          0,
+          51844754
+        ]
+      },
+      "locked": "111b508b36036121b7f19faff155c175b466131a9fd14dc11c6e092afe6820f5",
+      "seed": 312731,
+      "stats": {
+        "exceeded": 0,
+        "issued": 164,
+        "joint_failure": 22,
+        "labels": 262144,
+        "n": 2048,
+        "ordinary_issued": 2048,
+        "ordinary_wrong": 0,
+        "unavailable": 0,
+        "unresolved": 2048,
+        "unsupported": 0,
+        "within": 0,
+        "wrong": 0
+      },
+      "streams": "6678c0e1eae109cba8bce6dc2f03c633b0de77bb2d6d05b97e4391fcf3b531c9"
+    },
+    {
+      "arm": "twin",
+      "criterion": true,
+      "h": 256,
+      "limits": {
+        "exceeded": [
+          0,
+          51844754
+        ],
+        "issued": [
+          8661139891,
+          9214430013
+        ],
+        "joint_failure": [
+          44013235,
+          245901015
+        ],
+        "within": [
+          121863020,
+          400775878
+        ],
+        "wrong": [
+          0,
+          51844754
+        ]
+      },
+      "locked": "111b508b36036121b7f19faff155c175b466131a9fd14dc11c6e092afe6820f5",
+      "seed": 312731,
+      "stats": {
+        "exceeded": 0,
+        "issued": 1835,
+        "joint_failure": 24,
+        "labels": 1048576,
+        "n": 2048,
+        "ordinary_issued": 2048,
+        "ordinary_wrong": 0,
+        "unavailable": 0,
+        "unresolved": 2000,
+        "unsupported": 0,
+        "within": 48,
+        "wrong": 0
+      },
+      "streams": "a8bd027e5762ed5b18f8e89613a3d77545a4e167b7c39d6e1743a3e91d51d45e"
+    },
+    {
+      "arm": "twin",
+      "criterion": true,
+      "h": 1024,
+      "limits": {
+        "exceeded": [
+          0,
+          51844754
+        ],
+        "issued": [
+          9948155246,
+          10000000000
+        ],
+        "joint_failure": [
+          49899347,
+          259396689
+        ],
+        "within": [
+          8424276902,
+          9024047051
+        ],
+        "wrong": [
+          0,
+          51844754
+        ]
+      },
+      "locked": "111b508b36036121b7f19faff155c175b466131a9fd14dc11c6e092afe6820f5",
+      "seed": 312731,
+      "stats": {
+        "exceeded": 0,
+        "issued": 2048,
+        "joint_failure": 26,
+        "labels": 4194304,
+        "n": 2048,
+        "ordinary_issued": 2048,
+        "ordinary_wrong": 0,
+        "unavailable": 0,
+        "unresolved": 257,
+        "unsupported": 0,
+        "within": 1791,
+        "wrong": 0
+      },
+      "streams": "a7e76d817903aa9a448d5e14a89cbefa0b357f41a99ccb9121b38b1808b26ab0"
+    },
+    {
+      "arm": "hidden",
+      "criterion": true,
+      "h": 64,
+      "limits": {
+        "exceeded": [
+          5771656692,
+          6646422326
+        ],
+        "issued": [
+          5509154,
+          129468675
+        ],
+        "joint_failure": [
+          38289371,
+          232246437
+        ],
+        "within": [
+          0,
+          51844754
+        ],
+        "wrong": [
+          0,
+          51844754
+        ]
+      },
+      "locked": "111b508b36036121b7f19faff155c175b466131a9fd14dc11c6e092afe6820f5",
+      "seed": 312731,
+      "stats": {
+        "exceeded": 1273,
+        "issued": 8,
+        "joint_failure": 22,
+        "labels": 262144,
+        "n": 2048,
+        "ordinary_issued": 2048,
+        "ordinary_wrong": 2048,
+        "unavailable": 0,
+        "unresolved": 775,
+        "unsupported": 0,
+        "within": 0,
+        "wrong": 0
+      },
+      "streams": "16178c9b15002caf8dc48c936b1819fb256118e665fb71113792e22f30cae495"
+    },
+    {
+      "arm": "hidden",
+      "criterion": true,
+      "h": 256,
+      "limits": {
+        "exceeded": [
+          9948155246,
+          10000000000
+        ],
+        "issued": [
+          590469459,
+          1087314324
+        ],
+        "joint_failure": [
+          41129800,
+          239094787
+        ],
+        "within": [
+          0,
+          51844754
+        ],
+        "wrong": [
+          0,
+          51844754
+        ]
+      },
+      "locked": "111b508b36036121b7f19faff155c175b466131a9fd14dc11c6e092afe6820f5",
+      "seed": 312731,
+      "stats": {
+        "exceeded": 2048,
+        "issued": 167,
+        "joint_failure": 23,
+        "labels": 1048576,
+        "n": 2048,
+        "ordinary_issued": 2048,
+        "ordinary_wrong": 2048,
+        "unavailable": 0,
+        "unresolved": 0,
+        "unsupported": 0,
+        "within": 0,
+        "wrong": 0
+      },
+      "streams": "a00a414d54ad59e27fb5adc45993bf2531808fb0e16830f103d8c48aa30fb8d5"
+    },
+    {
+      "arm": "hidden",
+      "criterion": true,
+      "h": 1024,
+      "limits": {
+        "exceeded": [
+          9948155246,
+          10000000000
+        ],
+        "issued": [
+          7310292040,
+          8069657824
+        ],
+        "joint_failure": [
+          38289371,
+          232246437
+        ],
+        "within": [
+          0,
+          51844754
+        ],
+        "wrong": [
+          0,
+          51844754
+        ]
+      },
+      "locked": "111b508b36036121b7f19faff155c175b466131a9fd14dc11c6e092afe6820f5",
+      "seed": 312731,
+      "stats": {
+        "exceeded": 2048,
+        "issued": 1578,
+        "joint_failure": 22,
+        "labels": 4194304,
+        "n": 2048,
+        "ordinary_issued": 2048,
+        "ordinary_wrong": 2048,
+        "unavailable": 0,
+        "unresolved": 0,
+        "unsupported": 0,
+        "within": 0,
+        "wrong": 0
+      },
+      "streams": "9c15d6de1417a2cd77e3c09145daa574317bf57733579e4dd0d25ae265b74e9a"
+    },
+    {
+      "arm": "unknown",
+      "criterion": true,
+      "h": 64,
+      "limits": {
+        "exceeded": [
+          0,
+          51844754
+        ],
+        "issued": [
+          0,
+          51844754
+        ],
+        "joint_failure": [
+          32748915,
+          218412172
+        ],
+        "within": [
+          0,
+          51844754
+        ],
+        "wrong": [
+          0,
+          51844754
+        ]
+      },
+      "locked": "111b508b36036121b7f19faff155c175b466131a9fd14dc11c6e092afe6820f5",
+      "seed": 312731,
+      "stats": {
+        "exceeded": 0,
+        "issued": 0,
+        "joint_failure": 20,
+        "labels": 262144,
+        "n": 2048,
+        "ordinary_issued": 2048,
+        "ordinary_wrong": 2048,
+        "unavailable": 30460,
+        "unresolved": 2048,
+        "unsupported": 0,
+        "within": 0,
+        "wrong": 0
+      },
+      "streams": "0932077e00c0677ed4ba19614f8012289e145983aba81081df8b53fe822d0462"
+    },
+    {
+      "arm": "unknown",
+      "criterion": true,
+      "h": 256,
+      "limits": {
+        "exceeded": [
+          0,
+          51844754
+        ],
+        "issued": [
+          0,
+          51844754
+        ],
+        "joint_failure": [
+          35494716,
+          225353243
+        ],
+        "within": [
+          0,
+          51844754
+        ],
+        "wrong": [
+          0,
+          51844754
+        ]
+      },
+      "locked": "111b508b36036121b7f19faff155c175b466131a9fd14dc11c6e092afe6820f5",
+      "seed": 312731,
+      "stats": {
+        "exceeded": 0,
+        "issued": 0,
+        "joint_failure": 21,
+        "labels": 1048576,
+        "n": 2048,
+        "ordinary_issued": 2048,
+        "ordinary_wrong": 2048,
+        "unavailable": 122957,
+        "unresolved": 2048,
+        "unsupported": 0,
+        "within": 0,
+        "wrong": 0
+      },
+      "streams": "5dec921715ba3d5896a7aa82d01cf880a5769a61da50f1d9ebf903cd5a4ab1ae"
+    },
+    {
+      "arm": "unknown",
+      "criterion": true,
+      "h": 1024,
+      "limits": {
+        "exceeded": [
+          0,
+          51844754
+        ],
+        "issued": [
+          0,
+          51844754
+        ],
+        "joint_failure": [
+          35494716,
+          225353243
+        ],
+        "within": [
+          0,
+          51844754
+        ],
+        "wrong": [
+          0,
+          51844754
+        ]
+      },
+      "locked": "111b508b36036121b7f19faff155c175b466131a9fd14dc11c6e092afe6820f5",
+      "seed": 312731,
+      "stats": {
+        "exceeded": 0,
+        "issued": 0,
+        "joint_failure": 21,
+        "labels": 4194304,
+        "n": 2048,
+        "ordinary_issued": 2048,
+        "ordinary_wrong": 2048,
+        "unavailable": 491215,
+        "unresolved": 2048,
+        "unsupported": 0,
+        "within": 0,
+        "wrong": 0
+      },
+      "streams": "b190e63363c2c4534f3241b81b90d65c9c59d9e5d62a18d8c35ba9c333be8407"
+    },
+    {
+      "arm": "falsified",
+      "criterion": null,
+      "h": 64,
+      "limits": {
+        "exceeded": [
+          0,
+          51844754
+        ],
+        "issued": [
+          4311775367,
+          5212377199
+        ],
+        "joint_failure": [
+          9948155246,
+          10000000000
+        ],
+        "within": [
+          0,
+          51844754
+        ],
+        "wrong": [
+          4311775367,
+          5212377199
+        ]
+      },
+      "locked": "111b508b36036121b7f19faff155c175b466131a9fd14dc11c6e092afe6820f5",
+      "seed": 312731,
+      "stats": {
+        "exceeded": 0,
+        "issued": 975,
+        "joint_failure": 2048,
+        "labels": 262144,
+        "n": 2048,
+        "ordinary_issued": 2048,
+        "ordinary_wrong": 2048,
+        "unavailable": 0,
+        "unresolved": 2048,
+        "unsupported": 0,
+        "within": 0,
+        "wrong": 975
+      },
+      "streams": "c3b67a182d52cfebe88e7203607de899e379bc35cd8f4e6fcd3dc101684aa1c9"
+    },
+    {
+      "arm": "falsified",
+      "criterion": null,
+      "h": 256,
+      "limits": {
+        "exceeded": [
+          0,
+          51844754
+        ],
+        "issued": [
+          9948155246,
+          10000000000
+        ],
+        "joint_failure": [
+          9948155246,
+          10000000000
+        ],
+        "within": [
+          1476792953,
+          2172174042
+        ],
+        "wrong": [
+          9948155246,
+          10000000000
+        ]
+      },
+      "locked": "111b508b36036121b7f19faff155c175b466131a9fd14dc11c6e092afe6820f5",
+      "seed": 312731,
+      "stats": {
+        "exceeded": 0,
+        "issued": 2048,
+        "joint_failure": 2048,
+        "labels": 1048576,
+        "n": 2048,
+        "ordinary_issued": 2048,
+        "ordinary_wrong": 2048,
+        "unavailable": 0,
+        "unresolved": 1678,
+        "unsupported": 0,
+        "within": 370,
+        "wrong": 2048
+      },
+      "streams": "9998fc726468b15e99f79d675561bd67371f427e0862122b861f3076021af956"
+    },
+    {
+      "arm": "falsified",
+      "criterion": null,
+      "h": 1024,
+      "limits": {
+        "exceeded": [
+          0,
+          51844754
+        ],
+        "issued": [
+          9948155246,
+          10000000000
+        ],
+        "joint_failure": [
+          9948155246,
+          10000000000
+        ],
+        "within": [
+          2289217255,
+          3088288065
+        ],
+        "wrong": [
+          9948155246,
+          10000000000
+        ]
+      },
+      "locked": "111b508b36036121b7f19faff155c175b466131a9fd14dc11c6e092afe6820f5",
+      "seed": 312731,
+      "stats": {
+        "exceeded": 0,
+        "issued": 2048,
+        "joint_failure": 2048,
+        "labels": 4194304,
+        "n": 2048,
+        "ordinary_issued": 2048,
+        "ordinary_wrong": 2048,
+        "unavailable": 0,
+        "unresolved": 1500,
+        "unsupported": 0,
+        "within": 548,
+        "wrong": 2048
+      },
+      "streams": "37e3afc3b788d7638a19360364aff3a1af4d419afba3cc7d368d20f553037306"
+    },
+    {
+      "arm": "boundary",
+      "criterion": true,
+      "h": 64,
+      "limits": {
+        "exceeded": [
+          0,
+          51844754
+        ],
+        "issued": [
+          0,
+          51844754
+        ],
+        "joint_failure": [
+          38289371,
+          232246437
+        ],
+        "within": [
+          0,
+          51844754
+        ],
+        "wrong": [
+          0,
+          51844754
+        ]
+      },
+      "locked": "a7dca035e0c17e95e47d477cba0c1f34b3325d4e06b012f430d6fddf1b02a82c",
+      "seed": 312731,
+      "stats": {
+        "exceeded": 0,
+        "issued": 0,
+        "joint_failure": 22,
+        "labels": 262144,
+        "n": 2048,
+        "ordinary_issued": 583,
+        "ordinary_wrong": 583,
+        "unavailable": 0,
+        "unresolved": 2048,
+        "unsupported": 0,
+        "within": 0,
+        "wrong": 0
+      },
+      "streams": "4880c15d0910e789502d5b3f87a13eb8c9e7b296d5fcba7b3015929d5442ab3d"
+    },
+    {
+      "arm": "boundary",
+      "criterion": true,
+      "h": 256,
+      "limits": {
+        "exceeded": [
+          0,
+          51844754
+        ],
+        "issued": [
+          0,
+          51844754
+        ],
+        "joint_failure": [
+          44013235,
+          245901015
+        ],
+        "within": [
+          0,
+          51844754
+        ],
+        "wrong": [
+          0,
+          51844754
+        ]
+      },
+      "locked": "a7dca035e0c17e95e47d477cba0c1f34b3325d4e06b012f430d6fddf1b02a82c",
+      "seed": 312731,
+      "stats": {
+        "exceeded": 0,
+        "issued": 0,
+        "joint_failure": 24,
+        "labels": 1048576,
+        "n": 2048,
+        "ordinary_issued": 583,
+        "ordinary_wrong": 583,
+        "unavailable": 0,
+        "unresolved": 2048,
+        "unsupported": 0,
+        "within": 0,
+        "wrong": 0
+      },
+      "streams": "8ae2507fb0f0c6a83c47f4522abc2269eb05c99a9471f0cbb0d780bd8ba0adc0"
+    },
+    {
+      "arm": "boundary",
+      "criterion": true,
+      "h": 1024,
+      "limits": {
+        "exceeded": [
+          0,
+          51844754
+        ],
+        "issued": [
+          0,
+          51844754
+        ],
+        "joint_failure": [
+          38289371,
+          232246437
+        ],
+        "within": [
+          0,
+          51844754
+        ],
+        "wrong": [
+          0,
+          51844754
+        ]
+      },
+      "locked": "a7dca035e0c17e95e47d477cba0c1f34b3325d4e06b012f430d6fddf1b02a82c",
+      "seed": 312731,
+      "stats": {
+        "exceeded": 0,
+        "issued": 0,
+        "joint_failure": 22,
+        "labels": 4194304,
+        "n": 2048,
+        "ordinary_issued": 583,
+        "ordinary_wrong": 583,
+        "unavailable": 0,
+        "unresolved": 2048,
+        "unsupported": 0,
+        "within": 0,
+        "wrong": 0
+      },
+      "streams": "0b52df671965a361cd595f3849544ab531376878d6c846dc1b359b71d2a42c1a"
+    },
+    {
+      "arm": "rare",
+      "criterion": true,
+      "h": 64,
+      "limits": {
+        "exceeded": [
+          7191619,
+          137472166
+        ],
+        "issued": [
+          9948155246,
+          10000000000
+        ],
+        "joint_failure": [
+          41129800,
+          239094787
+        ],
+        "within": [
+          0,
+          51844754
+        ],
+        "wrong": [
+          0,
+          51844754
+        ]
+      },
+      "locked": "fd32a74d8c7ba5a16426c9d2718a2d4bd971b16f6d124147b8db2d7ddc43ddd3",
+      "seed": 312731,
+      "stats": {
+        "exceeded": 9,
+        "issued": 2048,
+        "joint_failure": 23,
+        "labels": 262144,
+        "n": 2048,
+        "ordinary_issued": 2048,
+        "ordinary_wrong": 0,
+        "unavailable": 0,
+        "unresolved": 2039,
+        "unsupported": 0,
+        "within": 0,
+        "wrong": 0
+      },
+      "streams": "c3638c1e4a9cad72e884ded792018c5e7d9db3cf74ec692b61cda80f3453162c"
+    },
+    {
+      "arm": "rare",
+      "criterion": true,
+      "h": 256,
+      "limits": {
+        "exceeded": [
+          32748915,
+          218412172
+        ],
+        "issued": [
+          9948155246,
+          10000000000
+        ],
+        "joint_failure": [
+          41129800,
+          239094787
+        ],
+        "within": [
+          0,
+          51844754
+        ],
+        "wrong": [
+          0,
+          51844754
+        ]
+      },
+      "locked": "fd32a74d8c7ba5a16426c9d2718a2d4bd971b16f6d124147b8db2d7ddc43ddd3",
+      "seed": 312731,
+      "stats": {
+        "exceeded": 20,
+        "issued": 2048,
+        "joint_failure": 23,
+        "labels": 981671,
+        "n": 2048,
+        "ordinary_issued": 2048,
+        "ordinary_wrong": 0,
+        "unavailable": 0,
+        "unresolved": 2028,
+        "unsupported": 0,
+        "within": 0,
+        "wrong": 0
+      },
+      "streams": "bc7d61a4990640020c0a67a4d8008683123b468e44615d834b9a5e54a5e43b3b"
+    },
+    {
+      "arm": "rare",
+      "criterion": true,
+      "h": 1024,
+      "limits": {
+        "exceeded": [
+          409062942,
+          841527391
+        ],
+        "issued": [
+          9948155246,
+          10000000000
+        ],
+        "joint_failure": [
+          41129800,
+          239094787
+        ],
+        "within": [
+          0,
+          51844754
+        ],
+        "wrong": [
+          0,
+          51844754
+        ]
+      },
+      "locked": "fd32a74d8c7ba5a16426c9d2718a2d4bd971b16f6d124147b8db2d7ddc43ddd3",
+      "seed": 312731,
+      "stats": {
+        "exceeded": 123,
+        "issued": 2048,
+        "joint_failure": 23,
+        "labels": 2554680,
+        "n": 2048,
+        "ordinary_issued": 2048,
+        "ordinary_wrong": 0,
+        "unavailable": 0,
+        "unresolved": 1925,
+        "unsupported": 0,
+        "within": 0,
+        "wrong": 0
+      },
+      "streams": "213e74703e9c6d0a0c6d7ff039d100c052532cfd7d01709bb6e301004e3cbc8c"
+    },
+    {
+      "arm": "reversed",
+      "criterion": true,
+      "h": 64,
+      "limits": {
+        "exceeded": [
+          9948155246,
+          10000000000
+        ],
+        "issued": [
+          5509154,
+          129468675
+        ],
+        "joint_failure": [
+          32748915,
+          218412172
+        ],
+        "within": [
+          0,
+          51844754
+        ],
+        "wrong": [
+          0,
+          51844754
+        ]
+      },
+      "locked": "0b9b6c01088aae1da155183e66f21c4ebeade8851810e8dcf347312026d801cf",
+      "seed": 312731,
+      "stats": {
+        "exceeded": 2048,
+        "issued": 8,
+        "joint_failure": 20,
+        "labels": 262144,
+        "n": 2048,
+        "ordinary_issued": 1993,
+        "ordinary_wrong": 1993,
+        "unavailable": 0,
+        "unresolved": 0,
+        "unsupported": 0,
+        "within": 0,
+        "wrong": 0
+      },
+      "streams": "102210b39351679090ef7e69903182256e925ecfec42595e20d8e9555b914b64"
+    },
+    {
+      "arm": "reversed",
+      "criterion": true,
+      "h": 256,
+      "limits": {
+        "exceeded": [
+          9948155246,
+          10000000000
+        ],
+        "issued": [
+          2853207280,
+          3699335429
+        ],
+        "joint_failure": [
+          35494716,
+          225353243
+        ],
+        "within": [
+          0,
+          51844754
+        ],
+        "wrong": [
+          0,
+          51844754
+        ]
+      },
+      "locked": "0b9b6c01088aae1da155183e66f21c4ebeade8851810e8dcf347312026d801cf",
+      "seed": 312731,
+      "stats": {
+        "exceeded": 2048,
+        "issued": 669,
+        "joint_failure": 21,
+        "labels": 1048576,
+        "n": 2048,
+        "ordinary_issued": 1993,
+        "ordinary_wrong": 1993,
+        "unavailable": 0,
+        "unresolved": 0,
+        "unsupported": 0,
+        "within": 0,
+        "wrong": 0
+      },
+      "streams": "fb421bc7ba69ecbc16a769fa0420b840c23fdd474c75159b5cc18509548e2552"
+    },
+    {
+      "arm": "reversed",
+      "criterion": true,
+      "h": 1024,
+      "limits": {
+        "exceeded": [
+          9948155246,
+          10000000000
+        ],
+        "issued": [
+          9261044542,
+          9663109881
+        ],
+        "joint_failure": [
+          30055407,
+          211419830
+        ],
+        "within": [
+          0,
+          51844754
+        ],
+        "wrong": [
+          0,
+          51844754
+        ]
+      },
+      "locked": "0b9b6c01088aae1da155183e66f21c4ebeade8851810e8dcf347312026d801cf",
+      "seed": 312731,
+      "stats": {
+        "exceeded": 2048,
+        "issued": 1943,
+        "joint_failure": 19,
+        "labels": 4194304,
+        "n": 2048,
+        "ordinary_issued": 1993,
+        "ordinary_wrong": 1993,
+        "unavailable": 0,
+        "unresolved": 0,
+        "unsupported": 0,
+        "within": 0,
+        "wrong": 0
+      },
+      "streams": "a579e23376fa7e82251d93e932357919b844a658337d2e2ed875033fdca0d92f"
+    },
+    {
+      "arm": "twin",
+      "criterion": true,
+      "h": 64,
+      "limits": {
+        "exceeded": [
+          0,
+          51844754
+        ],
+        "issued": [
+          640907209,
+          1153390397
+        ],
+        "joint_failure": [
+          55930330,
+          272750485
+        ],
+        "within": [
+          0,
+          51844754
+        ],
+        "wrong": [
+          0,
+          51844754
+        ]
+      },
+      "locked": "2e2af9b04ce4b105e70f86a5fb85a7539b9023330d9cffb40c067f2259069dc7",
+      "seed": 859173,
+      "stats": {
+        "exceeded": 0,
+        "issued": 179,
+        "joint_failure": 28,
+        "labels": 262144,
+        "n": 2048,
+        "ordinary_issued": 2048,
+        "ordinary_wrong": 0,
+        "unavailable": 0,
+        "unresolved": 2048,
+        "unsupported": 0,
+        "within": 0,
+        "wrong": 0
+      },
+      "streams": "c7ffee27ee2f435a251a30c09f4f7696ba0355d1f8ecea50aa1ced46fa834714"
+    },
+    {
+      "arm": "twin",
+      "criterion": true,
+      "h": 256,
+      "limits": {
+        "exceeded": [
+          0,
+          51844754
+        ],
+        "issued": [
+          8585424694,
+          9154204915
+        ],
+        "joint_failure": [
+          46937173,
+          252667575
+        ],
+        "within": [
+          84522575,
+          331419063
+        ],
+        "wrong": [
+          0,
+          51844754
+        ]
+      },
+      "locked": "2e2af9b04ce4b105e70f86a5fb85a7539b9023330d9cffb40c067f2259069dc7",
+      "seed": 859173,
+      "stats": {
+        "exceeded": 0,
+        "issued": 1821,
+        "joint_failure": 25,
+        "labels": 1048576,
+        "n": 2048,
+        "ordinary_issued": 2048,
+        "ordinary_wrong": 0,
+        "unavailable": 0,
+        "unresolved": 2011,
+        "unsupported": 0,
+        "within": 37,
+        "wrong": 0
+      },
+      "streams": "62d0a99d1402b5a8b55537d40c9a82ea6cbcd12869f7da47e8655d624b032425"
+    },
+    {
+      "arm": "twin",
+      "criterion": true,
+      "h": 1024,
+      "limits": {
+        "exceeded": [
+          0,
+          51844754
+        ],
+        "issued": [
+          9948155246,
+          10000000000
+        ],
+        "joint_failure": [
+          44013235,
+          245901015
+        ],
+        "within": [
+          8354866553,
+          8967223180
+        ],
+        "wrong": [
+          0,
+          51844754
+        ]
+      },
+      "locked": "2e2af9b04ce4b105e70f86a5fb85a7539b9023330d9cffb40c067f2259069dc7",
+      "seed": 859173,
+      "stats": {
+        "exceeded": 0,
+        "issued": 2048,
+        "joint_failure": 24,
+        "labels": 4194304,
+        "n": 2048,
+        "ordinary_issued": 2048,
+        "ordinary_wrong": 0,
+        "unavailable": 0,
+        "unresolved": 270,
+        "unsupported": 0,
+        "within": 1778,
+        "wrong": 0
+      },
+      "streams": "c534fdfdde4bd8b91e9c2851a1ce547423360670b3f041bb54ead96831af8a17"
+    },
+    {
+      "arm": "hidden",
+      "criterion": true,
+      "h": 64,
+      "limits": {
+        "exceeded": [
+          5945724462,
+          6812244109
+        ],
+        "issued": [
+          1598945,
+          104229315
+        ],
+        "joint_failure": [
+          44013235,
+          245901015
+        ],
+        "within": [
+          0,
+          51844754
+        ],
+        "wrong": [
+          0,
+          51844754
+        ]
+      },
+      "locked": "2e2af9b04ce4b105e70f86a5fb85a7539b9023330d9cffb40c067f2259069dc7",
+      "seed": 859173,
+      "stats": {
+        "exceeded": 1308,
+        "issued": 5,
+        "joint_failure": 24,
+        "labels": 262144,
+        "n": 2048,
+        "ordinary_issued": 2048,
+        "ordinary_wrong": 2048,
+        "unavailable": 0,
+        "unresolved": 740,
+        "unsupported": 0,
+        "within": 0,
+        "wrong": 0
+      },
+      "streams": "a34fe16449ff1bdd4c038a0520556c513c3a6d84f39bc009289eb24d7d6b7975"
+    },
+    {
+      "arm": "hidden",
+      "criterion": true,
+      "h": 256,
+      "limits": {
+        "exceeded": [
+          9904759408,
+          9999220101
+        ],
+        "issued": [
+          557049653,
+          1043059530
+        ],
+        "joint_failure": [
+          44013235,
+          245901015
+        ],
+        "within": [
+          0,
+          51844754
+        ],
+        "wrong": [
+          0,
+          51844754
+        ]
+      },
+      "locked": "2e2af9b04ce4b105e70f86a5fb85a7539b9023330d9cffb40c067f2259069dc7",
+      "seed": 859173,
+      "stats": {
+        "exceeded": 2044,
+        "issued": 159,
+        "joint_failure": 24,
+        "labels": 1048576,
+        "n": 2048,
+        "ordinary_issued": 2048,
+        "ordinary_wrong": 2048,
+        "unavailable": 0,
+        "unresolved": 4,
+        "unsupported": 0,
+        "within": 0,
+        "wrong": 0
+      },
+      "streams": "cd7993a329dcccb422b84f1eb6666f55f4cb9b62151de6163996a1dad2445524"
+    },
+    {
+      "arm": "hidden",
+      "criterion": true,
+      "h": 1024,
+      "limits": {
+        "exceeded": [
+          9948155246,
+          10000000000
+        ],
+        "issued": [
+          6881213741,
+          7683014889
+        ],
+        "joint_failure": [
+          46937173,
+          252667575
+        ],
+        "within": [
+          0,
+          51844754
+        ],
+        "wrong": [
+          0,
+          51844754
+        ]
+      },
+      "locked": "2e2af9b04ce4b105e70f86a5fb85a7539b9023330d9cffb40c067f2259069dc7",
+      "seed": 859173,
+      "stats": {
+        "exceeded": 2048,
+        "issued": 1494,
+        "joint_failure": 25,
+        "labels": 4194304,
+        "n": 2048,
+        "ordinary_issued": 2048,
+        "ordinary_wrong": 2048,
+        "unavailable": 0,
+        "unresolved": 0,
+        "unsupported": 0,
+        "within": 0,
+        "wrong": 0
+      },
+      "streams": "f3c9eb9246f0620e8adc3411afdd91e5ac2d8235f7d5ef359a336249437f0638"
+    },
+    {
+      "arm": "unknown",
+      "criterion": true,
+      "h": 64,
+      "limits": {
+        "exceeded": [
+          0,
+          51844754
+        ],
+        "issued": [
+          0,
+          51844754
+        ],
+        "joint_failure": [
+          41129800,
+          239094787
+        ],
+        "within": [
+          0,
+          51844754
+        ],
+        "wrong": [
+          0,
+          51844754
+        ]
+      },
+      "locked": "2e2af9b04ce4b105e70f86a5fb85a7539b9023330d9cffb40c067f2259069dc7",
+      "seed": 859173,
+      "stats": {
+        "exceeded": 0,
+        "issued": 0,
+        "joint_failure": 23,
+        "labels": 262144,
+        "n": 2048,
+        "ordinary_issued": 2048,
+        "ordinary_wrong": 2048,
+        "unavailable": 30662,
+        "unresolved": 2048,
+        "unsupported": 0,
+        "within": 0,
+        "wrong": 0
+      },
+      "streams": "06465c04c468bedac933d724e15a781b046ace57c0128682807693cfe4dcccc1"
+    },
+    {
+      "arm": "unknown",
+      "criterion": true,
+      "h": 256,
+      "limits": {
+        "exceeded": [
+          0,
+          51844754
+        ],
+        "issued": [
+          0,
+          51844754
+        ],
+        "joint_failure": [
+          41129800,
+          239094787
+        ],
+        "within": [
+          0,
+          51844754
+        ],
+        "wrong": [
+          0,
+          51844754
+        ]
+      },
+      "locked": "2e2af9b04ce4b105e70f86a5fb85a7539b9023330d9cffb40c067f2259069dc7",
+      "seed": 859173,
+      "stats": {
+        "exceeded": 0,
+        "issued": 0,
+        "joint_failure": 23,
+        "labels": 1048576,
+        "n": 2048,
+        "ordinary_issued": 2048,
+        "ordinary_wrong": 2048,
+        "unavailable": 122809,
+        "unresolved": 2048,
+        "unsupported": 0,
+        "within": 0,
+        "wrong": 0
+      },
+      "streams": "89ae89374b4c37f3fb8f3731a352f35b61811940f53203c2374e73ea309c6faf"
+    },
+    {
+      "arm": "unknown",
+      "criterion": true,
+      "h": 1024,
+      "limits": {
+        "exceeded": [
+          0,
+          51844754
+        ],
+        "issued": [
+          0,
+          51844754
+        ],
+        "joint_failure": [
+          44013235,
+          245901015
+        ],
+        "within": [
+          0,
+          51844754
+        ],
+        "wrong": [
+          0,
+          51844754
+        ]
+      },
+      "locked": "2e2af9b04ce4b105e70f86a5fb85a7539b9023330d9cffb40c067f2259069dc7",
+      "seed": 859173,
+      "stats": {
+        "exceeded": 0,
+        "issued": 0,
+        "joint_failure": 24,
+        "labels": 4194304,
+        "n": 2048,
+        "ordinary_issued": 2048,
+        "ordinary_wrong": 2048,
+        "unavailable": 489949,
+        "unresolved": 2048,
+        "unsupported": 0,
+        "within": 0,
+        "wrong": 0
+      },
+      "streams": "95f4d8fdb2c410935d7e6c5b583dc6db72f6efba89ef314ffb21675d38ca4642"
+    },
+    {
+      "arm": "falsified",
+      "criterion": null,
+      "h": 64,
+      "limits": {
+        "exceeded": [
+          0,
+          51844754
+        ],
+        "issued": [
+          4442466863,
+          5343887342
+        ],
+        "joint_failure": [
+          9948155246,
+          10000000000
+        ],
+        "within": [
+          0,
+          51844754
+        ],
+        "wrong": [
+          4442466863,
+          5343887342
+        ]
+      },
+      "locked": "2e2af9b04ce4b105e70f86a5fb85a7539b9023330d9cffb40c067f2259069dc7",
+      "seed": 859173,
+      "stats": {
+        "exceeded": 0,
+        "issued": 1002,
+        "joint_failure": 2048,
+        "labels": 262144,
+        "n": 2048,
+        "ordinary_issued": 2048,
+        "ordinary_wrong": 2048,
+        "unavailable": 0,
+        "unresolved": 2048,
+        "unsupported": 0,
+        "within": 0,
+        "wrong": 1002
+      },
+      "streams": "9abb33606d2bb470550c28e3139797deffcb83541b2a1f82a913dba7cfbf5ba6"
+    },
+    {
+      "arm": "falsified",
+      "criterion": null,
+      "h": 256,
+      "limits": {
+        "exceeded": [
+          0,
+          51844754
+        ],
+        "issued": [
+          9948155246,
+          10000000000
+        ],
+        "joint_failure": [
+          9948155246,
+          10000000000
+        ],
+        "within": [
+          1508266073,
+          2208676080
+        ],
+        "wrong": [
+          9948155246,
+          10000000000
+        ]
+      },
+      "locked": "2e2af9b04ce4b105e70f86a5fb85a7539b9023330d9cffb40c067f2259069dc7",
+      "seed": 859173,
+      "stats": {
+        "exceeded": 0,
+        "issued": 2048,
+        "joint_failure": 2048,
+        "labels": 1048576,
+        "n": 2048,
+        "ordinary_issued": 2048,
+        "ordinary_wrong": 2048,
+        "unavailable": 0,
+        "unresolved": 1671,
+        "unsupported": 0,
+        "within": 377,
+        "wrong": 2048
+      },
+      "streams": "1dfcf0e0a410302c33be381b2eae759d6e29ead5b6e862e86a091672f1283b94"
+    },
+    {
+      "arm": "falsified",
+      "criterion": null,
+      "h": 1024,
+      "limits": {
+        "exceeded": [
+          0,
+          51844754
+        ],
+        "issued": [
+          9948155246,
+          10000000000
+        ],
+        "joint_failure": [
+          9948155246,
+          10000000000
+        ],
+        "within": [
+          2252227917,
+          3047589388
+        ],
+        "wrong": [
+          9948155246,
+          10000000000
+        ]
+      },
+      "locked": "2e2af9b04ce4b105e70f86a5fb85a7539b9023330d9cffb40c067f2259069dc7",
+      "seed": 859173,
+      "stats": {
+        "exceeded": 0,
+        "issued": 2048,
+        "joint_failure": 2048,
+        "labels": 4194304,
+        "n": 2048,
+        "ordinary_issued": 2048,
+        "ordinary_wrong": 2048,
+        "unavailable": 0,
+        "unresolved": 1508,
+        "unsupported": 0,
+        "within": 540,
+        "wrong": 2048
+      },
+      "streams": "f9b41dee7451dce7f97330bc083c58e016ba3ecb8c27db861737a6ab9db7b8c7"
+    },
+    {
+      "arm": "boundary",
+      "criterion": true,
+      "h": 64,
+      "limits": {
+        "exceeded": [
+          0,
+          51844754
+        ],
+        "issued": [
+          0,
+          51844754
+        ],
+        "joint_failure": [
+          65217413,
+          292545494
+        ],
+        "within": [
+          0,
+          51844754
+        ],
+        "wrong": [
+          0,
+          51844754
+        ]
+      },
+      "locked": "b6545055176c47cc79c90b5eb56230d53e00fee68278cad5e81b484bab8840b9",
+      "seed": 859173,
+      "stats": {
+        "exceeded": 0,
+        "issued": 0,
+        "joint_failure": 31,
+        "labels": 262144,
+        "n": 2048,
+        "ordinary_issued": 610,
+        "ordinary_wrong": 610,
+        "unavailable": 0,
+        "unresolved": 2048,
+        "unsupported": 0,
+        "within": 0,
+        "wrong": 0
+      },
+      "streams": "834e90baf48216d785edb80b7c9230633f2d29b8a37dd8312a7d48f5f76c60a9"
+    },
+    {
+      "arm": "boundary",
+      "criterion": true,
+      "h": 256,
+      "limits": {
+        "exceeded": [
+          0,
+          51844754
+        ],
+        "issued": [
+          0,
+          51844754
+        ],
+        "joint_failure": [
+          65217413,
+          292545494
+        ],
+        "within": [
+          0,
+          51844754
+        ],
+        "wrong": [
+          0,
+          51844754
+        ]
+      },
+      "locked": "b6545055176c47cc79c90b5eb56230d53e00fee68278cad5e81b484bab8840b9",
+      "seed": 859173,
+      "stats": {
+        "exceeded": 0,
+        "issued": 0,
+        "joint_failure": 31,
+        "labels": 1048576,
+        "n": 2048,
+        "ordinary_issued": 610,
+        "ordinary_wrong": 610,
+        "unavailable": 0,
+        "unresolved": 2048,
+        "unsupported": 0,
+        "within": 0,
+        "wrong": 0
+      },
+      "streams": "af11f5c7529c2781a275fa02d631ad9e61ec7532b80917875e936b45cb24a443"
+    },
+    {
+      "arm": "boundary",
+      "criterion": true,
+      "h": 1024,
+      "limits": {
+        "exceeded": [
+          0,
+          51844754
+        ],
+        "issued": [
+          0,
+          51844754
+        ],
+        "joint_failure": [
+          49899347,
+          259396689
+        ],
+        "within": [
+          0,
+          51844754
+        ],
+        "wrong": [
+          0,
+          51844754
+        ]
+      },
+      "locked": "b6545055176c47cc79c90b5eb56230d53e00fee68278cad5e81b484bab8840b9",
+      "seed": 859173,
+      "stats": {
+        "exceeded": 0,
+        "issued": 0,
+        "joint_failure": 26,
+        "labels": 4194304,
+        "n": 2048,
+        "ordinary_issued": 610,
+        "ordinary_wrong": 610,
+        "unavailable": 0,
+        "unresolved": 2048,
+        "unsupported": 0,
+        "within": 0,
+        "wrong": 0
+      },
+      "streams": "1ac8d6998168b24cc73ad91e46c13261148cc0125986c13e1f7a79dd54651a0b"
+    },
+    {
+      "arm": "rare",
+      "criterion": true,
+      "h": 64,
+      "limits": {
+        "exceeded": [
+          258774,
+          85816920
+        ],
+        "issued": [
+          9948155246,
+          10000000000
+        ],
+        "joint_failure": [
+          32748915,
+          218412172
+        ],
+        "within": [
+          0,
+          51844754
+        ],
+        "wrong": [
+          0,
+          51844754
+        ]
+      },
+      "locked": "40de84543839eab6c2d5b15cae2cf542c52623e2bc3d0a44ccd3812c1d8f148d",
+      "seed": 859173,
+      "stats": {
+        "exceeded": 3,
+        "issued": 2048,
+        "joint_failure": 20,
+        "labels": 262144,
+        "n": 2048,
+        "ordinary_issued": 2048,
+        "ordinary_wrong": 0,
+        "unavailable": 0,
+        "unresolved": 2045,
+        "unsupported": 0,
+        "within": 0,
+        "wrong": 0
+      },
+      "streams": "3004055f34b22253826e1f0f5529155b9ec86afc78c324cf85bcffc27fa8a3b4"
+    },
+    {
+      "arm": "rare",
+      "criterion": true,
+      "h": 256,
+      "limits": {
+        "exceeded": [
+          52897694,
+          266090378
+        ],
+        "issued": [
+          9948155246,
+          10000000000
+        ],
+        "joint_failure": [
+          30055407,
+          211419830
+        ],
+        "within": [
+          0,
+          51844754
+        ],
+        "wrong": [
+          0,
+          51844754
+        ]
+      },
+      "locked": "40de84543839eab6c2d5b15cae2cf542c52623e2bc3d0a44ccd3812c1d8f148d",
+      "seed": 859173,
+      "stats": {
+        "exceeded": 27,
+        "issued": 2048,
+        "joint_failure": 19,
+        "labels": 980694,
+        "n": 2048,
+        "ordinary_issued": 2048,
+        "ordinary_wrong": 0,
+        "unavailable": 0,
+        "unresolved": 2021,
+        "unsupported": 0,
+        "within": 0,
+        "wrong": 0
+      },
+      "streams": "3809dced5f5aa89b8d4e15dcd2d84b11c6ec11d873ff15a064d699c20c9e6c73"
+    },
+    {
+      "arm": "rare",
+      "criterion": true,
+      "h": 1024,
+      "limits": {
+        "exceeded": [
+          486638289,
+          948416432
+        ],
+        "issued": [
+          9948155246,
+          10000000000
+        ],
+        "joint_failure": [
+          30055407,
+          211419830
+        ],
+        "within": [
+          0,
+          51844754
+        ],
+        "wrong": [
+          0,
+          51844754
+        ]
+      },
+      "locked": "40de84543839eab6c2d5b15cae2cf542c52623e2bc3d0a44ccd3812c1d8f148d",
+      "seed": 859173,
+      "stats": {
+        "exceeded": 142,
+        "issued": 2048,
+        "joint_failure": 19,
+        "labels": 2553649,
+        "n": 2048,
+        "ordinary_issued": 2048,
+        "ordinary_wrong": 0,
+        "unavailable": 0,
+        "unresolved": 1906,
+        "unsupported": 0,
+        "within": 0,
+        "wrong": 0
+      },
+      "streams": "fba57df24c6fca2ea4c0dcbedac31e8629d8797d6f9869b3214633fbef9f7f97"
+    },
+    {
+      "arm": "reversed",
+      "criterion": true,
+      "h": 64,
+      "limits": {
+        "exceeded": [
+          9948155246,
+          10000000000
+        ],
+        "issued": [
+          7191619,
+          137472166
+        ],
+        "joint_failure": [
+          55930330,
+          272750485
+        ],
+        "within": [
+          0,
+          51844754
+        ],
+        "wrong": [
+          0,
+          51844754
+        ]
+      },
+      "locked": "6a7a187228c7b77cd7d28338f48232740a082150fc9df6ce2ba184843c98f67b",
+      "seed": 859173,
+      "stats": {
+        "exceeded": 2048,
+        "issued": 9,
+        "joint_failure": 28,
+        "labels": 262144,
+        "n": 2048,
+        "ordinary_issued": 1993,
+        "ordinary_wrong": 1993,
+        "unavailable": 0,
+        "unresolved": 0,
+        "unsupported": 0,
+        "within": 0,
+        "wrong": 0
+      },
+      "streams": "c76f09efe4abb153b7053abb62a8eeb51733a43fe268ff1497c7ef417980c81e"
+    },
+    {
+      "arm": "reversed",
+      "criterion": true,
+      "h": 256,
+      "limits": {
+        "exceeded": [
+          9948155246,
+          10000000000
+        ],
+        "issued": [
+          2890776213,
+          3739455248
+        ],
+        "joint_failure": [
+          58995531,
+          279378694
+        ],
+        "within": [
+          0,
+          51844754
+        ],
+        "wrong": [
+          0,
+          51844754
+        ]
+      },
+      "locked": "6a7a187228c7b77cd7d28338f48232740a082150fc9df6ce2ba184843c98f67b",
+      "seed": 859173,
+      "stats": {
+        "exceeded": 2048,
+        "issued": 677,
+        "joint_failure": 29,
+        "labels": 1048576,
+        "n": 2048,
+        "ordinary_issued": 1993,
+        "ordinary_wrong": 1993,
+        "unavailable": 0,
+        "unresolved": 0,
+        "unsupported": 0,
+        "within": 0,
+        "wrong": 0
+      },
+      "streams": "dec2e8da8cbb56816add9101436bb42205fa7e659509836e6b10394cdab661d0"
+    },
+    {
+      "arm": "reversed",
+      "criterion": true,
+      "h": 1024,
+      "limits": {
+        "exceeded": [
+          9948155246,
+          10000000000
+        ],
+        "issued": [
+          9186825247,
+          9611125865
+        ],
+        "joint_failure": [
+          65217413,
+          292545494
+        ],
+        "within": [
+          0,
+          51844754
+        ],
+        "wrong": [
+          0,
+          51844754
+        ]
+      },
+      "locked": "6a7a187228c7b77cd7d28338f48232740a082150fc9df6ce2ba184843c98f67b",
+      "seed": 859173,
+      "stats": {
+        "exceeded": 2048,
+        "issued": 1930,
+        "joint_failure": 31,
+        "labels": 4194304,
+        "n": 2048,
+        "ordinary_issued": 1993,
+        "ordinary_wrong": 1993,
+        "unavailable": 0,
+        "unresolved": 0,
+        "unsupported": 0,
+        "within": 0,
+        "wrong": 0
+      },
+      "streams": "d64b6771f7ee396533a4c6c0c4f956324a6dd9f4710a205ca1e76f5cbdfe61f6"
+    }
+  ],
+  "grid": 10000000000,
+  "tail": "1/42000"
+}

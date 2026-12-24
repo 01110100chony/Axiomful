@@ -8,6 +8,16 @@ In the included synthetic example the raw frequency is 6,342 / 16,384. After acc
 
 **[Research scope](docs/release-readiness.md).** The statistical guarantees depend on the assumptions in each design. Hardware behavior, preparation fidelity and transfer between experiments require independent evidence. The repository includes simulated studies and a [labelled optical example](docs/optical.md).
 
+## Does calibration describe ordinary acquisition events?
+
+With a trustworthy record of commands, [verify a random subset of the actual acquisition](docs/verification.md) after locking the readouts. AXIOM reports signed response changes by command and an interval for their maximum magnitude. The finite-record analysis tolerates arbitrary ordering and dependence in the locked events. Estimating process probabilities takes stronger assumptions.
+
+On 80 constructed IBM mixtures, the full reference labels showed 19 realized gaps above five percentage points with transferred calibration. Checking up to 256 labels per readout confirmed 10, leaving the other nine unresolved. None was certified within tolerance. Try the [Kingston example](docs/verification.md#run-the-audit).
+
+~~~sh
+python -m axiom verification audit results/verification/record.json results/verification/request.json results/verification/labels.json --assume-random-audit --check results/verification/report.json
+~~~
+
 ## When calibration may have changed
 
 [The calibration guard](docs/guard.md) compares historical and current binary responses, then uses current controls to decide whether the data support a direction. It can request one predetermined increase in calibration. A silent alarm alone cannot validate the historical response.

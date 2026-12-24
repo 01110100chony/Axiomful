@@ -1,0 +1,76 @@
+{
+  "local/1024": {
+    "actual_over": 0,
+    "cases": 80,
+    "issued": 75,
+    "labels": 125019,
+    "missed": 0,
+    "process_unresolved": 22,
+    "process_within": 58,
+    "unresolved": 3,
+    "within": 77,
+    "wrong": 0
+  },
+  "local/256": {
+    "actual_over": 0,
+    "cases": 80,
+    "issued": 69,
+    "labels": 39972,
+    "missed": 0,
+    "process_unresolved": 50,
+    "process_within": 30,
+    "unresolved": 26,
+    "within": 54,
+    "wrong": 0
+  },
+  "local/64": {
+    "actual_over": 0,
+    "cases": 80,
+    "issued": 46,
+    "labels": 10240,
+    "missed": 0,
+    "process_unresolved": 80,
+    "unresolved": 80,
+    "wrong": 0
+  },
+  "transferred/1024": {
+    "actual_over": 19,
+    "cases": 80,
+    "exceeded": 12,
+    "issued": 75,
+    "labels": 125019,
+    "missed": 0,
+    "process_exceeded": 10,
+    "process_unresolved": 22,
+    "process_within": 48,
+    "unresolved": 8,
+    "within": 60,
+    "wrong": 0
+  },
+  "transferred/256": {
+    "actual_over": 19,
+    "cases": 80,
+    "exceeded": 10,
+    "issued": 69,
+    "labels": 39972,
+    "missed": 0,
+    "process_exceeded": 10,
+    "process_unresolved": 45,
+    "process_within": 25,
+    "unresolved": 23,
+    "within": 47,
+    "wrong": 0
+  },
+  "transferred/64": {
+    "actual_over": 19,
+    "cases": 80,
+    "exceeded": 8,
+    "issued": 46,
+    "labels": 10240,
+    "missed": 0,
+    "process_exceeded": 6,
+    "process_unresolved": 74,
+    "unresolved": 72,
+    "wrong": 0
+  }
+}

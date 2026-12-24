@@ -57,4 +57,7 @@ jobs:
       - run: python -m experiments.guard.run
       - run: python -m experiments.guard.boundary
       - run: python -m experiments.guard.crosscheck
+      - run: python -m experiments.verification.run
+      - run: python -m experiments.verification.crosscheck
+      - run: python -m experiments.verification.power
       - run: python -I -S standalone/verify.py results/ibm/certificate.json --counts results/ibm/counts.json --threshold 0.5

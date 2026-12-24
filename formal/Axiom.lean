@@ -21,3 +21,4 @@ public import Axiom.BinaryGrid
 public import Axiom.BinaryExample
 public import Axiom.SelectiveBoundary
 public import Axiom.CalibrationGuard
+public import Axiom.Verification

@@ -6,6 +6,8 @@ An old calibration can give a numerically valid proof and a wrong direction. We 
 
 ## Scope
 
+To estimate a source-to-control gap when ordinary acquisition commands can be verified, see the [post-acquisition verification study](verification.md). Its fixed-record bound concerns the observed table. Its process calculation uses a joint budget for the audit and inference. Substituting an estimated gap as a fixed input here would ignore its sampling risk.
+
 Use this policy for two commands, two measured outcomes and the strict question $x>t$ about the probability of command zero. Use the regular [binary calculation](binary.md) for a fixed one-look experiment with an established calibration. The guard is opt-in and does not change earlier certificates.
 
 We assume seven fixed-size counts with binomial marginals. These are one source count, two historical control counts, two current pilot counts and two cumulative current counts including the pilot. Each count is the number of zero readouts. The pilot and cumulative samples must have the same underlying response per command. A potential full sample must be defined even if acquisition stops early. Each stream has a prescribed size before inspecting outcomes. The seven counts may be dependent. The result does not assume a binomial law conditional on the decision to continue.

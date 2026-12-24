@@ -22,6 +22,7 @@ SOURCES = (
     "interleaved",
     "selective",
     "guard",
+    "verification",
 )
 
 
@@ -51,6 +52,11 @@ def metadata():
     require(len(expected) == len(deps) and set(expected) == set(deps), "stale audit inventory")
     require("formal/Axiom/Interleaved.lean" in audit["sha256_lf"], "missing proof fingerprint")
     require("Axiom.Interleaved.joint" in deps, "no joint theorem")
+    require(
+        "Axiom.Verification.incomplete" in deps
+        and "standalone/verification.py" in audit["sha256_lf"],
+        "missing verification audit",
+    )
     require(
         "Axiom.Guard.simultaneous" in deps and "standalone/guard.py" in audit["sha256_lf"],
         "missing calibration guard audit",
@@ -142,6 +148,19 @@ def check(root):
             and not issued["assumptions_verified"],
             "selective risk gate",
         )
+    directory = Path("results/verification")
+    inputs = ["audit", *(directory / (name + ".json") for name in ("record", "request", "labels"))]
+    locked = run(root, "verification", *inputs)
+    verified = run(
+        root, "verification", *inputs, "--assume-random-audit", "--check", directory / "report.json"
+    )
+    require(
+        locked["finite"] is None
+        and verified["process"] is None
+        and verified["finite"]["status"] == "exceeded"
+        and verified["finite"]["decision"] == "at_or_below",
+        "ordinary event audit",
+    )
     folder = Path("results/guard")
     args = [folder / "plan.json", folder / "counts.json"]
     default = run(root, "guard", *args)
@@ -234,8 +253,12 @@ def kit(path):
         "docs/interleaved.md",
         "docs/calibrated-challenge.md",
         "docs/interleaved-proof.md",
+        "scripts/verification_labels.py",
     ]
     names.extend("standalone/" + name + ".py" for name in SOURCES)
+    names.extend(
+        f"results/verification/{name}.json" for name in ("record", "request", "labels", "report")
+    )
     names.extend(
         f"results/guard/{name}.json" for name in ("plan", "counts", "pilot", "increment", "final")
     )

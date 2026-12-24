@@ -53,6 +53,9 @@ python -m experiments.ibm.figure
 python -m experiments.guard.run
 python -m experiments.guard.boundary
 python -m experiments.guard.crosscheck
+python -m experiments.verification.run
+python -m experiments.verification.crosscheck
+python -m experiments.verification.power
 python -I -S scripts/check_early_cues.py
 python -I -S scripts/check_route_dependence.py
 python -m pytest -q -W error tests/test_interleaved_integration.py
@@ -67,6 +70,8 @@ The [selective risk study](selective.md) includes exact finite sums and independ
 The software branch owns the controller, log schema, portable verifier and synthetic fixtures. The study branch owns the prespecified design, simulator and replay evidence. Integration owns the formal statements, tests across both branches, release metadata and packaged builds. Agree on the count order, observation charge, semantics of withholding, assumptions and target before collecting results. Integrate by commit, review each other's work against the same revision, then advance clean branches to the accepted revision before starting the next experiment. Preserve the frozen protocol when adding follow-up analyses.
 
 ## Evidence and remaining checks
+
+[Post-acquisition verification](verification.md) requires independently recoverable commands on the ordinary events. Test the lock, selection, label retrieval and audit trail before relying on the contrasts. The retrospective examples supply numerical evidence only.
 
 The [binary benchmark](comparison.md) compares the uniform projection with an independent construction using SciPy on prespecified simulated inputs. The [binary replication](binary.md) checks the installed fixed 2 × 2 method against the reference on every simulated row and calculates model probabilities by finite summation. This evidence is specific to the studied design. The [event guide](events.md) and [optical records](optical.md) cover acquisition, reconstruction from raw labels and end-to-end replay. The [validation workflow](../.github/workflows/validation.yml) runs the installed package and experiments on Windows and Ubuntu. Verify both jobs on the commit in use. An independent researcher should reproduce the inputs, calculations and conclusions on a separate machine before a stable scientific release. Hosted jobs exercise the code on separate machines but do not supply independent scientific review.
 

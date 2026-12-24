@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AXIOM · Auditoria da aquisição</title>
+<style>
+*{box-sizing:border-box}
+body{background:#f7f6f0;color:#142f35;font:16px/1.5 system-ui,sans-serif;margin:0}
+main{width:min(1060px,92%);margin:26px auto 50px}
+header,.pair,.row{display:flex;align-items:center;justify-content:space-between;gap:14px}
+header{padding-bottom:12px;border-bottom:1px solid #b4c4bd}
+header strong{letter-spacing:-1px;font-size:21px}
+small,dt,label,summary{font-weight:650}
+small,dt{font-size:12px;letter-spacing:1.1px;text-transform:uppercase}
+h1{font:normal clamp(35px,5vw,57px)/1.06 Georgia,serif;letter-spacing:-1.3px;margin:30px 0 12px}
+h2{font-size:22px;letter-spacing:-.45px;margin:0 0 9px}
+p{margin:8px 0;max-width:85ch}
+nav{display:flex;flex-wrap:wrap;gap:9px;padding:20px 0}
+button,select{border:1px solid #96aaa5;border-radius:6px;background:white;color:inherit;font:inherit;padding:9px;cursor:pointer}
+button:hover,button[aria-pressed=true]{background:#17494c;color:white}
+.controls,dl{display:grid;grid-template-columns:1.15fr 1fr 1fr 1fr;gap:14px}
+label,button,select,footer,details,.note{font-size:14px}
+select{display:block;width:100%;margin-top:5px;font-weight:450}
+dl{color:#fff;background:#123e42;border-radius:9px;padding:20px 22px;margin:18px 0}
+dt{color:#d5eae1}
+dd{margin:0;font-size:26px;font-weight:620;font-variant-numeric:tabular-nums}
+.pair{align-items:stretch;margin-bottom:16px}
+article,section{border:1px solid #cdd8d2;border-radius:9px;background:white;padding:21px}
+article{flex:1;min-width:0}
+article small{color:#007466}
+article h2{margin-top:9px}
+b{font-variant-numeric:tabular-nums}
+.meter{margin:25px 0 8px;background:#e7ece9;border-radius:4px;height:12px;position:relative}
+.meter span,.meter i,.meter em{display:block;position:absolute}
+.meter span{height:12px;background:#13877a;border-radius:4px;min-width:2px}
+.meter i{height:28px;width:2px;top:-8px;background:#a03e16}
+.meter em{height:12px;width:12px;border:2px solid white;background:#142f35;border-radius:50%;transform:translateX(-50%)}
+.note,.axis{font-size:13px;color:#3c585b}
+.axis{display:flex;justify-content:space-between}
+.matrix{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:5px 14px;font-size:14px;align-items:center;margin-top:16px}
+.cell{position:relative;border-radius:3px;background:#eef3f0;overflow:hidden;text-align:right;padding:3px 7px}
+.cell span{position:absolute;background:#b5e3d6;top:0;bottom:0;left:0}
+.cell b{position:relative;font-weight:550}
+.peak{color:#006b5e;font-weight:bold}
+details{margin-top:18px;padding:15px 0;border-top:1px solid #c4d2cd}
+summary{cursor:pointer}
+footer{margin-top:10px}
+a{color:#006c5d}
+@media(max-width:780px){.controls,dl{grid-template-columns:1fr 1fr}.pair{display:block}article{margin-bottom:14px}header small{max-width:60%;text-align:right}}
+@media(max-width:480px){.controls{grid-template-columns:1fr}.matrix{font-size:12px;gap:6px}article,section,dl{padding:14px}dt{font-size:10px}dd{font-size:22px}.cell{padding:4px}nav button{flex:auto}h2{font-size:20px}}
+</style>
+<main>
+<header><strong>AXIOM</strong><small>IBM · Auditoria retrospectiva</small></header>
+<h1>A calibração representa a aquisição?</h1>
+<p>Depois de fechar os registros, sorteamos eventos de cada leitura para conferir o comando original. Explore 80 misturas ou comece pelos quatro erros anteriores com calibração transferida.</p>
+<nav aria-label="Quatro erros históricos" id="cases"></nav>
+<div class="controls">
+<label>Execução de origem<select id="job"></select></label>
+<label>Probabilidade planejada<select id="pct"></select></label>
+<label>Calibração<select id="ref"><option value="transferred">Transferida</option><option value="local">Local</option></select></label>
+<label>Limite por leitura<select id="budget"><option>64</option><option selected>256</option><option>1024</option></select></label>
+</div>
+<dl id="summary" aria-label="Totais entre os 80 casos"></dl>
+<div class="pair" aria-live="polite">
+<article><small>01 · Diferença máxima</small><h2 id="status"></h2>
+<div id="gap"></div><div id="deltas" class="note"></div></article>
+<article><small>02 · Comandos zero no lote</small><h2 id="decision"></h2>
+<div id="share"></div><div id="checked" class="note"></div></article>
+</div>
+<p class="note">A faixa verde mostra os limites da auditoria. O ponto escuro usa todos os rótulos. A linha marrom indica a tolerância de 5 pontos percentuais ou o limiar de 50%.</p>
+<section style="margin-top:20px">
+<h2>Quantos rótulos seriam necessários?</h2>
+<p class="note">As probabilidades usam todos os sorteios possíveis em cada orçamento, com a calibração transferida. Detectar o desvio e decidir sobre a fração de comandos são duas perguntas diferentes.</p>
+<label style="display:block;max-width:405px;margin:14px 0">Caso histórico<select id="power"></select></label>
+<p id="first" class="peak"></p><div id="matrix" class="matrix"></div>
+</section>
+<details open><summary>O que o experimento permite concluir</summary>
+<p>As leituras vêm de circuitos executados em Kingston e Pittsburgh. O sorteio dos comandos das misturas foi feito depois, por software. A fração realizada pode diferir da probabilidade usada na mistura. O rótulo identifica o comando solicitado e não revela o estado quântico antes da medição.</p>
+<p>Cada comparação de lote fixo pressupõe sorteio uniforme sem reposição dentro de cada leitura, rótulos confiáveis e uma única análise. Os orçamentos são alternativas. Os mesmos registros participam de vários cenários. As diferenças de resposta incluem ruído de amostragem da calibração. Não há garantia para operações futuras ou para o erro entre decisões emitidas.</p>
+</details>
+<footer>Dados de <a href="https://doi.org/10.5281/zenodo.20768087">Samuel Stein, IBM repetition-code v0.1</a>, CC BY 4.0. AXIOM selecionou os circuitos, decodificou as leituras e criou as misturas e amostras de verificação.</footer>
+</main>
+<script>
+const [rows,curves]=AUDIT_DATA;
+const $=id=>document.getElementById(id),fmt=(x,d=2)=>Number(x).toLocaleString('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d}),pc=x=>fmt(100*x)+'%',num=x=>fmt(x,0);
+const jobName=s=>s.replace('ibm_kingston','Kingston').replace('ibm_pittsburgh','Pittsburgh').replace('/d9_r9/job_',' · 9/9 · ').replace(/\/d(\d+)_r(\d+)\/job_/,' · $1/$2 · ');
+const add=(id,k,t)=>$(id).add(new Option(t,k));
+for(const j of new Set(rows.map(r=>r.snapshot)))add('job',j,jobName(j));
+for(const p of [25,45,50,55,75])add('pct',p,p+'%');
+curves.forEach((c,i)=>{
+ let b=document.createElement('button'); b.textContent=jobName(c.snapshot)+' · '+c.percent+'%';
+ add('power',i,b.textContent);$('cases').appendChild(b);
+ b.onclick=()=>{$('job').value=c.snapshot;$('pct').value=c.percent;$('ref').value='transferred';update()};
+});
+function band(id,low,high,truth,limit,gap){
+ const suffix=gap?' pp':'%',scale=gap?Math.max(.3,Math.ceil(high*10)/10):1;
+ const label=x=>fmt(x*100)+suffix;
+ $(id).innerHTML='<p>Intervalo de <b>'+label(low)+'</b> a <b>'+label(high)+'</b></p>'+
+ '<div class="meter"><span style="left:'+100*low/scale+'%;width:'+100*(high-low)/scale+'%"></span><i style="left:'+100*limit/scale+'%"></i><em style="left:'+100*truth/scale+'%"></em></div>'+
+ '<div class="axis"><div>0</div><div>'+num(100*scale)+suffix+'</div></div><p>Com todos os rótulos &nbsp; <b>'+label(truth)+'</b></p>';
+}
+function power(){
+ const data=curves[+$('power').value].plans;
+ const first=data.find(r=>r[1]>=.9);
+ $('first').textContent='Primeiro orçamento testado com pelo menos 90% de detecção usou '+num(first[0])+' rótulos.';
+ const cell=x=>'<div class="cell"><span style="width:'+100*x+'%"></span><b>'+(x>0&&x<.0001?'&lt;0,01%':x<1&&x>.9999?'&gt;99,99%':pc(x))+'</b></div>';
+ $('matrix').innerHTML='<b>Rótulos</b><b>Detectar</b><b>Decidir</b>'+data.map(r=>'<span>'+num(r[0])+'</span>'+cell(r[1])+cell(r[2])).join('');
+}
+function update(){
+ const cohort=rows.filter(z=>z.h===$('budget').value&&z.calibration===$('ref').value);
+ const r=cohort.find(z=>z.snapshot===$('job').value&&z.percent===$('pct').value);
+ const count=s=>cohort.filter(z=>z.finite_status===s).length;
+ $('summary').innerHTML=[['Dentro da tolerância',count('within')+' / 80'],['Acima da tolerância',count('exceeded')+' / 80'],['Sem conclusão',count('unresolved')+' / 80'],['Rótulos nos 80 casos',num(cohort.reduce((a,z)=>a+Number(z.labels),0))]].map(([k,v])=>'<div><dt>'+k+'</dt><dd>'+v+'</dd></div>').join('');
+ $('status').textContent=({within:'Dentro da tolerância',exceeded:'Acima da tolerância',unresolved:'Diferença inconclusiva'})[r.finite_status];
+ $('decision').textContent=({above:'Acima de 50%',at_or_below:'Até 50%',inconclusive:'Fração inconclusiva'})[r.finite_decision];
+ band('gap',r.finite_max_gap_lo,r.finite_max_gap_hi,r.gap,.05,true);
+ band('share',r.finite_prevalence_lo,r.finite_prevalence_hi,r.x,.5,false);
+ $('deltas').textContent='Variação observada para o comando 0 de '+fmt(100*r.delta0)+' pp e para o comando 1 de '+fmt(100*r.delta1)+' pp. A referência foi '+jobName(r.calibration==='local'?r.snapshot:r.history)+'.';
+ $('checked').textContent='Verificamos '+num(r.labels)+' de '+num(r.n)+' eventos. O comando zero apareceu em '+r.k0+' de '+r.m0+' leituras zero e em '+r.k1+' de '+r.m1+' leituras um.';
+ [...$('cases').children].forEach((b,i)=>{let active=r.snapshot===curves[i].snapshot&&+r.percent===curves[i].percent&&r.calibration==='transferred';b.setAttribute('aria-pressed',String(active));if(active)$('power').value=i});
+ power();
+}
+for(const id of ['job','pct','ref','budget'])$(id).onchange=update;
+$('power').onchange=power;
+$('cases').children[0].click();
+</script>
+</html>
