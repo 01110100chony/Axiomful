@@ -1,21 +1,67 @@
+"""One command for fixed analyses, portable verification and experimental designs."""
+
 import argparse
+import csv
+from importlib.metadata import version
 import json
 from pathlib import Path
 import sys
 
-from axiom_portable import guard, selective, verification
+from axiom_portable import guard, selective, verification, verify
 from axiom_portable.verify import POLICIES, inspect_proof, load
-from .adaptive import finish, plan
-from . import analysis, sizing
-from .certificate import infer
-from .legacy import adapt
-from .lp import InferenceError
+from . import analysis, events, interleaved, sizing
+from .errors import InferenceError
+
+
+class Parser(argparse.ArgumentParser):
+    def __init__(self, *args, **kwargs):
+        # An abbreviated flag must not count as asserting a physical premise.
+        super().__init__(*args, allow_abbrev=False, **kwargs)
+
+
+def demo(directory):
+    """Exercise the installed numerical backend without any external fixtures."""
+    from .certificate import infer
+
+    counts = {
+        "y": [7716, 1108, 1218, 6342],
+        "cal": [[1937, 240, 164, 16], [72, 1759, 2, 161], [39, 4, 1837, 205], [0, 45, 45, 1666]],
+    }
+    proof, _ = infer(counts, 3)
+    report = inspect_proof(proof, counts=counts, threshold="0.45")
+    report.update(example="synthetic", model_verified=False)
+    if directory is not None:
+        analysis.save(
+            directory, {"counts.json": counts, "certificate.json": proof, "report.json": report}
+        )
+    print(json.dumps(report))
 
 
 def main():
-    parser = argparse.ArgumentParser(prog="axiom")
-    subs = parser.add_subparsers(dest="action", required=True)
+    parser = Parser(
+        prog="axiom",
+        description="Bound a state probability under finite calibration and verify the result.",
+        epilog="Start with axiom demo --out sample. For counts use infer then verify. For events use analyze then check.",
+    )
+    parser.add_argument(
+        "--version", action="version", version="%(prog)s " + version("axiom-inference")
+    )
+    subs = parser.add_subparsers(dest="action", required=True, metavar="COMMAND")
+    example = subs.add_parser("demo", help="run the synthetic example without external files")
+    example.add_argument(
+        "--out", type=Path, help="write counts, certificate and report to a new directory"
+    )
+    p = subs.add_parser("infer", help="issue a certificate from counts")
+    p.add_argument(
+        "--threshold", help="also report whether the target probability strictly exceeds this value"
+    )
+    verify.commands(
+        subs.add_parser(
+            "verify", help="verify a certificate, counts and optional question without a solver"
+        )
+    )
     analysis.add_commands(subs)
+    events.commands(subs.add_parser("events", help="convert a planned CSV log into counts"))
     guard.commands(subs.add_parser("guard", help="audit drift and request fresh controls"))
     verification.commands(subs.add_parser("verification", help="audit ordinary acquisition events"))
     selective.commands(subs.add_parser("selective", help="certify or apply a selective risk rule"))
@@ -24,7 +70,9 @@ def main():
     size.add_argument(
         "--errors", type=int, help="validation failures per direction, including unresolved"
     )
-    p = subs.add_parser("infer")
+    interleaved.commands(
+        subs.add_parser("interleaved", help="schedule or audit the masked-control experiment")
+    )
     planner = subs.add_parser("plan", help="stop, refine locally or choose one additional block")
     planner.add_argument("--threshold", required=True)
     planner.add_argument("--budget", type=int, required=True)
@@ -71,29 +119,42 @@ def main():
         )
     terminal = subs.add_parser("finish", help="append only the requested increment")
     p.add_argument("--precision", type=int, choices=(32, 64), default=32)
-    for sub in (p, planner, terminal, subs.add_parser("import-legacy")):
+    for sub in (
+        p,
+        planner,
+        terminal,
+        subs.add_parser("import-legacy", help="convert a historical pilot proof"),
+    ):
         sub.add_argument("input", type=Path)
         sub.add_argument("--out", type=Path, required=True)
     terminal.add_argument("increment", type=Path)
     args = parser.parse_args()
     try:
-        if args.action == "verification":
-            verification.execute(args)
+        runners = {
+            "verification": verification.execute,
+            "guard": guard.execute,
+            "selective": selective.execute,
+            "verify": verify.execute,
+            "events": events.execute,
+            "interleaved": interleaved.execute,
+            "analyze": analysis.execute,
+            "check": analysis.execute,
+        }
+        if args.action in runners:
+            runners[args.action](args)
             return 0
-        if args.action == "guard":
-            guard.execute(args)
+        if args.action == "demo":
+            demo(args.out)
             return 0
         if args.action == "size-selective":
             print(json.dumps(sizing.size(load(args.plan), args.errors)))
             return 0
-        if args.action == "selective":
-            selective.execute(args)
-            return 0
-        if args.action in ("analyze", "check"):
-            analysis.execute(args)
-            return 0
         data = load(args.input)
         if args.action == "infer":
+            from .certificate import infer
+
+            if args.threshold is not None:
+                verify.decimal(args.threshold)
             cert, _ = infer(
                 data,
                 args.target,
@@ -103,6 +164,8 @@ def main():
                 focus_row=args.focus_row,
             )
         elif args.action == "plan":
+            from .adaptive import plan
+
             cert = plan(
                 data,
                 args.target,
@@ -117,10 +180,17 @@ def main():
                 focus_row=args.focus_row,
             )
         elif args.action == "finish":
+            from .adaptive import finish
+
             cert, _ = finish(data, load(args.increment))
         else:
+            from .legacy import adapt
+
             cert, _ = adapt(data)
-        report = inspect_proof(cert)
+        if args.action == "infer":
+            report = inspect_proof(cert, counts=data, threshold=args.threshold)
+        else:
+            report = inspect_proof(cert)
         if args.input.resolve() == args.out.resolve():
             raise ValueError("input and output must differ")
         args.out.parent.mkdir(parents=True, exist_ok=True)
@@ -131,7 +201,7 @@ def main():
     except InferenceError as e:
         print(f"inference failed: {e}", file=sys.stderr)
         return 3
-    except (OSError, ValueError, RecursionError) as e:
+    except (OSError, ValueError, csv.Error, RecursionError) as e:
         print(f"input/output error: {e}", file=sys.stderr)
         return 2
     return 0

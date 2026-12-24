@@ -5,7 +5,6 @@ import json
 from pathlib import Path
 
 from axiom_portable.verify import BINARY, decimal, digest, inspect_proof, load
-from .certificate import infer
 from .events import read_events
 
 
@@ -46,6 +45,8 @@ def analyze(plan, events, state, threshold, alpha="0.05", *, saved=None, region=
         raise ValueError("unknown state label")
     target = source["states"].index(state)
     if saved is None:
+        from .certificate import infer
+
         cert, _ = infer(counts, target, alpha, region=region)
     else:
         if digest(load(saved / "counts.json")) != digest(counts):
@@ -77,6 +78,14 @@ def analyze(plan, events, state, threshold, alpha="0.05", *, saved=None, region=
     return {"counts.json": counts, "certificate.json": cert, "report.json": report}
 
 
+def save(directory, files):
+    """Only a completed export with the report written last can pass a replay."""
+    directory.mkdir(parents=True, exist_ok=False)
+    for name, data in files.items():
+        with (directory / name).open("x", encoding="utf8", newline="\n") as f:
+            f.write(json.dumps(data, indent=2) + "\n")
+
+
 def execute(args):
     if args.action == "analyze" and args.out.exists():
         raise ValueError("analysis destination already exists")
@@ -90,9 +99,5 @@ def execute(args):
         region=args.region,
     )
     if args.action == "analyze":
-        args.out.mkdir(parents=True, exist_ok=False)
-        # Write the report last. An interrupted export cannot pass a full replay.
-        for name, data in files.items():
-            with (args.out / name).open("x", encoding="utf8", newline="\n") as f:
-                f.write(json.dumps(data, indent=2) + "\n")
+        save(args.out, files)
     print(json.dumps(files["report.json"]))

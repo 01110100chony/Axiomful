@@ -1,4 +1,4 @@
-# AXIOM 0.29.0rc1 · Portable verification
+# AXIOM 0.29.0 · Portable verification
 
 Extract this directory and use Python 3.12 from its root. No package installation, network, solver or Lean toolchain is required. Keep the standalone modules together. The calibration guard and verification use an offline mixture of archived IBM records. The other examples are synthetic.
 
@@ -69,6 +69,6 @@ python -I -S standalone/interleaved.py examples/interleaved/down/proof.json --pl
 python -I -S standalone/interleaved.py examples/interleaved/down/proof.json --plan examples/interleaved/down/plan.csv --observed examples/interleaved/down/observed.csv --assume-commitment
 ~~~
 
-The first check withholds the decision. The second explicitly asserts the physical and statistical assumptions for this example. A verified record cannot establish the timing, secrecy or irreversibility of a detector's routing decision. See [the operating protocol](docs/interleaved.md) and [the mathematical scope](docs/interleaved-proof.md) before using this option.
+The first check withholds the decision. The second explicitly asserts the physical and statistical assumptions for this example. A verified record cannot establish the timing, secrecy or irreversibility of a detector's routing decision. Before using this option read the operating protocol in docs/interleaved.md and the mathematical scope in docs/interleaved-proof.md inside the extracted kit.
 
 `SHA256SUMS.txt` lists the other files in the archive. It checks local integrity only. The protocol guides include links and commands for the full source checkout. Only the standalone verification commands above are intended for this kit. The source repository contains the proof project, executable experiments and development tests. See `CITATION.cff` for citation metadata and `LICENSE` and `NOTICE` for redistribution terms.

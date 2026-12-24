@@ -87,7 +87,7 @@ def test_check_is_solver_free(saved, monkeypatch, reference):
     def forbidden(*args, **kwargs):
         raise AssertionError("replay attempted optimization")
 
-    monkeypatch.setattr(analysis, "infer", forbidden)
+    monkeypatch.setattr("axiom.certificate.infer", forbidden)
     assert issue(saved) == reference
 
 

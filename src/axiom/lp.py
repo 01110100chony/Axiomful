@@ -6,10 +6,7 @@ import numpy as np
 from scipy.optimize import linprog
 
 from axiom_portable.verify import GRID
-
-
-class InferenceError(RuntimeError):
-    """No defensible interval could be produced."""
+from .errors import InferenceError
 
 
 @dataclass

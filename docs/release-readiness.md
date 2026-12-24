@@ -19,55 +19,34 @@ The [IBM study](ibm.md) adds retrospective hardware records and tests of calibra
 
 An unfavorable scientific result is reportable. A failed hypothesis does not justify silently altering the acceptance criteria. The package must reproduce it, explain it and place appropriate limits on user-facing conclusions.
 
-## Reproduction
+## Build and validate the same distribution locally and in CI
 
-From a full checkout create a fresh Python 3.12 environment. For the development suite use the following commands. The Python suite and the formal job have distinct dependencies.
+Use a clean checkout and an active, fresh Python 3.12 virtual environment. Start at the repository root. The build assembles the wheel from the two package directories in a temporary tree, checks the source bytes and licenses, replays the portable examples after extraction and writes a manifest and checksums. The destination must be new.
 
 ~~~sh
-python -m pip install ".[dev]"
+python -I -S scripts/prepare_release.py --out run/packages
+python -m pip install "run/packages/axiom_inference-0.29.0-py3-none-any.whl[dev]"
 python -m pip check
+python -I scripts/check_install.py
 ruff check .
 ruff format --check .
-python -m pytest -q -W error --tb=short
+python -m pytest -q -rs -W error --tb=short
 python -I -S scripts/formal.py
-python -I -S scripts/verify_release.py --zip AXIOM-0.29.0rc1-portable.zip
+python -I scripts/replay_studies.py --out run/studies
 ~~~
 
-Use an unused archive path. For the long formal job install the [pinned toolchain and Mathlib cache](formal-verification.md) and run `python -I -S scripts/check_formal.py`. The short release check only compares the recorded proof fingerprints and executes portable examples. GitHub Actions runs the Python checks on Windows and Linux. The full Lean job and the longer numerical reproductions are separate local checks.
+The install check requires a wheel installation, compares the installed modules with the checkout, and invokes the console script from a temporary directory. It compares three verdicts with isolated Python and exercises event replay and the binary rule. The study runner executes the 20 release checks in the same order on both systems. Inspect each log and the final completed.json. A restricted run such as **--study verification** is useful for development but does not replace a full run. Replaying a stored negative result is valid.
 
-## How to repeat the cross-checks
+The short formal check replays fixtures. The package builder checks the recorded fingerprints. For a fresh proof build install the [pinned toolchain and Mathlib cache](formal-verification.md) and run **python -I -S scripts/check_formal.py**. A changed fingerprint requires a reviewed full audit before packaging. Optional C kernels in historical research tests need a compatible C compiler. Report skips explicitly.
 
-Use the full checkout with the numerical package installed. The paired simulation compares stored output bytes. The two isolated scripts use exact arithmetic on the archived grids and were added after the simulation protocol was frozen.
+## Publication checklist
 
-~~~sh
-python examples/interleaved/reproduce.py
-python -m experiments.interleaved.run
-python -m experiments.binary.run
-python -m experiments.binary.exact
-python -m experiments.selective.run
-python -m experiments.ibm.run
-python -m experiments.ibm.transfer
-python -m experiments.ibm.confirmed
-python -m experiments.ibm.crosscheck
-python -m experiments.ibm.figure
-python -m experiments.guard.run
-python -m experiments.guard.boundary
-python -m experiments.guard.crosscheck
-python -m experiments.verification.run
-python -m experiments.verification.crosscheck
-python -m experiments.verification.power
-python -I -S scripts/check_early_cues.py
-python -I -S scripts/check_route_dependence.py
-python -m pytest -q -W error tests/test_interleaved_integration.py
-~~~
+1. Record the clean source commit, exact interpreter, dependencies and operating systems. Preserve the prior candidate tag.
+2. Require the checks above to pass on the intended revision. Compare portable checksums between platforms. Wheel archive bytes can depend on the build environment.
+3. Check that the release notes describe the fixed binary default, assumption flags and scope. Preserve license and dataset notices. Record checksums for the exact assets being distributed.
+4. Confirm the target repository, approval to publish, and the hosted matrix on the commit intended for tagging. Do not infer hosted CI status from a local run.
 
-[Event-level tests](../tests/test_interleaved_integration.py) send a complete synthetic trace for each of the 13 study profiles through the package at a true source probability of 1/2. The suppression trace contains missing records and must fail. The 12 complete traces must agree with the count-level study on the extracted successes, recognition cap, interval emptiness, coverage and direction. Latent routes are excluded from the audit inputs. The [paired experiment](interleaved-study.md) tests many runs per cell with a separate aggregate generator.
-
-The [selective risk study](selective.md) includes exact finite sums and independent validation cohorts simulated under fixed population laws. Check the guarantee's denominator and scope before deployment. The validation route requires trustworthy reference decisions from a representative cohort. The separated route requires lower bounds established outside the data being classified. A passing CI run verifies neither premise.
-
-## Working in parallel
-
-The software branch owns the controller, log schema, portable verifier and synthetic fixtures. The study branch owns the prespecified design, simulator and replay evidence. Integration owns the formal statements, tests across both branches, release metadata and packaged builds. Agree on the count order, observation charge, semantics of withholding, assumptions and target before collecting results. Integrate by commit, review each other's work against the same revision, then advance clean branches to the accepted revision before starting the next experiment. Preserve the frozen protocol when adding follow-up analyses.
+The research distribution makes no claim of prospective hardware qualification. Further calibration research and device-specific qualification have separate acceptance criteria.
 
 ## Evidence and remaining checks
 

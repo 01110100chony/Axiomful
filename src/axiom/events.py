@@ -109,20 +109,27 @@ def load_events(plan: Path, events: Path) -> dict:
     return counts
 
 
-def main():
-    parser = argparse.ArgumentParser(description=__doc__, allow_abbrev=False)
+def commands(parser):
     for name in ("plan", "events", "out"):
         parser.add_argument("--" + name, type=Path, required=True)
-    args = parser.parse_args()
+
+
+def execute(args):
+    counts, report = read_events(args.plan, args.events)
+    args.out.parent.mkdir(parents=True, exist_ok=True)
+    with args.out.open("x", encoding="utf8", newline="\n") as output:
+        output.write(json.dumps(counts, indent=2) + "\n")
+    print(json.dumps(report, sort_keys=True))
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__, allow_abbrev=False)
+    commands(parser)
     try:
-        counts, report = read_events(args.plan, args.events)
-        args.out.parent.mkdir(parents=True, exist_ok=True)
-        with args.out.open("x", encoding="utf8", newline="\n") as output:
-            output.write(json.dumps(counts, indent=2) + "\n")
+        execute(parser.parse_args())
     except (OSError, ValueError, csv.Error, RecursionError) as exc:
         print(f"input/output error: {exc}", file=sys.stderr)
         return 2
-    print(json.dumps(report, sort_keys=True))
     return 0
 
 

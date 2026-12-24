@@ -7,9 +7,7 @@ import os
 from pathlib import Path
 from random import SystemRandom
 
-import numpy as np
 from axiom_portable import interleaved as v
-from .boxes import intervals
 
 
 def write_plan(private, masked, rng):
@@ -45,6 +43,9 @@ def schedule(plan, view):
 
 
 def certify(plan, observed, *, assume_commitment=False):
+    import numpy as np
+    from .boxes import intervals
+
     proof = v.data(plan, observed)
     lo, hi = intervals(
         np.array(proof["counts"] + proof["matches"]),
@@ -58,25 +59,31 @@ def certify(plan, observed, *, assume_commitment=False):
     return proof, report
 
 
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    commands = parser.add_subparsers(dest="action", required=True)
-    prepare = commands.add_parser("schedule")
+def commands(parser):
+    subs = parser.add_subparsers(dest="operation", required=True)
+    prepare = subs.add_parser("schedule", help="create a private plan and a masked view")
     for name in ("plan", "view"):
         prepare.add_argument("--" + name, type=Path, required=True)
-    audit = commands.add_parser("audit")
+    audit = subs.add_parser("audit", help="issue a proof from a completed log")
     v.options(audit)
     audit.add_argument("--out", type=Path, required=True)
-    args = vars(parser.parse_args())
+
+
+def execute(args):
+    if args.operation == "schedule":
+        schedule(args.plan, args.view)
+    else:
+        proof, report = certify(args.plan, args.observed, assume_commitment=args.assume_commitment)
+        with args.out.open("x", encoding="utf8", newline="\n") as stream:
+            stream.write(json.dumps(proof, indent=2) + "\n")
+        print(json.dumps(report, sort_keys=True))
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    commands(parser)
     try:
-        if args.pop("action") == "schedule":
-            schedule(**args)
-        else:
-            dest = args.pop("out")
-            proof, report = certify(**args)
-            with dest.open("x", encoding="utf8", newline="\n") as stream:
-                stream.write(json.dumps(proof, indent=2) + "\n")
-            print(json.dumps(report, sort_keys=True))
+        execute(parser.parse_args())
     except (OSError, ValueError, TypeError, csv.Error, RecursionError) as exc:
         parser.error(str(exc))
 

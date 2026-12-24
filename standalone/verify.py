@@ -1055,34 +1055,45 @@ def inspect_proof(data, *, counts=None, threshold=None, pinned=None, initial=Non
     return output
 
 
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("certificate")
-    parser.add_argument("--counts")
-    parser.add_argument("--threshold")
+def commands(parser):
+    parser.add_argument("certificate", help="fixed proof, adaptive plan or completed proof")
+    parser.add_argument("--counts", help="compare with original count file")
+    parser.add_argument("--target", type=int, help="require this zero-based state index")
+    parser.add_argument("--alpha", help="require this risk allowance, e.g. 0.05")
+    parser.add_argument("--threshold", help="test a strict probability threshold")
     parser.add_argument("--plan", help="external frozen plan for a terminal adaptive proof")
     parser.add_argument("--initial-counts")
     parser.add_argument("--increment")
-    args = parser.parse_args()
+
+
+def execute(args):
+    def optional(path):
+        if path is None:
+            return None
+        obj = load(path)
+        require(type(obj) is dict, "invalid external input")
+        return obj
+
+    output = inspect_proof(
+        load(args.certificate),
+        counts=optional(args.counts),
+        threshold=args.threshold,
+        pinned=optional(args.plan),
+        initial=optional(args.initial_counts),
+        increment=optional(args.increment),
+    )
+    if args.target is not None:
+        require(output["target"] == args.target, "unexpected target")
+    if args.alpha is not None:
+        require(ratio(output["alpha"]) == decimal(args.alpha), "unexpected risk allowance")
+    print(json.dumps(output))
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    commands(parser)
     try:
-        data = load(args.certificate)
-
-        def optional(path):
-            if path is None:
-                return None
-            obj = load(path)
-            require(type(obj) is dict, "invalid external input")
-            return obj
-
-        output = inspect_proof(
-            data,
-            counts=optional(args.counts),
-            threshold=args.threshold,
-            pinned=optional(args.plan),
-            initial=optional(args.initial_counts),
-            increment=optional(args.increment),
-        )
-        print(json.dumps(output))
+        execute(parser.parse_args())
     except (ValueError, OSError, RecursionError) as e:
         print(f"verification error: {e}", file=sys.stderr)
         return 2
